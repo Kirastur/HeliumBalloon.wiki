@@ -7,4 +7,4 @@
 > * [[worlds]]
 > * [[rules]]
 > * [[templates]]
->> * [[animal]
+>> * [[animal]]
