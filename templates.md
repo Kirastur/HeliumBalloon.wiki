@@ -52,8 +52,13 @@ _Default: none_
 
 If the animal is of EntityType "CAT" you can define a dedicated Cat Type here. If no CAT TYPE is given, Micecraft select a random type at spawn. Please see the [Spigot API Cat.Type](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/Cat.Type.html) for a list of allowed values.
 
+### templates.(name).animal.color
+_Default: none_
 
-	COLOR ("color"),
-	CUSTOM ("custom");
-	
+If the animal EntityType supports a DyeColor, you can define a color here. Please see [Spigot API DyeColor](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/DyeColor.html) for a list of allowed values. Currently you can set only the CollorColor of a CAT with this option.
+
+### templates.(name).animal.custom
+Default: empty
+
+A string usable for custom animal extensions. Pleas see the API for more information.
 
