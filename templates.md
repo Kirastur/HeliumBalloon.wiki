@@ -43,13 +43,16 @@ Define if the Living Entity should be hidden (invisible). This is useful if you 
 ### templates.(name).animal.x
 ### templates.(name).animal.y
 ### templates.(name).animal.z
+_Default: 0.0_
+
+Evety template has a central position. This central position is defined by the rule (distanceFromPlayer and angleFromPlayerDirection). But the pet can be positioned a bit outside the central position by defining the difference coordinates.
+
+### templates.(name).animal.cattype
+_Default: none_
+
+If the animal is of EntityType "CAT" you can define a dedicated Cat Type here. If no CAT TYPE is given, Micecraft select a random type at spawn. Please see the [Spigot API Cat.Type](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/Cat.Type.html) for a list of allowed values.
 
 
-
-	X ("x"),
-	Y ("y"),
-	Z ("z"),
-	CATTYPE ("cattype"),
 	COLOR ("color"),
 	CUSTOM ("custom");
 	
