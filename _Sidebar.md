@@ -3,3 +3,4 @@
 * [[Permissions]]
 * [[Configuration]]
 > * [[startup]]
+> * [[GDPR (DSGVO)]]
