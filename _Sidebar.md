@@ -2,3 +2,4 @@
 * [[Commands]]
 * [[Permissions]]
 * [[Configuration]]
+> * [[startup]]
