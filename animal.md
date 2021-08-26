@@ -20,7 +20,7 @@ Define if the Living Entity should be hidden (invisible). This is useful if you 
 ### templates.(name).animal.z
 _Default: 0.0_
 
-Evety template has a central position. This central position is defined by the rule (_distanceFromPlayer_ and _angleFromPlayerDirection_). But the animal can be positioned a bit outside the central position by defining the difference coordinates here.
+Every template has a central position. This central position is defined by the rule (_distanceFromPlayer_ and _angleFromPlayerDirection_). But the animal can be positioned a bit outside the central position by defining the difference coordinates here.
 
 ### templates.(name).animal.cattype
 _Default: none_
