@@ -46,7 +46,7 @@ One rule should be declared as the "default" rule. The default rule is used if n
         default:
             isDefault: true
             highAbovePlayer: 3.0
-            distanceFromPlyer: 1.0
+            distanceFromPlayer: 1.0
             angleFromPlayerDirection: 120
             normalSpeed: 0.1
             switchToFastSpeedAtDistance: 5.0
