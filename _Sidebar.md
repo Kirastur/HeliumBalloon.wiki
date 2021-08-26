@@ -8,3 +8,4 @@
 > * [[rules]]
 > * [[templates]]
 >> * [[animal]]
+>> * [[elements]]
