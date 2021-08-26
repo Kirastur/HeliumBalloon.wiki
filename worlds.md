@@ -13,5 +13,14 @@ Set a list of worlds names where using a pet is allowed. World names are checked
 ### worlds.exclude
 Set a list of worlds names where using a pet is forbidden, regardless of the include-settings.
 
+## Example
+    worlds:
+        includeAllWorlds: true
+        include:
+            - demoincludeworld
+        exclude:
+            - demoexcludeworld        
+
+
 
 
