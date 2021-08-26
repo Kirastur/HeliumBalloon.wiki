@@ -6,3 +6,5 @@
 > * [[GDPR (DSGVO)]]
 > * [[worlds]]
 > * [[rules]]
+> * [[templates]]
+>> * [[animal]
