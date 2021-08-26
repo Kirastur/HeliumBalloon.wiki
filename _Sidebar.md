@@ -1,3 +1,4 @@
 * [[Overview]]
 * [[Commands]]
 * [[Permissions]]
+* [[Configuration]]
