@@ -7,7 +7,7 @@ _Default:  3.0_
 
 Defines the high above the player's baseplate the pet should be positioned to. 
 
-### rules.(Name).distanceFromPlyer
+### rules.(Name).distanceFromPlayer
 _Default: 1.0_
 
 The distance the pet shoud be away from the player (this means the "radius"). Zero means the pet is positioned directy over the head of the player.
