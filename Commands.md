@@ -1,3 +1,6 @@
+### /balloon gui
+Open a GUI (Graphical User Interface) where the calling player can select a template he want to use as a pet.
+
 ### /balloon assign _template_
 Assign a pet to the player calling this command. The pet is identified by its template. Templates are defined in the config.yml. The player needs the template permission for the requested template. If the player already has a pet assigned, the former pet gets removed.
 
@@ -5,18 +8,40 @@ Assign a pet to the player calling this command. The pet is identified by its te
 Assign a pet to the given player. Tenplate permissions are not checked.
 
 ### /balloon deassign
-Removes the current pet from the player calling this command. If the player does not have a pet assined, nothing happens.
+Remove the current pet from the player calling this command. If the player does not have a pet assined, nothing happens.
 
 ### /balloon deassignother _player_
-      balloon.command.check: true
-      balloon.command.checkother: true
-      balloon.command.list: true
-      balloon.command.listall: true
-      balloon.command.info: true
-      balloon.command.worlds: true
-      balloon.command.reload: true
-      balloon.command.purge: true
-      balloon.command.gui: true
-      balloon.command.help: true
-      balloon.command.debugenable: true
-      balloon.command.debugdisable: true
+Remove the current pet from the given player.
+
+### /balloon check
+Print the name of the pet resp. template the calling player is currently assigned with.
+
+### /balloon checkother _player_
+Print the name of the pet resp. template the given player is currently assigned with.
+
+### /balloon list
+List all pets resp. templates the calling player has permission to use.
+
+### /ballon listall
+List all pets resp. templates avail in the system regardless of their permission.
+
+### /balloon info
+Print various statictical infos.
+
+### /balloon worlds
+List all worlds where pets are allowed.
+
+### balloon reload
+Reload the configuration. Currently active pets are not affected, you must reassign them or login/logout to take effect.
+
+### /balloon purge
+Remove player from the cache which has not logged in for a while.
+
+### /balloon debugenable
+Enable the output of debugmessages to the console.
+
+### /balloon debugdisable
+Disable the output of debugmessages to the console.
+
+### /balloon help
+Print all actions the caller is allowed to use.
