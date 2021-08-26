@@ -33,7 +33,7 @@ _Default: none_
 If the animal EntityType supports a DyeColor, you can define a color here. Please see the [Spigot API DyeColor](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/DyeColor.html) for a list of allowed values. Currently you can set only the CollarColor of a CAT with this option.
 
 ### templates.(name).animal.custom
-Default: empty
+_Default: empty_
 
 A string usable for custom animal extensions. Pleas see the API for more information.
 
