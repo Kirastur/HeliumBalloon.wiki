@@ -1,0 +1,13 @@
+This plugin stores player-related data (the player's UUID and the pet he selected). We had to remove this personal information if the associan is no longer needed. So this plugin deletes all information from players who has not logged in for a while.
+
+This will help you to make your minecraft server GDPR (General Data Protection Regulation) and DSGVO (Datenschutzgrundverordnung) compliant.
+
+You have the option to perform this purge manually by using "/balloon purge". But you can also use a scheduler to do this automatically once a day. The scheduler is enabled by default.
+
+### GDPR.keepPlayerDays
+_Default: 30_
+This defines the number of days the player-related information should be stored in "player.yml". If the player has not logged in for the given number of days, the entry will be deleted on the next purge.
+
+
+GDPR.runPurgeHour
+Default: 5
