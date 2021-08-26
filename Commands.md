@@ -5,7 +5,7 @@ Open a GUI (Graphical User Interface) where the calling player can select a temp
 Assign a pet to the player calling this command. The pet is identified by its template. Templates are defined in the config.yml. The player needs the template permission for the requested template. If the player already has a pet assigned, the former pet gets removed.
 
 ### /balloon assignother _player_ _template_
-Assign a pet to the given player. Tenplate permissions are not checked.
+Assign a pet to the given player. Template permissions are not checked.
 
 ### /balloon deassign
 Remove the current pet from the player calling this command. If the player does not have a pet assined, nothing happens.
@@ -35,7 +35,7 @@ List all worlds where pets are allowed.
 Reload the configuration. Currently active pets are not affected, you must reassign them or login/logout to take effect.
 
 ### /balloon purge
-Remove player from the cache which has not logged in for a while.
+Remove players from the cache which has not logged in for a while.
 
 ### /balloon debugenable
 Enable the output of debugmessages to the console.
