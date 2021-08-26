@@ -23,6 +23,34 @@ Default: empty
 
 A string usable for custom template extensions. Pleas see the API for more information.
 
-## Animals
+## animals
 
+### templates.(name).animal.type
+_Default: CAT_
+
+Define the EntityType, e.g. "CAT" or "EVOKER". Only Living Entities are allowed here. Please see the [Spigot API EntityType](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/EntityType.html) for a list of allowed values.
+
+### templates.(name).animal.leash
+_Default: false_
+
+Define if the Living Entity should be bound with a leash to the player.
+
+### templates.(name).animal.hidden
+_Default: false_
+
+Define if the Living Entity should be hidden (invisible). This is useful if you need a fake leash, because the leash of an entity is still visible even if you hide the entity itself.
+
+### templates.(name).animal.x
+### templates.(name).animal.y
+### templates.(name).animal.z
+
+
+
+	X ("x"),
+	Y ("y"),
+	Z ("z"),
+	CATTYPE ("cattype"),
+	COLOR ("color"),
+	CUSTOM ("custom");
+	
 
