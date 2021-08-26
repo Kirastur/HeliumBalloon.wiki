@@ -6,10 +6,12 @@ You have the option to perform this purge manually by using "/balloon purge". Bu
 
 ### GDPR.keepPlayerDays
 _Default: 30_
+
 This defines the number of days the player-related information should be stored in "player.yml". If the player has not logged in for the given number of days, the entry will be deleted on the next purge. Set this to "0" do disable the automatic purge.
 
 
-GDPR.runPurgeHour
+### GDPR.runPurgeHour
 _Default: 5_
+
 Set the hour of the day the purge shoud run. Valid values are 0 to 23. The automatic purge run one a day at a random time inside the given hour.
 
