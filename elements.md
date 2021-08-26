@@ -18,7 +18,7 @@ If the material implements the _Slap_ interface (e.g. a wooden slab or stone sla
 ### templates.(TemplateName).elements.(ElementName).face
 _Default: none_
 
-If the material implements the _Directional_ interface (e.g. stairs or doors), you can define t´he face of the block. Please see the [Spigot API Blockface](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/block/BlockFace.html) for a list of allowed values.
+If the material implements the _Directional_ interface (e.g. stairs or doors), you can define the face of the block. Please see the [Spigot API Blockface](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/block/BlockFace.html) for a list of allowed values.
 
 ### templates.(TemplateName).elements.(ElementName).x
 ### templates.(TemplateName).elements.(ElementName).y
