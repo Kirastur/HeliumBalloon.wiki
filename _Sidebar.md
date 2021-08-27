@@ -9,3 +9,4 @@
 > * [[templates]]
 >> * [[animal]]
 >> * [[elements]]
+> * [[walls]]
