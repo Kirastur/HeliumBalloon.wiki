@@ -1,0 +1,1 @@
+A GUI item repesents a selectable pet in the GUI. 
