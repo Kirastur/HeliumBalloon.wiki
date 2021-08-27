@@ -26,6 +26,12 @@ A string usable for custom template extensions. Pleas see the API for more infor
 ## Example
 The following template definition represents a caged Evoker:
 
+    rules:
+        demo1:
+            highAbovePlayer: 0.2
+            distanceFromPlayer: 1.5
+            angleFromPlayerDirection: 180
+
     templates:
         demo1:
             rule: demo1
