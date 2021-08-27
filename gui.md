@@ -1,0 +1,13 @@
+The player can use the command line to assign a pet to himself. But to give him more comfort, you can present him a GUI (Graphical User Interface) where he can select a pet from.
+
+A GUI has a title and an ordered list of pets. Only pets where the player has the template permission for are displayed.
+
+The special thing about the GUI is, that you have Text-Output to the player, so you have define the text in several languages according to your target audicence. Please see [[messages]] for defining multilanguage text.
+
+### gui.title
+This is the title of the GUI. The title is displayed on the top line of the GUI. 
+
+### gui.(Number)
+To let a template displayed in the GUI, you must define it as a GUI-Item (see [[gui-item]]. The ordinal number starts with 1 and is used as the sort order if the list. Only GUI-Items (templates) the player has permission for are dislayed
+
+
