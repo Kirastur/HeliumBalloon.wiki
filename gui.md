@@ -2,12 +2,32 @@ The player can use the command line to assign a pet to himself. But to give him 
 
 A GUI has a title and an ordered list of pets. Only pets where the player has the template permission for are displayed.
 
-The special thing about the GUI is, that you have Text-Output to the player, so you have define the text in several languages according to your target audicence. Please see [[messages]] for defining multilanguage text.
+The special thing about the GUI is, that you perform Text-Output to the player, so you have to define the text in several languages according to your target audicence. Please see [[messages]] for defining multilanguage text.
 
 ### gui.title
 This is the title of the GUI. The title is displayed on the top line of the GUI. 
 
 ### gui.(Number)
 To let a template displayed in the GUI, you must define it as a GUI-Item (see [[gui-item]]. The ordinal number starts with 1 and is used as the sort order if the list. Only GUI-Items (templates) the player has permission for are dislayed
+
+## Example
+    gui:
+        title: "Pets"
+        title_de: "Haustiere"
+        1:
+            template: demo1
+            title: "Caged Evoker"
+            title_de: "Gefangener Magier"
+            description: "Look what I have captured"
+            description_de: "Seht her was ich gefangen habe"
+            icon: GLASS
+        2:
+            template: demo2
+            title: "Lantern"
+            title_de: "Laterne"
+            description: "Flying lantern"
+            description_de: "Fliegende Laterne"
+            icon: LANTERN
+
 
 
