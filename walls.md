@@ -8,7 +8,7 @@ Define the template for this wall (see [[templates]]).
 ### walls.(Name).worlds
 _Default: ^world$_
 
-Normally a wall should be plased only in one word. Is dosn't make sense to place the same wall in the normal word and in the world_nether at the same position. So you must limit the wall to one world. But sometimes you have more instances of a world (e.g. as a PvP Arena), so you define the world as RegEx expression here. The Regex must start with "^". If you are not familiar with Regex, simply take the worldname and put a "^" in front of the name and a "$" after the name.
+Normally a wall should be placed only in one word. Is dosn't make sense to place the same wall in the normal word and in the world_nether at the same position. So you must limit the wall to one world. But sometimes you have more instances of a world (e.g. as a PvP Arena), so you define the world as RegEx expression here. The Regex must start with "^". If you are not familiar with Regex, simply take the worldname and put a "^" in front of the name and a "$" after the name.
 
 ### walls.(Name).x
 ### walls.(Name).y
