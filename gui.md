@@ -1,4 +1,4 @@
-The player can use the command line to assign a pet to himself. But to give him more comfort, you can present him a GUI (Graphical User Interface) where he can select a pet from.
+The player can use the command line to assign a pet to himself. But to give him more comfort, you can present him a GUI (Graphical User Interface) where he can select a pet from ("/balloon gui").
 
 A GUI has a title and an ordered list of pets. Only pets where the player has the template permission for are displayed.
 
