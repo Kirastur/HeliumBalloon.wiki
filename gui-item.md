@@ -12,4 +12,4 @@ Define the lore of the entry. The lore is displayed as second line in the toolti
 ### gui.(number).icon
 Define the icon which is displayed in the GUI for this entry. For a list of valied values, please see the [Spigot API Material](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html).
 
-**Hint:** For _title_ and _description_ you can use multilanguage test. Please see [[messages]] for more infomation.
+**Hint:** For _title_ and _description_ you can use multilanguage test. Please see [[multilanguage]] for more infomation.
