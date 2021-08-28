@@ -23,5 +23,14 @@ An element is repesenting a single Falling Block, or a composition of Falling Bl
 Also the element needs to be feeded with a _keepAlive_ to take care that all is OK with this block.
 
 ## Balloon
-An element has no central management or any movement logic. This is added by the Balloon. The Balloon Manager kepps a list of all registered Balloons (
+An element has no central management or any movement logic. The Ballon enhances an element in the following ways:
+
+* Give them a name so they can be accessed lateron
+* Define a target location where the balloon/element should move to
+* Calculate the movement (direction and speed)
+* KeepAlive handling by Balloon Manager
+
+A new central instance, called the "Balloon Manager" keeps a list of all registered Balloons. On every minecraft tick the balloon manager cycles through all balloons, check their validity, adjust their velocity and trigger the KeepAlive.
+
+The configration of a balloon is represented by a [[template]]. If the element gets invalid for some reason (e.g. the player has teleported
 
