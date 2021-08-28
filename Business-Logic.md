@@ -1,3 +1,4 @@
+## Overview
 I know there are a lot of plugins in the field using different techniques to make different kinds of objects folling the player as a pet. But allmost all of them are using strange tricks, so they are very minecraft version depending or perform direct data maniupulations.
 
 So our goal was to write a plugin wich use only the regular Spigot API and nothing else:
@@ -7,9 +8,20 @@ So our goal was to write a plugin wich use only the regular Spigot API and nothi
 
 So we decided to use "Falling Blocks" as base for our pets. Normally a Falling Block is used when a normal block lost his anchor to the other blocks and therefor is falling down (like sand or gravel). But you can create a Falling Block for every material, and you can disable gravity, so they can fly around.
 
+Using Living Entities (animals) as part of a pet is only a free bonus.
+
 During plugin development we have focused on building a very reliable pet, so we have implemented a lot of checks to take care the pet is alwas on the right place). For this, we have designed several the layers of code:
 
 ## Element
-An element is repesenting a single Falling Block, or a composition of Falling Blocks, or other Minecraft enitites which can be handled in the same way as Falling Blocks. An Element can
+An element is repesenting a single Falling Block, or a composition of Falling Blocks, or other Minecraft enitites which can be handled in the same way as Falling Blocks. An Element has four properties:
 
-* 
+* Validity (the underlying Material or Enitity is created or not). This is controlled by "show" or "hide".
+* Optional an associated Player
+* Location
+* Velocity
+
+Also the element needs to be feeded with a _keepAlive_ to take care that all is OK with this block.
+
+## Balloon
+An element has no central management or any movement logic. This is added by the Balloon. The Balloon Manager kepps a list of all registered Balloons (
+
