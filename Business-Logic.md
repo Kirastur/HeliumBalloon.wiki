@@ -1,19 +1,19 @@
 ## Overview
-I know there are a lot of plugins in the field using different techniques to make different kinds of objects folling the player as a pet. But allmost all of them are using strange tricks, so they are very minecraft version depending or perform direct data maniupulations.
+I know there are a lot of plugins in the field using different techniques to make different kinds of objects folling the player as a pet. But allmost all of them are using strange tricks, so they are very minecraft version depending or perform direct data manipulations.
 
 So our goal was to write a plugin wich use only the regular Spigot API and nothing else:
 
 * No use of NMS (net.mincecraft.server), so we do not need to bloat the code for every new minecraft version.
 * No use of ProtocolLib.
 
-So we decided to use "Falling Blocks" as base for our pets. Normally a Falling Block is used when a normal block lost his anchor to the other blocks and therefor is falling down (like sand or gravel). But you can create a Falling Block for every material, and you can disable gravity, so they can fly around.
+So we decided to use "Falling Blocks" as base for our pets. Normally a Falling Block is used when a solid block lost his anchor to the other blocks and therefor is falling down (like sand or gravel). But you can create a Falling Block for every material, and you can disable gravity, so they can fly around.
 
 Using Living Entities (animals) as part of a pet is only a free bonus.
 
-During plugin development we have focused on building a very reliable pet, so we have implemented a lot of checks to take care the pet is alwas on the right place). For this, we have designed several the layers of code:
+During plugin development we have focused on building a very reliable pet, so we have implemented a lot of checks to take care that the pet is alwas on the right place. For this, we have designed several the layers of code:
 
 ## Element
-An element is repesenting a single Falling Block, or a composition of Falling Blocks, or other Minecraft enitites which can be handled in the same way as Falling Blocks. An Element has four properties:
+An element is repesenting a single Falling Block, or a composition of Falling Blocks with fixed relations, or other Minecraft enitites which can be handled in the same way as Falling Blocks. An Element has four properties:
 
 * Validity (the underlying Material or Enitity is created or not). This is controlled by "show" or "hide".
 * Optional an associated Player
@@ -28,9 +28,19 @@ An element has no central management or any movement logic. The Ballon enhances 
 * Give them a name so they can be accessed lateron
 * Define a target location where the balloon/element should move to
 * Calculate the movement (direction and speed)
-* KeepAlive handling by Balloon Manager
+* KeepAlive handling
 
-A new central instance, called the "Balloon Manager" keeps a list of all registered Balloons. On every minecraft tick the balloon manager cycles through all balloons, check their validity, adjust their velocity and trigger the KeepAlive.
+A new central instance, called the "Balloon Manager" keeps a list of all registered Balloons. On every minecraft tick the balloon manager cycles through all balloons, checks their validity, adjust their velocity and triggers the KeepAlive.
 
-The configration of a balloon is represented by a [[template]]. If the element gets invalid for some reason (e.g. the player has teleported
+The configuration of a balloon is represented by [[templates]]. If the element gets invalid for some reason (e.g. the player has teleported or the balloon gets stucked in the map) the balloon is removed. 
 
+## Pet
+A pet is a set of persistent balloons. Currently a pet can contain:
+
+* One Element of type Living Entity (animal)
+* One Element of type Compound Falling Blocks
+
+Every player can have only one pet associated at the same time. This association is stored in a separate config file to be persistent across logins. A separate [[Pet Manager]] checks the balloons every second and recreates the balloon if one of them was removed by the business logic.
+
+## Wall
+As wall is a balloon created at startup with no movements. A Falling Block has the same visuals as a normal block but the player can walk through, so you can build passable walls (fake-walls) e.g. as hidden passage.
