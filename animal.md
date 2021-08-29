@@ -17,10 +17,12 @@ _Default: false_
 
 Define if the Living Entity should be hidden (invisible). This is useful if you need a fake leash, because the leash of an entity is still visible even if you hide the entity itself.
 
-### x
-### y
-### z
-_Default: 0.0_
+### x, y and z
+_Default:_
+
+    x: 0.0
+    y: 0.0
+    z: 0.0
 
 Every template has a central position. This central position is defined by the rule (_distanceFromPlayer_ and _angleFromPlayerDirection_). But the animal can be positioned a bit outside the central position by defining the difference coordinates here.
 
