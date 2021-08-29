@@ -2,7 +2,7 @@
 A GUI item repesents a selectable pet in the GUI. 
 
 # Parameters in the section "gui.(number)"
-### gui.(Number).template
+### template
 Define the pet (template) this entry is representing.
 
 ### title
