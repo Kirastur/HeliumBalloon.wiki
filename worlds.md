@@ -3,7 +3,7 @@ The player can summon a pet only in specific worlds. This does not affect walls 
 
 You have an include-list and an exclude list. Worlds on the exclude-listz tape precedence over worlds on the include-list.
 
-# Permissions in the section "worlds"
+# Parameters in the section "worlds"
 ### worlds.includeAllWorlds
 _Default: true_
 
