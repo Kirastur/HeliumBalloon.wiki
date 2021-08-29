@@ -18,13 +18,19 @@ This combines the both functions mentioned above and returns a list of all ItemS
 
 ### openGui
     public Inventory openGui(Player player)
-This is a high level function. It prepares an inventory with all items retrieved by getGuiItemStacks and opens this inventory to the player. The palyer can then select a pet from there.
+This is a high level function. It prepares an inventory with all items retrieved by _getGuiItemStacks_ and opens this inventory to the player. The player can then select a pet from there.
 
 ### findTemplateFromItemStack
     public String findTemplateFromItemStack(ItemStack itemStack)
-If you have received an ItemStack and wants to get the Template behind them, you can use this funbction to extract this information. This is usefull if you write your own event handlers.
+If you have received an ItemStack and want to get the Template behind them, you can use this function to extract this information. This is usefull if you write your own event handlers.
 
+# Example
+To create your own GUI you can use the following code:
 
-
-
-
+    HeliumBalloonAPI hbAPI = HeliumBalloonProvider.getAPI();
+    List<ItemStack> itemStackList = hbAPI.enumGuiItemStacks(player);
+    Inventory newInventory = Bukkit.createInventory(null, InventoryType.CHEST);
+    for (ItemStack myItemStack : hbAPI.enumGuiItemStacks(player)) {
+        newInventory.addItem(myItemStack);
+    }
+    player.openInventory(newInventory);
