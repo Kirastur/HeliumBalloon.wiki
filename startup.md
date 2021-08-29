@@ -1,4 +1,4 @@
-_The "startup" configuration is only read at startup. It contains setting about the general plugin behaviour._
+The "startup" configuration is only read at startup. It contains setting about the general plugin behaviour.
 
 ### startup.passiveMode
 _Default: false_
