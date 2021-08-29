@@ -1,7 +1,9 @@
+# Overview
 Rules carry the mathematical informations how a balloon should be calculated. Only one rule can be markled as as default. The default rule is used if in the template definition no rule is given.
 
 Every rule has a name. The name is used to reference the rule in the template definitions.
 
+# Permissions in the section "rules"
 ### rules.(Name).highAbovePlayer
 _Default:  3.0_
 
@@ -41,7 +43,7 @@ _Default: false_
 
 One rule should be declared as the "default" rule. The default rule is used if no specific rule is given in a template definition.
 
-## Example
+# Example
     rules:
         default:
             isDefault: true
