@@ -1,7 +1,9 @@
+# Overview
 The player can summon a pet only in specific worlds. This does not affect walls or custom balloons.
 
 You have an include-list and an exclude list. Worlds on the exclude-listz tape precedence over worlds on the include-list.
 
+# Permissions in the section "worlds"
 ### worlds.includeAllWorlds
 _Default: true_
 
@@ -13,7 +15,7 @@ Set a list of worlds names where using a pet is allowed. World names are checked
 ### worlds.exclude
 Set a list of worlds names where using a pet is forbidden, regardless of the include-settings.
 
-## Example
+# Example
     worlds:
         includeAllWorlds: true
         include:
