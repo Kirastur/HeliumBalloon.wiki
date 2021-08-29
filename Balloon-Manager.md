@@ -1,10 +1,13 @@
+A balloon is the base for all the other features (pets, walls etc.). 
+
 ### findBalloonByEntity
     public Balloon findBalloonByEntity(Entity entity)
 If you have written a custom Event Handler and want to check if an affected Entity is part of a Balloon, you can use this function. If the given Entity does not belong to any Balloon, `null` is returned.
 
 ### addBalloon
     public void addBalloon(Balloon balloon) throws BalloonException
-A balloon is the base for all the other features (pets, walls etc.). So there is normally no need to register a ballon directly. But if you implement your own handler, you can add a Balloon using this function.
+The Balloon Manager is the central managing instance for Ballons. You must register your Balloons to the Manager if you want to get them visiable.
+Normally you do not need to register a ballon directly, please use the high level functions in [[Pet Manager]] or [[Wall Manager]] instead. But if you implement your own handlers, you can add a Balloon to the Balloon Manager using this function.
 
 Example:
 
