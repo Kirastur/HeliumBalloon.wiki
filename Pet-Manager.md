@@ -1,4 +1,4 @@
-A Pet is a set of Balloons following a player.
+A Pet is a set of Balloons following a player. A pet is identified by its template.
 
 ### findTemplateForPlayer
     public ConfigTemplate findTemplateForPlayer(OfflinePlayer offlinePlayer)
@@ -14,14 +14,15 @@ Remove a pet from the player. The return value is `true` if the deassign was suc
 
 ### hasPet
     public boolean hasPet(Player player)
-Check if the player has currently a pet active. As pet is only active if all of the following conditions are fulfilled:
+Check if the player has currently a pet active. As pet is active if all of the following conditions are fulfilled:
 
 * Player is valid and online
 * Player is not dead
 * Player is not in gamemode _Spectator_
-* Player is on one of the allowed worlds
+* Player stays in one of the allowed worlds
 * Player has a pet (template) assigned
 * The Error-Score for summoning the pet is below the limit
 
-
-public boolean hasTemplatePermission(Player player, String templateName) {
+### hasTemplatePermission
+    public boolean hasTemplatePermission(Player player, String templateName)
+Check if the player has the permission for the given template. The needed permission is "balloon.template.`templateName`"
