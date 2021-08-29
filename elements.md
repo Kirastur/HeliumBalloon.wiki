@@ -2,27 +2,30 @@
 A template can contain elements. For example a template consists of a lantern and a chain mounted at the bottom of the lantern. An element is represented by one "Falling Block". Every element is identified by its name. The name must be unique across the template.
 
 # Parameters in section "templates.(TemplateName).elements"
-### (ElementName).material
+The section "elements" contains an unordered list of elements, identified by their ElemnentName:
+
+## Parameters in section "... elements.(ElementName)"
+### material
 _Default: STONE_
 
 Define the Material for the Block. You cannot use AIR here. Please see the [Spigot API Material](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html) for a list of valid values.
 
-### (ElementName).half
+### half
 _Default: none_
 
 If the material implements the _Bisected_ interface (e.g. Doors), you can define if the current block shoud be the top half or the bottom half. Please see the [Spigot API Bisected.Half](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/block/data/Bisected.Half.html) for a list of allowed values.
 
-### (ElementName).slab
+### slab
 _Default: none_
 
 If the material implements the _Slap_ interface (e.g. a wooden slab or stone slab), you can define if the slab shoud occupy the top, the bottom or the complete block. Please see the [Spigot API Slab.Type](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/block/data/type/Slab.Type.html) for a list of allowed values.
 
-### (ElementName).face
+### face
 _Default: none_
 
 If the material implements the _Directional_ interface (e.g. stairs or doors), you can define the face of the block. Please see the [Spigot API Blockface](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/block/BlockFace.html) for a list of allowed values.
 
-### (ElementName).x, (ElementName).y, (ElementName).z
+### x, y, z
 _Default:_
 
     x: 0.0
@@ -31,7 +34,7 @@ _Default:_
 
 Every template has a central position. This central position is defined by the rule (_distanceFromPlayer_ and _angleFromPlayerDirection_). But the element can be positioned a bit outside the central position by defining the difference coordinates here.
 
-### (ElementName).custom
+### custom
 _Default: empty_
 
 A string usable for custom element extensions. Pleas see the API for more information.
