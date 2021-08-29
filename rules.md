@@ -14,7 +14,7 @@ _Default: 1.0_
 
 The distance the pet shoud be away from the player (this means the "radius"). Zero means the pet is positioned directy over the head of the player.
 
-### (name).angleFromPlayerDirection
+### (Name).angleFromPlayerDirection
 _Default: 120_
 
 The angle relative to the players view direction the pet should be positioned to.
@@ -33,7 +33,7 @@ _Default: 5.0_
 
 If the balloon is far away from the player, the balloon must increase its speed to not get lost. If the distance between player and pet is more than the given distance (in blocklength), the balloon uses the speed of the player for its own movement.
 
-### (Names).enableRisingYWorkaround
+### (Name).enableRisingYWorkaround
 _Default: true_
 
 For an unknown reason the Falling Block is not created at the exact location I handover to the spigot API call. The block is created a slight bit above. So I created a workaround to substract the difference before I call the API function. If in a future minecraft version this bug is fixed, you can disable the workaround here.
