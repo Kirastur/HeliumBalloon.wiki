@@ -2,17 +2,20 @@
 Fake-Walls are blocks were you can walk through e.g. for building a hidden passage. Such a wall has a unique name, and like pets it is based on a template. You can use the same template as pet and wall. Walls are loaded once at startup and on every reload.
 
 # Parameters in the section "walls"
-### (WallName).template
+The section "walls" contains an unordered list of walls, identified by their WallName:
+
+## Parameters in the section "walls.(WallName)"
+### template
 _This parameter is mandantory._
 
 Define the template for this wall (see [[templates]]).
 
-### (WallName).worlds
+### worlds
 _Default: ^world$_
 
 Normally a wall should be placed only in one word. Is dosn't make sense to place the same wall in the normal word and in the world_nether at the same position. So you must limit the wall to one world. But sometimes you have more instances of a world (e.g. as a PvP Arena), so you define the world as RegEx expression here. The Regex must start with "^". If you are not familiar with Regex, simply take the worldname and put a "^" in front of the name and a "$" after the name.
 
-### (WallName).x, (WallName).y, (WallName).z
+### x, y, z
 _Default:_
 
     x: 0.0
