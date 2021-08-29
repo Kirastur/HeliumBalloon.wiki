@@ -1,4 +1,4 @@
-# Overview
+## Overview
 I know there are a lot of plugins in the field using different techniques to make different kinds of objects folling the player as a pet. But allmost all of them are using strange tricks, so they are very minecraft version depending or perform direct data manipulations.
 
 So our goal was to write a plugin wich use only the regular Spigot API and nothing else:
@@ -12,7 +12,7 @@ Using Living Entities (animals) as part of a pet is only a free bonus.
 
 During plugin development we have focused on building a very reliable pet, so we have implemented a lot of checks to take care that the pet is alwas on the right place. For this, we have designed several the layers of code:
 
-# Element
+## Element
 An element is repesenting a single Falling Block, or a composition of Falling Blocks with fixed relations, or other Minecraft enitites which can be handled in the same way as Falling Blocks. An Element has four properties:
 
 * Validity (the underlying Material or Enitity is created or not). This is controlled by "show" or "hide".
@@ -22,7 +22,7 @@ An element is repesenting a single Falling Block, or a composition of Falling Bl
 
 Also the element needs to be feeded with a _keepAlive_ to take care that all is OK with this block.
 
-# Balloon
+## Balloon
 An element has no central management or any movement logic. The Ballon enhances an element in the following ways:
 
 * Give them a name so they can be accessed lateron
@@ -34,7 +34,7 @@ A new central instance, called the "Balloon Manager" keeps a list of all registe
 
 The configuration of a balloon is represented by [[templates]]. If the element gets invalid for some reason (e.g. the player has teleported or the balloon gets stucked in the map) the balloon is removed. 
 
-# Pet
+## Pet
 A pet is a set of persistent balloons. Currently a pet can contain:
 
 * One Element of type Living Entity (animal)
@@ -42,5 +42,5 @@ A pet is a set of persistent balloons. Currently a pet can contain:
 
 Every player can have only one pet associated at the same time. This association is stored in a separate config file to be persistent across logins. A separate [[Pet Manager]] checks the balloons every second and recreates the balloon if one of them was removed by the business logic.
 
-# Wall
+## Wall
 As wall is a balloon created at startup with no movements. A Falling Block has the same visuals as a normal block but the player can walk through, so you can build passable walls (fake-walls) e.g. as hidden passage.
