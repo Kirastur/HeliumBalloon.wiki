@@ -45,6 +45,7 @@ One rule should be declared as the "default" rule. The default rule is used if n
 
 # Example
 This example shows you a Rule named "default" which should be used as default rule (with all parameters using the default-values).
+
     rules:
         default:
             isDefault: true
