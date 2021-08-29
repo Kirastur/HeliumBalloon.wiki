@@ -21,3 +21,4 @@
 > * [[Pet Manager]]
 > * [[Wall Manager]]
 > * [[GUI Manager]]
+> * [{Other functions]]
