@@ -1,7 +1,7 @@
 # Overview
 A balloon is the base for all the other features (pets, walls etc.). 
 
-# API Functions
+# API functions
 ### findBalloonByEntity
     public Balloon findBalloonByEntity(Entity entity)
 If you have written a custom Event Handler and want to check if an affected Entity is part of a Balloon, you can use this function. If the given Entity does not belong to any Balloon, `null` is returned.
