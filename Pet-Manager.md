@@ -1,5 +1,7 @@
+# Overview
 A Pet is a set of Balloons following a player. A pet is identified by its template.
 
+# API functions
 ### findTemplateForPlayer
     public ConfigTemplate findTemplateForPlayer(OfflinePlayer offlinePlayer)
 Check the persistent configuration if a player has assigned a pet. This function checks only the configuration, and the return value is regardless if the pet is currently summoned or not. If no pet is assigned, the return value is `null`.
