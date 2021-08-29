@@ -19,3 +19,4 @@
 > * [[Config Manager]]
 > * [[Balloon Manager]]
 > * [[Pet Manager]]
+>* [[Wall Manager]]
