@@ -1,0 +1,1 @@
+If you need some more customizing of this plugin which is not covered by the API, you can have a look at the topics in this section. Please see the navigation pane on the right.
