@@ -22,3 +22,4 @@
 > * [[Wall Manager]]
 > * [[GUI Manager]]
 > * [[Other functions]]
+* [[Advanced Topics]]
