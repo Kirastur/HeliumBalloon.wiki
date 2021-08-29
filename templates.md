@@ -3,22 +3,22 @@ A template defines a set of falling blocks and other objects which together are 
 
 # Parameters in the section "templates"
 
-### (Name).rule
+### (TemplateName).rule
 _Default: The rule which is marked as "default"_
 
 Set the rule for this template (see [[rules]]).
 
-### (Name).animal
+### (TemplateName).animal
 _Default: No animal_
 
 A template can contain a "living entity", e.g. a cat. Only one animal is allowed (see [[animal]]).
 
-### (Name).elements
+### (TemplateName).elements
 _Default: No elements_
 
 A template can contain a set of "Falling Blocks"", e.g. a stone. Only one element-set is allowed, but the set can contain more than one block (see [[elements]]).
 
-### (Name).custom
+### (TemplateName).custom
 Default: empty
 
 A string usable for custom template extensions. Pleas see the API for more information.
