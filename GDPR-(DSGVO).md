@@ -5,7 +5,7 @@ This will help you to make your minecraft server GDPR (General Data Protection R
 
 You have the option to perform this purge manually by using "/balloon purge". But you can also use a scheduler to do this automatically once a day. The scheduler is enabled by default.
 
-# Permissions in the section "GDPR"
+# Parameters in the section "GDPR"
 ### GDPR.keepPlayerDays
 _Default: 30_
 
