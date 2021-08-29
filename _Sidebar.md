@@ -20,3 +20,4 @@
 > * [[Balloon Manager]]
 > * [[Pet Manager]]
 >* [[Wall Manager]]
+> * [[GUI Manager]]
