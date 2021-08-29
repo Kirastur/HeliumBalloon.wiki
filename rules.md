@@ -3,7 +3,7 @@ Rules carry the mathematical informations how a balloon should be calculated. On
 
 Every rule has a name. The name is used to reference the rule in the template definitions.
 
-# Permissions in the section "rules"
+# Parameters in the section "rules"
 ### rules.(Name).highAbovePlayer
 _Default:  3.0_
 
