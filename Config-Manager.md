@@ -1,5 +1,7 @@
+# Overview
 The Config Manager is the interface to the three configuration files "config.yml", "player.yml" and "messages.yml".
 
+# API functions
 ### findRule
     public ConfigRule findRule(String ruleName)
 Get the rule with the given name as defined in the "rules" section of "config.yml". If no rule with this name is found, `null` is returned.
