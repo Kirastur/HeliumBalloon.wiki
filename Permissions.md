@@ -1,5 +1,4 @@
-There are two types of permission: Command-based and template-based.
-
+## Command-based permissions
 Command-based permissions are needed to execute a specific command. Per default normal players can only control their own pet, while OPs can assign pets to other players.
 
 `balloon.command.gui`: Can execute /balloon gui
@@ -34,9 +33,9 @@ Command-based permissions are needed to execute a specific command. Per default 
 
 `balloon.command.help`: Can execute /balloon help
 
+## Template-based permissions
 To have access to a specific template  the player does also need a permission dedicated to this template. The name of the permission is derived from the template name „balloon.template._TemplateName_“. E.g. if you have a template called „demo“, the permissionname is „balloon.template.demo“.
 
 Or you can use `balloon.template.*` to grant the player access to all templates.
 
-
-The permission system does only check if the assign is called by the GUI or the `/balloon assign` command. Is does not care if the template is assigned by any of the APIs.
+The permission system does only check if the _assign_ is called by the GUI or the `/balloon assign` command. Is does not care if the template is assigned by any of the APIs.
