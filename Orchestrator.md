@@ -33,6 +33,9 @@ onEnable:
     EnhancedOrchestrator myOrchestrator = new EnhancedOrchestrator(this);
     myOrchestrator.registerAPI();
 
+# Commands
+The "/balloon" command is implemented by using only API functions. Sou you can use all existing commands with you custom orchestrator.
+
 
 
 
