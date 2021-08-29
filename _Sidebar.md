@@ -23,3 +23,4 @@
 > * [[GUI Manager]]
 > * [[Other functions]]
 * [[Advanced Topics]]
+> * [[Orchestrator]]
