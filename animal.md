@@ -1,7 +1,7 @@
 # Overview
 A template can contain one animal. An animal is a "Living Entity" and is identified by its EntityType.
 
-# Parameters in the section "templates.(name).animal"
+# Parameters in the section "templates.(TemplateName).animal"
 ### type
 _Default: CAT_
 
