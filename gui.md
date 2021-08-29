@@ -5,7 +5,7 @@ A GUI has a title and an ordered list of pets. Only pets where the player has th
 
 The special thing about the GUI is, that you perform Text-Output to the player, so you have to define the text in several languages according to your target audicence. Please see [[multilanguage]] for defining multilanguage text.
 
-# Parameter sin the section "gui"
+# Parameters in the section "gui"
 ### gui.title
 This is the title of the GUI. The title is displayed on the top line of the GUI. 
 
