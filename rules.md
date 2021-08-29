@@ -4,17 +4,20 @@ Rules carry the mathematical informations how a balloon should be calculated. On
 Every rule has a name. The name is used to reference the rule in the template definitions.
 
 # Parameters in the section "rules"
-### (RuleName).highAbovePlayer
+The section "rules" contains an unordered list of rules, identified by their RuleName:
+
+## Parameters in the section "rules.(RuleName)"
+### highAbovePlayer
 _Default:  3.0_
 
 Defines the high above the player's baseplate the pet should be positioned to. 
 
-### (RuleName).distanceFromPlayer
+### distanceFromPlayer
 _Default: 1.0_
 
 The distance the pet shoud be away from the player (this means the "radius"). Zero means the pet is positioned directy over the head of the player.
 
-### (RuleName).angleFromPlayerDirection
+### angleFromPlayerDirection
 _Default: 120_
 
 The angle relative to the players view direction the pet should be positioned to.
@@ -23,22 +26,22 @@ The angle relative to the players view direction the pet should be positioned to
 * 180.0 is exact backwards
 * 270.0 means the pet is next to the right shoulder of the player. You can also use "-90.0" instead.
 
-### (RuleName).normalSpeed
+### normalSpeed
 Default: 0.1
 
 This defines the normal speed. The normal speed is used if the baloon is next to the player and only a minimal move is needed. A value of "1.0" means in one Tick (1/20 second) the block moves exact one blocklength.
 
-### (RuleName).switchToFastSpeedAtDistance
+### switchToFastSpeedAtDistance
 _Default: 5.0_
 
 If the balloon is far away from the player, the balloon must increase its speed to not get lost. If the distance between player and pet is more than the given distance (in blocklength), the balloon uses the speed of the player for its own movement.
 
-### (RuleName).enableRisingYWorkaround
+### enableRisingYWorkaround
 _Default: true_
 
 For an unknown reason the Falling Block is not created at the exact location I handover to the spigot API call. The block is created a slight bit above. So I created a workaround to substract the difference before I call the API function. If in a future minecraft version this bug is fixed, you can disable the workaround here.
 
-### (RuleName).isDefault
+### isDefault
 _Default: false_
 
 One rule should be declared as the "default" rule. The default rule is used if no specific rule is given in a template definition.
