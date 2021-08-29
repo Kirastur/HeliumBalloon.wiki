@@ -5,3 +5,5 @@ The configuration has three files:
 3. The "messages.yml" with the translated message strings.
 
 In the following we will focus on the "config.yml".
+
+Plesse select a topic from the navigation bar on the right side of the screen.
