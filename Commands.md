@@ -2,7 +2,8 @@
 Open a GUI (Graphical User Interface) where the calling player can select a template he want to use as a pet.
 
 ### /balloon assign _template_
-Assign a pet to the player calling this command. The pet is identified by its template. Templates are defined in the config.yml. The player needs the template permission for the requested template. If the player already has a pet assigned, the former pet gets removed.
+Assign a pet to the player calling this command. The pet is identified by its template. Templates are defined in the config.yml. You can only assign existing templates. The player needs the template permission for the requested template. If the player already has a pet assigned, the former pet gets removed. If a player has a pet assiged, but the the template gets deleted, the pet will fail silently. The assigment itself is not deleted, so if you add the template lateron, the player will have the pet again.
+
 
 ### /balloon assignother _player_ _template_
 Assign a pet to the given player. Template permissions are not checked.
