@@ -25,4 +25,5 @@
 * [[Advanced Topics]]
 > * [[Orchestrator]]
 > * [[CustomSpawnModifier]]
+> * [[Performance]]
 * [[Final Remarks]]
