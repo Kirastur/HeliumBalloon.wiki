@@ -17,3 +17,12 @@ For support please contact us at discord https://discord.gg/MBJjqUHQHR
 
 ## Homepage
 _comming soon_
+
+## What next?
+For the next versions of HeliumBallon we are planning the following features:
+
+* Improve performance
+* Ballons float up and down
+* Add Style-Support for other animals than cats
+* More balloon types (minecart, flower pot)
+* Port to Nukkit
