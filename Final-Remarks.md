@@ -16,7 +16,7 @@ This can be disabled in plugins/bstats/config.yml. Please see https://bStats.org
 For support please contact us at discord https://discord.gg/MBJjqUHQHR
 
 ## Homepage
-_comming soon_
+https://www.spigotmc.org/resources/heliumballoon.95902
 
 ## What next?
 For the next versions of HeliumBallon we are planning the following features:
