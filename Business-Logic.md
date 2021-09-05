@@ -10,7 +10,7 @@ So we decided to use "Falling Blocks" as base for our pets. Normally a Falling B
 
 Using Living Entities (animals) as part of a pet is only a free bonus.
 
-During plugin development we have focused on building a very reliable pet, so we have implemented a lot of checks to take care that the pet is alwas on the right place. For this, we have designed several the layers of code:
+During plugin development we have focused on building a very reliable pet, so we have implemented a lot of checks to take care that the pet is alwas on the right place. For this, we have designed several the layers of code, each of them with their own checks:
 
 # Element
 An element is repesenting a single Falling Block, or a composition of Falling Blocks with fixed relations, or other Minecraft enitites which can be handled in the same way as Falling Blocks. An Element has four properties:
