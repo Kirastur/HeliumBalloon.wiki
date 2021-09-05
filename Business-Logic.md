@@ -6,7 +6,7 @@ So our goal was to write a plugin wich use only the regular Spigot API and nothi
 * No use of NMS (net.mincecraft.server), so we do not need to bloat the code for every new minecraft version.
 * No use of ProtocolLib.
 
-So we decided to use "Falling Blocks" as base for our pets. Normally a Falling Block is used when a solid block lost his anchor to the other blocks and therefor is falling down (like sand or gravel). But you can create a Falling Block for every material, and you can disable gravity, so they can fly around.
+So we decided to use "Falling Blocks" as base for our pets. Normally a Falling Block is used when a solid block lost his anchor to the other blocks and therefore is falling down (like sand or gravel). But you can create a Falling Block for every material, and you can disable gravity, so they can fly around.
 
 Using Living Entities (animals) as part of a pet is only a free bonus.
 
