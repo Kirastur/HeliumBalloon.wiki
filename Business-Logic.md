@@ -30,7 +30,7 @@ An element has no central management or any movement logic. The Ballon enhances 
 * Calculate the movement (direction and speed)
 * KeepAlive handling
 
-A new central instance, called the "Balloon Manager" keeps a list of all registered Balloons. On every minecraft tick the balloon manager cycles through all balloons, checks their validity, adjust their velocity and triggers the KeepAlive.
+A new central instance, called the "Balloon Manager", keeps a list of all registered Balloons. On every minecraft tick the balloon manager cycles through all balloons, checks their validity, adjust their velocity and triggers the KeepAlive.
 
 The configuration of a balloon is represented by [[templates]]. If the element gets invalid for some reason (e.g. the player has teleported or the balloon gets stucked in the map) the balloon is removed. 
 
