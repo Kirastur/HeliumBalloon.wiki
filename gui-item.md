@@ -1,7 +1,11 @@
 # Overview
-A GUI item repesents a selectable pet in the GUI. 
+A GUI item repesents a selectable pet in the GUI.
 
-# Parameters in the section "gui.(number)"
+# Parameters in the section "gui.items"
+The section "items" contains an unordered list of GuiItems, identified by their Name. In the GUI Menu, the items will be ordered by their name.
+
+## Parameters in the section "gui.items.(Name)"
+
 ### template
 Define the pet (template) this entry is representing.
 
