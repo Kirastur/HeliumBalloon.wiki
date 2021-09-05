@@ -12,6 +12,7 @@
 > * [[walls]]
 > * [[gui]]
 >> * [[gui item]]
+>> * [[gui deassign]]
 > * [[multilanguage]]
 > * [[messages]]
 * [[Business Logic]]
