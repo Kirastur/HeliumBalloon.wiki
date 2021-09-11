@@ -2,6 +2,8 @@
 A template can contain one animal. An animal is a "Living Entity" and is identified by its EntityType.
 
 # Parameters in the section "templates.(TemplateName).animal"
+## Fixed Entries
+These entries are avail and allowed for all kind of entities.
 ### type
 _Default: CAT_
 
@@ -26,18 +28,44 @@ _Default:_
 
 Every template has a central position. This central position is defined by the rule (_distanceFromPlayer_ and _angleFromPlayerDirection_). But the animal can be positioned a bit outside the central position by defining the difference coordinates here.
 
-### cattype
-_Default: none_
+### custom
+_Default: empty_
 
-If the animal is of EntityType "CAT" you can define a dedicated Cat Type here. If no _Cat.Type_ is given, Minecraft select a random type at spawn. Please see the [Spigot API Cat.Type](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/Cat.Type.html) for a list of allowed values.
+A string usable for custom animal extensions. Pleas see the API for more information.
+
+## Entity-Type specific Parameters
+For some animals, you can define a color, style or variant. If they are not specified, in most cases Minecraft selects a random value at spawn. But you can specify it here so that the spawned animal will always look the same. If a special customization is not visible, please check your Resource-Pack, some packs do not have different models for all possible styles or variants.
+
+### cattype
+Valid for: CAT
+Possible values: [Spigot API Cat.Type](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/Cat.Type.html)
+
+### collarColor
+Valid for: CAT, WOLF
+Possible values: [Spigot API DyeColor](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/DyeColor.html)
+_Note: Depending on the Resource-Pack the collar will not be painted_
+
+### foxType
+Valif for: FOX
+Possible values: 
+	HORSECOLOR ("horseColor"),
+	HORSESTYLE ("horseStyle"),
+	LLAMACOLOR ("llamaColor"),
+	MUSHROOMCOWVARIANT ("mushroomCowVariant"),
+	PANDAMAINGENE ("pandaMainGene"),
+	PANDAHIDDENGENE ("pandaHiddenGene"),
+	PARROTVARIANT ("parrotVariant"),
+	RABBITTYPE ("rabbitType"),
+	SHEEPCOLOR ("sheepColor"),
+	TROPICALFISHBODYCOLOR ("tropicalFishBodyColor"),
+	TROPICALFISHPATTERNCOLOR ("tropicalFishPatternColor"),
+	TROPICALFISHPATTERN ("tropicalFishPattern"),
+
+
 
 ### color
 _Default: none_
 
 If the animal EntityType supports a DyeColor, you can define a color here. Please see the [Spigot API DyeColor](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/DyeColor.html) for a list of allowed values. Currently you can set only the CollarColor of a CAT with this option.
 
-### custom
-_Default: empty_
-
-A string usable for custom animal extensions. Pleas see the API for more information.
 
