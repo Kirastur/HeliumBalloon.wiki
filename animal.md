@@ -38,22 +38,54 @@ For some animals, you can define a color, style or variant. If they are not spec
 
 ### cattype
 Valid for: CAT
+
 Possible values: [Spigot API Cat.Type](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/Cat.Type.html)
 
 ### collarColor
 Valid for: CAT, WOLF
+
 Possible values: [Spigot API DyeColor](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/DyeColor.html)
-_Note: Depending on the Resource-Pack the collar will not be painted_
+
+_Note: The default Resource-Pack is not painting the collar_
 
 ### foxType
-Valif for: FOX
-Possible values: 
-	HORSECOLOR ("horseColor"),
-	HORSESTYLE ("horseStyle"),
-	LLAMACOLOR ("llamaColor"),
-	MUSHROOMCOWVARIANT ("mushroomCowVariant"),
-	PANDAMAINGENE ("pandaMainGene"),
-	PANDAHIDDENGENE ("pandaHiddenGene"),
+Valid for: FOX
+
+Possible values: [Spigot API Fox.Type](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/Fox.Type.html)
+
+### horseColor
+Valid for: HORSE
+
+Possible values: [Spigot API Horse.Color](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/Horse.Color.html)
+
+### horseStyle
+Valid for: HORSE
+
+Possible values: [Spigot API Horse.Style](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/Horse.Style.html)
+
+### llamaColor
+Valid for: LLAMA
+
+Possible values: [Spigot API Llama.Color](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/Llama.Color.html)
+
+### mushroomCowVariant
+Valid for: MUSHROOM_COW
+
+Possible values: [Spigot API MushroomCow.Variant](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/MushroomCow.Variant.html)
+
+### pandaMainGene
+Valid for: PANDA
+
+Possible values: [Spigot API Panda.Gene](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/Panda.Gene.html)
+
+### pandaHiddenGene
+Valid for: PANDA
+
+Possible values: [Spigot API Panda.Gene](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/Panda.Gene.html)
+
+_To get a rare brown panda, you must set both genes to BROWN._
+
+
 	PARROTVARIANT ("parrotVariant"),
 	RABBITTYPE ("rabbitType"),
 	SHEEPCOLOR ("sheepColor"),
