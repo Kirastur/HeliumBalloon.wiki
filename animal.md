@@ -85,9 +85,19 @@ Possible values: [Spigot API Panda.Gene](https://hub.spigotmc.org/javadocs/spigo
 
 _To get a rare brown panda, you must set both genes to BROWN._
 
+### parrotVariant
+Valid for: PARROT
 
-	PARROTVARIANT ("parrotVariant"),
-	RABBITTYPE ("rabbitType"),
+Possible values: [Spigot API Parrot.Variant](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/Parrot.Variant.html)
+
+### rabbitType
+Valid for: RABBIT
+
+Possible values: [Spigot API Rabbit.Type](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/Parrot.Variant.html)
+
+Note: We have tamed THE_KILLER_BUNNY, so you can use it as well.
+
+
 	SHEEPCOLOR ("sheepColor"),
 	TROPICALFISHBODYCOLOR ("tropicalFishBodyColor"),
 	TROPICALFISHPATTERNCOLOR ("tropicalFishPatternColor"),
