@@ -39,61 +39,61 @@ For some animals, you can define a color, style or variant. If they are not spec
 ### cattype
 Valid for: CAT
 
-Possible values: [Spigot API Cat.Type](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/Cat.Type.html)
+Possible values: See [Spigot API Cat.Type](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/Cat.Type.html)
 
 ### collarColor
 Valid for: CAT, WOLF
 
-Possible values: [Spigot API DyeColor](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/DyeColor.html)
+Possible values: See [Spigot API DyeColor](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/DyeColor.html)
 
 _Note: The default Resource-Pack is not painting the collar_
 
 ### foxType
 Valid for: FOX
 
-Possible values: [Spigot API Fox.Type](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/Fox.Type.html)
+Possible values: See [Spigot API Fox.Type](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/Fox.Type.html)
 
 ### horseColor
 Valid for: HORSE
 
-Possible values: [Spigot API Horse.Color](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/Horse.Color.html)
+Possible values: See [Spigot API Horse.Color](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/Horse.Color.html)
 
 ### horseStyle
 Valid for: HORSE
 
-Possible values: [Spigot API Horse.Style](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/Horse.Style.html)
+Possible values: See [Spigot API Horse.Style](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/Horse.Style.html)
 
 ### llamaColor
 Valid for: LLAMA
 
-Possible values: [Spigot API Llama.Color](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/Llama.Color.html)
+Possible values: See [Spigot API Llama.Color](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/Llama.Color.html)
 
 ### mushroomCowVariant
 Valid for: MUSHROOM_COW
 
-Possible values: [Spigot API MushroomCow.Variant](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/MushroomCow.Variant.html)
+Possible values: See [Spigot API MushroomCow.Variant](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/MushroomCow.Variant.html)
 
 ### pandaMainGene
 Valid for: PANDA
 
-Possible values: [Spigot API Panda.Gene](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/Panda.Gene.html)
+Possible values: See [Spigot API Panda.Gene](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/Panda.Gene.html)
 
 ### pandaHiddenGene
 Valid for: PANDA
 
-Possible values: [Spigot API Panda.Gene](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/Panda.Gene.html)
+Possible values: See [Spigot API Panda.Gene](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/Panda.Gene.html)
 
 _To get a rare brown panda, you must set both genes to BROWN._
 
 ### parrotVariant
 Valid for: PARROT
 
-Possible values: [Spigot API Parrot.Variant](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/Parrot.Variant.html)
+Possible values: See [Spigot API Parrot.Variant](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/Parrot.Variant.html)
 
 ### rabbitType
 Valid for: RABBIT
 
-Possible values: [Spigot API Rabbit.Type](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/Parrot.Variant.html)
+Possible values: See [Spigot API Rabbit.Type](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/Parrot.Variant.html)
 
 Note: We have tamed THE_KILLER_BUNNY, so you can use it as well.
 
