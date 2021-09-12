@@ -5,7 +5,7 @@ The HeliumBalloonAPI is just a simple wrapper around the Orchestrator to have a 
 
 If you customize one of the Managers, you had to override the appropriate "create..." function and instanciate your own version of the Orchestrator.
 
-Only one orchestrator can register itself an API. You you must set "passiveMode" to "true "in the config [[startup]] section and register yourself using "registerAPI"
+Only one orchestrator can register itself an API. You you must set "passiveMode" to "true "in the config [[startup]] section and register yourself instead using "registerAPI".
 
 # Functions
 ### registerAPI
