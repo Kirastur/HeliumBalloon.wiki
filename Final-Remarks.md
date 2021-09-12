@@ -30,4 +30,7 @@ For the next versions of HeliumBallon we are planning the following features:
 * Store player<=> pet association in a database (rather than player.yml) so you can use the config with multiple servers
 * Ad customization support for Minecraft 1.17 blocks and entities
 * More balloon types (minecart, flower pot)
+* Villager and Illager properties (e.g. profession)
+* Age of animals (e.g. baby)
+* Addon for custom skulls
 * Port to Nukkit
