@@ -2,7 +2,7 @@
 A GUI item repesents a selectable pet in the GUI.
 
 # Parameters in the section "gui.items"
-The section "items" contains an unordered list of GuiItems, identified by their Name. In the GUI Menu, the items will be ordered by their name.
+The section "items" contains an unordered list of GuiItems, identified by their Name. In the GUI Menu, the items will be ordered by their name. Title and Description are [[multilanguage]].
 
 ## Parameters in the section "gui.items.(Name)"
 
