@@ -36,7 +36,7 @@ A string usable for custom animal extensions. Pleas see the API for more informa
 ## Entity-Type specific Parameters
 For some animals, you can define a color, style or variant. If they are not specified, in most cases Minecraft selects a random value at spawn. But you can specify it here so that the spawned animal will always look the same. If a special customization is not visible, please check your Resource-Pack, some packs do not have different models for all possible styles or variants.
 
-### cattype
+### catType
 Valid for: CAT
 
 Possible values: See [Spigot API Cat.Type](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/Cat.Type.html)
@@ -95,19 +95,27 @@ Valid for: RABBIT
 
 Possible values: See [Spigot API Rabbit.Type](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/Parrot.Variant.html)
 
-Note: We have tamed THE_KILLER_BUNNY, so you can use it as well.
+_Note: We have tamed THE_KILLER_BUNNY, so you can use it as well._
 
+### sheepColor
+Valid for: SHEEP
 
-	SHEEPCOLOR ("sheepColor"),
-	TROPICALFISHBODYCOLOR ("tropicalFishBodyColor"),
-	TROPICALFISHPATTERNCOLOR ("tropicalFishPatternColor"),
-	TROPICALFISHPATTERN ("tropicalFishPattern"),
+Possible values: See [Spigot API DyeColor](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/DyeColor.html)
 
+_Note: The Color is bound to "Colorable", not to "Sheep", but HeliumBalloon tests only for "Sheep"._
 
+### tropicalFishBodyColor
+Valid for: TROPICAL_FISH
 
-### color
-_Default: none_
+Possible values: See [Spigot API DyeColor](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/DyeColor.html)
 
-If the animal EntityType supports a DyeColor, you can define a color here. Please see the [Spigot API DyeColor](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/DyeColor.html) for a list of allowed values. Currently you can set only the CollarColor of a CAT with this option.
+### tropicalFishPatternColor
+Valid for: TROPICAL_FISH
 
+Possible values: See [Spigot API DyeColor](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/DyeColor.html)
+
+### tropicalFishPattern
+Valid for: TROPICAL_FISH
+
+Possible values: See [Spigot API TropicalFish.Pattern](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/TropicalFish.Pattern.html)
 
