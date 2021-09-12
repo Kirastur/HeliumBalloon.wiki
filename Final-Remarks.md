@@ -1,6 +1,9 @@
 ## Updates
 There is no auto-update for this plugin.
 
+## Versioning
+During Verison 1 we will add new features and therefore sometimes need to adjust the API or config. The API will be finalized with the release of version 2.
+
 ## Privacy
 The plugin uses bstats to collect statistical data. This contains:
 
