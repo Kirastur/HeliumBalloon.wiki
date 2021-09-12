@@ -33,7 +33,7 @@ Print various statictical infos.
 List all worlds where pets are allowed.
 
 ### balloon reload
-Reload the configuration. Currently active pets are not affected, you must reassign them or login/logout to take effect.
+Reload the configuration and updates all current active pets, walls etc. If the new configuration contains a syntax error, the old configuration is farther used.
 
 ### /balloon purge
 Remove players from the cache which has not logged in for a while.
