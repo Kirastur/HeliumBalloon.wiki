@@ -1,5 +1,5 @@
 # Overview
-You can optionally add a "deassign" item to the GUI. If the player clicks on this item, the current pet gets deassigned. To set this option, create a subsection "deassign" inside the "gui"-section. If this subsection does not exists, this GUI item will not be created.
+You can optionally add a "deassign" item to the GUI. If the player clicks on this item, the current pet gets deassigned. To set this option, create a subsection "deassign" inside the "gui"-section. If this subsection does not exists, this GUI item will not be created. Title and Description are [[multilanguage]].
 
 # Parameters in the section "gui.deassign"
 ### title
