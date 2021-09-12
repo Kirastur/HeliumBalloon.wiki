@@ -24,7 +24,7 @@ The player is allowed to have a pet only in specific worlds. The allowed worlds 
 
 ### hasPlayerPersistentPet
     public boolean hasPlayerPersistentPet(UUID playerUUID)
-The association between player and pet is stored in the "player.yml" file. In that file each player is identified by its UUID. With this function you can check if a player has an entry there. To get the content of the entry, please see [[Player Manager]].
+The association between player and pet is stored in the "player.yml" file. In that file each player is identified by its UUID. With this function you can check if a player has an entry there. To get the content of the entry, please see [[Pet Manager]].
 
 ### reload
     public void reload() throws BalloonException
