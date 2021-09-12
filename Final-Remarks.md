@@ -22,7 +22,9 @@ https://www.spigotmc.org/resources/heliumballoon.95902
 For the next versions of HeliumBallon we are planning the following features:
 
 * Improve performance
-* Ballons float up and down
-* Add Style-Support for other animals than cats
+* Ballons can float up and down (e.g. if idle)
+* Add Style-Support for Blocks
+* Store player<=> pet association in a database (rather than player.yml) so you can use the config with multiple servers
+* Ad customization support for Minecraft 1.17 blocks and entities
 * More balloon types (minecart, flower pot)
 * Port to Nukkit
