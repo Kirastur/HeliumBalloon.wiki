@@ -10,7 +10,7 @@ The special thing about the GUI is, that you perform Text-Output to the player, 
 This is the title of the GUI. The title is displayed in the top line of the GUI. 
 
 ### items
-To let a template displayed in the GUI, you must define it as a GUI-Item. The Item Name is used as the sort order of the list. Only GUI-Items (templates) the player has permission for are dislayed. Plase see [[gui item]] for the style definition of a GUIU item.
+To let a template displayed in the GUI, you must define it as a GUI-Item. The Item Name is used as the sort order of the list. Only GUI-Items (templates) the player has permission for are dislayed. Plase see [[gui item]] for the style definition of a GUI item.
 
 ### deassign
 To provide the GUI with a deassign option, you must add this section to your GUI config. Please see [[gui deassign]] for more information.
