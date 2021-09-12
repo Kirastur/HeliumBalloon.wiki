@@ -28,6 +28,6 @@ The association between player and pet is stored in the "player.yml" file. In th
 
 ### reload
     public void reload() throws BalloonException
-Reloads the rules, templates, walls and GUI settings from "config.yml". The old rules etc. are thrown away if successfull, but existing pets are not changed. The player has to reassign them, teleport or logout/login to get the new pet.
+Reloads the rules, templates, walls and GUI settings from "config.yml" and updates all current pets, walls etc. The old rules etc. are thrown away if successfull. If the new configurations contains a syntax error, the old config is farther used.
 
 
