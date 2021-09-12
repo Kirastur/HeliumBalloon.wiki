@@ -19,6 +19,12 @@ _Default: false_
 
 Define if the Living Entity should be hidden (invisible). This is useful if you need a fake leash, because the leash of an entity is still visible even if you hide the entity itself.
 
+### tamed
+_Default: false_
+
+Define if the Living Entity should me marked as tamed. If set to _true_, the player is also set as owner. This is needeed for some visual effects e.g. for the collar of cats and wolfs.
+
+
 ### x, y and z
 _Default:_
 
@@ -46,7 +52,7 @@ Valid for: CAT, WOLF
 
 Possible values: See [Spigot API DyeColor](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/DyeColor.html)
 
-_Note: The default Resource-Pack is not painting the collar_
+_Note: To display the collar, you must set "tamed" to true_.
 
 ### foxType
 Valid for: FOX
