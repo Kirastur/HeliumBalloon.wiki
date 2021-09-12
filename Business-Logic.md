@@ -1,9 +1,10 @@
 # Overview
 I know there are a lot of plugins in the field using different techniques to make different kinds of objects folling the player as a pet. But allmost all of them are using strange tricks, so they are very minecraft version depending or perform direct data manipulations.
 
-So our goal was to write a plugin wich use only the regular Spigot API and nothing else:
+So our goal was to write a plugin which use only the regular Spigot API and nothing else:
 
 * No use of NMS (net.mincecraft.server), so we do not need to bloat the code for every new minecraft version.
+* No java reflections.
 * No use of ProtocolLib.
 
 So we decided to use "Falling Blocks" as base for our pets. Normally a Falling Block is used when a solid block lost his anchor to the other blocks and therefore is falling down (like sand or gravel). But you can create a Falling Block for every material, and you can disable gravity, so they can fly around.
@@ -15,7 +16,7 @@ During plugin development we have focused on building a very reliable pet, so we
 # Element
 An element is repesenting a single Falling Block, or a composition of Falling Blocks with fixed relations, or other Minecraft enitites which can be handled in the same way as Falling Blocks. An Element has four properties:
 
-* Validity (the underlying Material or Enitity is created or not). This is controlled by "show" or "hide".
+* Validity (if the underlying Material or Enitity is created or not). This is controlled by "show" or "hide".
 * Optional an associated Player
 * Location
 * Velocity
@@ -43,4 +44,4 @@ A pet is a set of persistent balloons. Currently a pet can contain:
 Every player can have only one pet associated at the same time. This association is stored in a separate config file to be persistent across logins. A separate [[Pet Manager]] checks the balloons every second and recreates the balloon if one of them was removed by the business logic.
 
 # Wall
-As wall is a balloon created at startup with no movements. A Falling Block has the same visuals as a normal block but the player can walk through, so you can build passable walls (fake-walls) e.g. as hidden passage.
+A wall is a balloon created at startup with no movements. A Falling Block has the same visuals as a normal block but the player can walk through, so you can build passable walls (fake-walls) e.g. as hidden passage. Only the "Compound" (Falling Block) part of the template is taken, the animal is ignored.
