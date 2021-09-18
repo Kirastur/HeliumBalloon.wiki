@@ -1,4 +1,5 @@
 * [[Overview]]
+* [[Demos]]
 * [[Commands]]
 * [[Permissions]]
 * [[Configuration]]
