@@ -51,7 +51,6 @@ _Default: 0.1_
 
 If the balloon is swinging, the amplitude defines the distance between the central position and the max position. So the distance between topmost position and downmost position is twice the amplitude.
 
-
 ### adjustIllagerY
 _Default: 0.0_
 
@@ -61,6 +60,11 @@ If your pet contains an animal (livingEntity) of type `Illager`, the plugin adju
 _Default: true_
 
 For an unknown reason the Falling Block is not created at the exact location I handover to the spigot API call. The block is created a slight bit above. So I created a workaround to substract the difference before I call the API function. If in a future minecraft version this bug is fixed, you can disable the workaround here.
+
+### enableWarnY64Walls
+_Default: true_
+
+We have found a strange behaviour in minecraft: If a Falling Block is positioned at y=64 and has another Falling Block on top of it, the Falling Block gets invalid after est. 3 Ticks. To prevent this, we have added a warning in the config loader which prohibits positioning walls at this height. You can turn off the warning by setting this flag to false.
 
 ### isDefault
 _Default: false_
@@ -79,5 +83,8 @@ This example shows you a Rule named "default" which should be used as default ru
             normalSpeed: 0.1
             switchToFastSpeedAtDistance: 5.0
             maxAllowedDistance: 9.9
+            oscillatorPeriod: 100
+            oscillatorAmplitude: 0.1
             adjustIllagerY: 0.0
             enableRisingYWorkaround: true     
+            enableWarnY64Walls: true
