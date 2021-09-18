@@ -1,0 +1,8 @@
+During our plugin development we have found some odd behaviour inside minecraft we cannot explain. So we decided to build workarounds for these cases. If you have an idea why this happens or have a better solution, please write me on discord.
+
+## Rising Y on Spawn
+For an unknown reason the Falling Block is not created at the exact location I handover to the spigot API call. The block is created a slight bit above. So we substract the difference before calling the API function. The workaround can be disabled by the rule option _enableRisingYWorkaround_.
+
+## Falling Blocks at height 64
+If a Falling Block is positioned at y=64 and has another Falling Block on top of it, the Falling Block gets invalid after est. 3 Ticks. To prevent this, we have added a warning in the config loader which prohibits positioning walls at this height. You can turn off the warning by the rule option _enableWarnY64Walls_.
+
