@@ -5,7 +5,7 @@ The "Fallong Blocks" are a native part of minecraft. They looks like a solid blo
 1. Build balloons and let them follow the player like a pet (with rope). You can also combine them with other living entities to build e.g. a caged illager following you.
 2. Build hidden pathways by placing Falling Blocks at a fixed position to simulate a solid wall.
 3. Balloons can swing up and down
-5. Permission-System to specity which pet balloon a player is allowed to use.
+5. Permission-System to specify which pet balloon a player is allowed to use.
 6. GUI (Graphical User Interface) to let the player select his pet.
 7. Pet assignments are saved across sessions.
 8. Extreme stable because a lot of checks are implemented to make the balloons reliable.
