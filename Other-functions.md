@@ -25,5 +25,5 @@ Start a manual run of the [[GDPR (DSGVO)]] purge to cleanup the player<->pet ass
 
 ### isDisabled()
     public boolean isDisabled()
-Sanity check to test if the orchestrartor has already shut down the API.
+Sanity check to test if the orchestrator has already shut down the API.
 
