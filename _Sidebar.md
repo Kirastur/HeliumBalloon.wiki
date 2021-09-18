@@ -28,4 +28,5 @@
 > * [[Orchestrator]]
 > * [[CustomSpawnModifier]]
 > * [[Performance]]
+> * [[Bugs and Workarounds]]
 * [[Final Remarks]]
