@@ -41,11 +41,21 @@ _Default: 9.9_
 
 If the balloon is more then the given distance away from the target location, the balloon will be destroyed and recreated at the target location. This is a failsafe if something unexpected happens which cannot catched up by the fastspeed mode. Default value is choosen as 9.9 because the maximum length of a leash is 10.0
 
+### oscillatorPeriod
+_Default: 100_
+
+A balloon can swing up and down (oscillating). Here you can define how fast the ballon should swing. A period is the time when the balloon starts at the topmost position moving down and up until it reaches the topmost position again. The value is given in Ticks (1/20 second).
+
+### oscillatorAmplitude
+_Default: 0.1_
+
+If the balloon is swinging, the amplitude defines the distance between the central position and the max position. So the distance between topmost position and downmost position is twice the amplitude.
+
+
 ### adjustIllagerY
 _Default: 0.0_
 
 If your pet contains an animal (livingEntity) of type `Illager`, the plugin adjusts the Illager's pitch to move the head up and down so that the eyes of the Illager are pointing to the eyes of the player. But sometimes (as in our example _demo1_) the Illager is positioned slight above the ground, so the calculation looks strange in some situatons. So we have added the option to adjust the eyehight of the Illager.
-
 
 ### enableRisingYWorkaround
 _Default: true_
