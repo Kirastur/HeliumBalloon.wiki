@@ -24,8 +24,6 @@ https://www.spigotmc.org/resources/heliumballoon.95902
 ## What next?
 For the next versions of HeliumBallon we are planning the following features:
 
-* Improve performance
-* Ballons can float up and down (e.g. if idle)
 * Add Style-Support for Blocks
 * Store player<=> pet association in a database (rather than player.yml) so you can use the config with multiple servers
 * Add customization support for Minecraft 1.17 blocks and entities
@@ -33,4 +31,5 @@ For the next versions of HeliumBallon we are planning the following features:
 * Villager and Illager properties (e.g. profession)
 * Age of animals (e.g. baby)
 * Addon for custom skulls
+* Improve API for better customization
 * Port to Nukkit
