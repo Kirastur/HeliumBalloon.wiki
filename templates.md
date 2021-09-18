@@ -10,6 +10,11 @@ _Default: The rule which is marked as "default"_
 
 Set the rule for this template (see [[rules]]).
 
+### oscillating
+_Default: false_
+
+Let the balloon swing up and down. The frequency and amplitude are taken from the rule.
+
 ### animal
 _Default: No animal_
 
