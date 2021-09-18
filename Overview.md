@@ -1,5 +1,5 @@
 # Introduction
-The "Fallong Blocks" are a native part of minecraft. They looks like a solid block, but can pass through most entities without colliding. Their position is not limit to block boundaries. Normally a Falling Block is the entity form of block that appears when a gravity-affected block loses its support. But you can make other funny stuff with them, e.g. let them fly around or simulate a solid but passable wall. This plugin uses Falling Blocks for some powerfull effects.
+The "Falling Blocks" are a native part of minecraft. They looks like a solid block, but can pass through most entities without colliding. Their position is not limit to block boundaries. Normally a Falling Block is the entity form of block that appears when a gravity-affected block loses its support. But you can make other funny stuff with them, e.g. let them fly around or simulate a solid but passable wall. This plugin uses Falling Blocks for some powerfull effects.
 
 # Features
 1. Build balloons and let them follow the player like a pet (with rope). You can also combine them with other living entities to build e.g. a caged illager following you.
@@ -12,7 +12,7 @@ The "Fallong Blocks" are a native part of minecraft. They looks like a solid blo
 9. Multiworld support by using Regex for the worldname.
 10. Powerfull API to control almost everything with function calls.
 11. Multi-Language support.
-12. This plugin does not use NMS or ProtocolLib, only plain Spigot API. So it is very compatible across minecraft versions.
+12. This plugin does not use NMS, Reflection or ProtocolLib, only plain Spigot API. So it is very compatible across minecraft versions.
 
 # First Steps
 For a quick test do the following:
