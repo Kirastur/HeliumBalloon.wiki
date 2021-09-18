@@ -1,9 +1,9 @@
 In the default config we have created some demos for you showing the different features of HeliumBalloon. To use the demos, please perform the following steps
 
-* If you are upgrading from a previous version of HeliumBalloon, plese dele the old config directory. The new config files are then created automatically at next server start.
-* Set your player as OP ("op <Spielername>"). To use a template, you must grant your player the permission ("balloon.template.demo1", balloon.template.demo2".). Beeding an OP simplifies test, becase he has automatically permission to all templates
-* Enter "/balloon gui" and select a demp pet.
-* Vist the plugin's config.yaml and learn how the pet is configured there
+* If you are upgrading from a previous version of HeliumBalloon, plese delete the old config directory. The new config files are then created automatically at next server start.
+* Set your player as OP ("op _Playername_"). To use a template, you must grant your player the apropriate template permission (`balloon.template.demo1`, `balloon.template.demo2`, etc.). Beeing an OP simplifies test, because he has automatically permission to all templates.
+* Enter "/balloon gui" and select a demo pet.
+* Visit the plugin's _config.yaml_ and learn how the pet is configured there.
 
 ### demo1
 * Combining Falling Blocks with Living Entities
