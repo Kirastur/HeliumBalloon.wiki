@@ -6,3 +6,6 @@ For an unknown reason the Falling Block is not created at the exact location I h
 ## Falling Blocks at height 64
 If a Falling Block is positioned at y=64 and has another Falling Block on top of it, the Falling Block gets invalid after est. 3 Ticks. To prevent this, we have added a warning in the config loader which prohibits positioning walls at this height. You can turn off the warning by the rule option _enableWarnY64Walls_.
 
+## Living Entity delay
+If you command a Living Entity to move to anover position by using _Entity.setVelocity_, the instruction is delayed for est. 3 Ticks. If you have a pet containing of Falling Blocks and a Living Entity, their movements get out of sync. To avoid this, all movement instructions for Falling Blocks are manually delayed for 3 Ticks.
+
