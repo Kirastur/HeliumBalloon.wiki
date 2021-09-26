@@ -28,8 +28,8 @@ For the next versions of HeliumBallon we are planning the following features:
 * Villager and Illager properties (e.g. profession)
 * Biome Support
 * Store player<=> pet association in a database (rather than player.yml) so you can use the config with multiple servers
-* More balloon types (minecart, flower pot, particles)
+* More balloon types (minecart, flower pot)
 * Age of animals (e.g. baby)
-* Addon for custom skulls
+* Addon for custom skulls and particles
 * Improve API for better customization
 * Port to Nukkit
