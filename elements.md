@@ -31,14 +31,17 @@ A string usable for custom element extensions. Pleas see the API for more inform
 ## Block specific Parameters
 For some Falling Blocks, you can define a direction, type or shape. If they are not specified, in most cases Minecraft selects a default value at spawn. But you can specify it here so that the spawned Bloks look like more what you want. 
 
-### half
-_Default: none_
+### bisectedHalf
+_Valid for: Door, SmallDripleaf, Stairs, TrapDoor_
 
-If the material implements the _Bisected_ interface (e.g. Doors), you can define if the current block shoud be the top half or the bottom half. Please see the [Spigot API Bisected.Half](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/block/data/Bisected.Half.html) for a list of allowed values.
+If the material implements the _Bisected_ interface, you can define if the current block shoud be the top half or the bottom half. Please see the [Spigot API Bisected.Half](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/block/data/Bisected.Half.html) for a list of allowed values.
+
+### bellAttachment
+_Valid for: Bell_
+
+A Bell can be mounted on a ceeling, wall etc. In Falling Blocks, only the mounting is visible, not the bell itself. But you can use the suspension to "mount" other things. Please see the [Spigot API Bell.Attachment](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/block/data/type/Bell.Attachment.html) for list of allowed values.
 
 ### slab
-_Default: none_
-
 If the material implements the _Slap_ interface (e.g. a wooden slab or stone slab), you can define if the slab shoud occupy the top, the bottom or the complete block. Please see the [Spigot API Slab.Type](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/block/data/type/Slab.Type.html) for a list of allowed values.
 
 ### face
