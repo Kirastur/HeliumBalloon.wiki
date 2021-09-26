@@ -41,11 +41,16 @@ _Valid for: Bell_
 
 A Bell can be mounted on a ceeling, wall etc. In Falling Blocks, only the mounting is visible, not the bell itself. But you can use the suspension to "mount" other things. Please see the [Spigot API Bell.Attachment](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/block/data/type/Bell.Attachment.html) for list of allowed values.
 
+### blockFace
+_Valid for: Bed, Button, Door, Pimpkin, Stairs, TrapDoor and many more_
+
+If the material implements the _Directional_ interface , you can define the face of the block. Please see the [Spigot API Blockface](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/block/BlockFace.html) for a list of allowed values.
+
+### doorHinge
+_Valid for: Door_
+
+Every door has has a hinge (left or right), which you can set here. Please see the [Spigot API Door.Hinge](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/block/data/type/Door.Hinge.html) for a list of allowed values.
+
 ### slab
 If the material implements the _Slap_ interface (e.g. a wooden slab or stone slab), you can define if the slab shoud occupy the top, the bottom or the complete block. Please see the [Spigot API Slab.Type](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/block/data/type/Slab.Type.html) for a list of allowed values.
-
-### face
-_Default: none_
-
-If the material implements the _Directional_ interface (e.g. stairs or doors), you can define the face of the block. Please see the [Spigot API Blockface](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/block/BlockFace.html) for a list of allowed values.
 
