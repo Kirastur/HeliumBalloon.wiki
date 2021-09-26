@@ -29,7 +29,12 @@ _Default: empty_
 A string usable for custom element extensions. Pleas see the API for more information.
 
 ## Block specific Parameters
-For some Falling Blocks, you can define a direction, type or shape. If they are not specified, in most cases Minecraft selects a default value at spawn. But you can specify it here so that the spawned Bloks look like more what you want. 
+For some Falling Blocks, you can define a direction, type or shape. If they are not specified, in most cases Minecraft selects a default value at spawn. But you can specify it here so that the spawned Bloks look like more what you want. You can have a look at [PaperPC Materials](https://papermc.io/javadocs/paper/1.17/org/bukkit/Material.html) to get a hint which Block is using which Block Data Type.
+
+### axis
+_Valid for: Chain, Log, Planks, Wood, Bone Block, Hey Block, Pillar, and some more_
+
+If the material implements the _Orientable_ interface, you can define the axis the block aligns to. Please see the [Spigot API Axis](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Axis.html) for a list of allowed values.
 
 ### bisectedHalf
 _Valid for: Door, SmallDripleaf, Stairs, TrapDoor_
@@ -42,7 +47,7 @@ _Valid for: Bell_
 A Bell can be mounted on a ceeling, wall etc. In Falling Blocks, only the mounting is visible, not the bell itself. But you can use the suspension to "mount" other things. Please see the [Spigot API Bell.Attachment](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/block/data/type/Bell.Attachment.html) for list of allowed values.
 
 ### blockFace
-_Valid for: Bed, Button, Door, Pimpkin, Stairs, TrapDoor and many more_
+_Valid for: Bed, Button, Door, Pumpkin, Stairs, TrapDoor and many more_
 
 If the material implements the _Directional_ interface , you can define the face of the block. Please see the [Spigot API Blockface](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/block/BlockFace.html) for a list of allowed values.
 
@@ -82,7 +87,7 @@ _Valid for: Lantern_
 If the material is of type  _Lantern_, you can define if the block has an uplink to a potential ceiling. Valid values are `true` and `false`.
 
 ### hasEye
-Valid for: EndPortalFrame
+_Valid for: EndPortalFrame_
 
 If the material is of type  _EndPortLFrame_, you can define if the block should have eyes. Valid values are `true` and `false`.
 
