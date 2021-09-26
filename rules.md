@@ -27,7 +27,7 @@ The angle relative to the players view direction the pet should be positioned to
 * 270.0 means the pet is next to the right shoulder of the player. You can also use "-90.0" instead.
 
 ### normalSpeed
-Default: 0.1
+_Default: 0.1_
 
 This defines the normal speed. The normal speed is used if the baloon is next to the player and only a minimal move is needed. A value of "1.0" means in one Tick (1/20 second) the block moves exact one blocklength.
 
@@ -50,6 +50,12 @@ A balloon can swing up and down (oscillating). Here you can define how fast the 
 _Default: 0.1_
 
 If the balloon is swinging, the amplitude defines the distance between the central position and the max position. So the distance between topmost position and downmost position is twice the amplitude.
+
+### blockDelay
+_Default: 4_
+
+To synchronize the movement between Falling Blocks and Living Entities we had to delay block movements. The default value is suitable for most animals (we haven't found one where it does not fit), but because the delay is determined experimentally, we decided to make it configurable. Please see [[Bugs and Workarounds]] for more information.
+
 
 ### adjustIllagerY
 _Default: 0.0_
@@ -85,6 +91,7 @@ This example shows you a Rule named "default" which should be used as default ru
             maxAllowedDistance: 9.9
             oscillatorPeriod: 100
             oscillatorAmplitude: 0.1
+            blockDelay: 4
             adjustIllagerY: 0.0
             enableRisingYWorkaround: true     
             enableWarnY64Walls: true
