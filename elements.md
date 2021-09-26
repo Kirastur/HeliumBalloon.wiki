@@ -56,7 +56,12 @@ _Valid for: Button, Lever, Torch, Trapdoor, and many more_
 
 If the material implements the _Attachable_ interface, you can define the face where this block is attached to the master block. Please see the [Spigot API FaceAttachable.AttachedFace](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/block/data/FaceAttachable.AttachedFace.html) for a list of allowed values.
 
+### slabType
+_Valid for: Slab_
 
-### slab
 If the material implements the _Slap_ interface (e.g. a wooden slab or stone slab), you can define if the slab shoud occupy the top, the bottom or the complete block. Please see the [Spigot API Slab.Type](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/block/data/type/Slab.Type.html) for a list of allowed values.
 
+### stairsShape
+_Valid for: Stairs_
+
+If the material implements the _Stairs_ interface (e.g. oak stairs or stone stairs), you can define the orientation of the corners used for construction. Please see the [Spigot API Stairs.Shape](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/block/data/type/Stairs.Shape.html) for a list of allowed values.
