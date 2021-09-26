@@ -65,3 +65,24 @@ If the material implements the _Slap_ interface (e.g. a wooden slab or stone sla
 _Valid for: Stairs_
 
 If the material implements the _Stairs_ interface (e.g. oak stairs or stone stairs), you can define the orientation of the corners used for construction. Please see the [Spigot API Stairs.Shape](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/block/data/type/Stairs.Shape.html) for a list of allowed values.
+
+### isOpen
+_Valid for: Door, Gate, TrapDoor_
+
+If the material implements the _Openable_ interface you can define if the block should be opend or closed. Valid values are `true` and `false`.
+
+### isLit
+_Valid for: Campfire, Candle, Furnace, RedstoneWallTorch_
+
+If the material implements the _Lightable_ interface you can define if the block is emitting light. Valid values are `true` and `false`.
+
+### isHanging
+_Valid for: Lantern_
+
+If the material is of type  _Lantern_, you can define if the block has an uplink to a potential ceiling. Valid values are `true` and `false`.
+
+### hasEye
+Valid for: EndPortalFrame
+
+If the material is of type  _EndPortLFrame_, you can define if the block should have eyes. Valid values are `true` and `false`.
+
