@@ -51,6 +51,12 @@ _Valid for: Door_
 
 Every door has has a hinge (left or right), which you can set here. Please see the [Spigot API Door.Hinge](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/block/data/type/Door.Hinge.html) for a list of allowed values.
 
+### attachedFace
+_Valid for: Button, Lever, Torch, Trapdoor, and many more_
+
+If the material implements the _Attachable_ interface, you can define the face where this block is attached to the master block. Please see the [Spigot API FaceAttachable.AttachedFace](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/block/data/FaceAttachable.AttachedFace.html) for a list of allowed values.
+
+
 ### slab
 If the material implements the _Slap_ interface (e.g. a wooden slab or stone slab), you can define if the slab shoud occupy the top, the bottom or the complete block. Please see the [Spigot API Slab.Type](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/block/data/type/Slab.Type.html) for a list of allowed values.
 
