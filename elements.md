@@ -4,11 +4,32 @@ A template can contain elements. For example a template consists of a lantern an
 # Parameters in section "templates.(TemplateName).elements"
 The section "elements" contains an unordered list of elements, identified by their ElemnentName:
 
-## Parameters in section "... elements.(ElementName)"
+# Parameters in section "... elements.(ElementName)"
+
+## Fixed Entries
+These entries are avail and allowed for all kind of Falling Blocks.
+
 ### material
 _Default: STONE_
 
 Define the Material for the Block. You cannot use AIR here. Please see the [Spigot API Material](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html) for a list of valid values.
+
+### x, y, z
+_Default:_
+
+    x: 0.0
+    y: 0.0
+    z: 0.0
+
+Every template has a central position. This central position is defined by the rule (_distanceFromPlayer_ and _angleFromPlayerDirection_). But the element can be positioned a bit outside the central position by defining the difference coordinates here.
+
+### custom
+_Default: empty_
+
+A string usable for custom element extensions. Pleas see the API for more information.
+
+## Block specific Parameters
+For some Falling Blocks, you can define a direction, type or shape. If they are not specified, in most cases Minecraft selects a default value at spawn. But you can specify it here so that the spawned Bloks look like more what you want. 
 
 ### half
 _Default: none_
@@ -25,16 +46,3 @@ _Default: none_
 
 If the material implements the _Directional_ interface (e.g. stairs or doors), you can define the face of the block. Please see the [Spigot API Blockface](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/block/BlockFace.html) for a list of allowed values.
 
-### x, y, z
-_Default:_
-
-    x: 0.0
-    y: 0.0
-    z: 0.0
-
-Every template has a central position. This central position is defined by the rule (_distanceFromPlayer_ and _angleFromPlayerDirection_). But the element can be positioned a bit outside the central position by defining the difference coordinates here.
-
-### custom
-_Default: empty_
-
-A string usable for custom element extensions. Pleas see the API for more information.
