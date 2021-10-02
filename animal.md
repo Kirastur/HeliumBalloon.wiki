@@ -43,85 +43,91 @@ A string usable for custom animal extensions. Pleas see the API for more informa
 For some animals, you can define a color, style or variant. If they are not specified, in most cases Minecraft selects a random value at spawn. But you can specify it here so that the spawned animal will always look the same. If a special customization is not visible, please check your Resource-Pack, some packs do not have different models for all possible styles or variants.
 
 ### catType
-Valid for: CAT
+_Valid for: CAT_
 
 Possible values: See [Spigot API Cat.Type](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/Cat.Type.html)
 
 ### collarColor
-Valid for: CAT, WOLF
+_Valid for: CAT, WOLF_
 
 Possible values: See [Spigot API DyeColor](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/DyeColor.html)
 
 _Note: To display the collar, you must set "tamed" to true_.
 
 ### foxType
-Valid for: FOX
+_Valid for: FOX_
 
 Possible values: See [Spigot API Fox.Type](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/Fox.Type.html)
 
 ### horseColor
-Valid for: HORSE
+_Valid for: HORSE_
 
 Possible values: See [Spigot API Horse.Color](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/Horse.Color.html)
 
 ### horseStyle
-Valid for: HORSE
+_Valid for: HORSE_
 
 Possible values: See [Spigot API Horse.Style](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/Horse.Style.html)
 
 ### llamaColor
-Valid for: LLAMA
+_Valid for: LLAMA_
 
 Possible values: See [Spigot API Llama.Color](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/Llama.Color.html)
 
 ### mushroomCowVariant
-Valid for: MUSHROOM_COW
+_Valid for: MUSHROOM_COW_
 
 Possible values: See [Spigot API MushroomCow.Variant](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/MushroomCow.Variant.html)
 
 ### pandaMainGene
-Valid for: PANDA
+_Valid for: PANDA_
 
 Possible values: See [Spigot API Panda.Gene](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/Panda.Gene.html)
 
 ### pandaHiddenGene
-Valid for: PANDA
+_Valid for: PANDA_
 
 Possible values: See [Spigot API Panda.Gene](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/Panda.Gene.html)
 
 _To get a rare brown panda, you must set both genes to BROWN._
 
 ### parrotVariant
-Valid for: PARROT
+_Valid for: PARROT_
 
 Possible values: See [Spigot API Parrot.Variant](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/Parrot.Variant.html)
 
 ### rabbitType
-Valid for: RABBIT
+_Valid for: RABBIT_
 
 Possible values: See [Spigot API Rabbit.Type](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/Parrot.Variant.html)
 
 _Note: We have tamed THE_KILLER_BUNNY, so you can use it as well._
 
 ### sheepColor
-Valid for: SHEEP
+_Valid for: SHEEP_
 
 Possible values: See [Spigot API DyeColor](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/DyeColor.html)
 
 _Note: The Color is bound to "Colorable", not to "Sheep", but HeliumBalloon tests only for "Sheep"._
 
 ### tropicalFishBodyColor
-Valid for: TROPICAL_FISH
+_Valid for: TROPICAL_FISH_
 
 Possible values: See [Spigot API DyeColor](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/DyeColor.html)
 
 ### tropicalFishPatternColor
-Valid for: TROPICAL_FISH
+_Valid for: TROPICAL_FISH_
 
 Possible values: See [Spigot API DyeColor](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/DyeColor.html)
 
 ### tropicalFishPattern
-Valid for: TROPICAL_FISH
+_Valid for: TROPICAL_FISH_
 
 Possible values: See [Spigot API TropicalFish.Pattern](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/TropicalFish.Pattern.html)
+
+### villagerType
+Valid for: Villager
+
+The clothing of the Villager depends on the region he lives, e.g. a Snow-Villager looks like an Inuit or a Desert-Villar like a Bedouin. Please see [Spigot API Villager.Type](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/Villager.Type.html) for al list of possible values.
+
 
