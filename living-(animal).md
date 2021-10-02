@@ -1,7 +1,9 @@
 # Overview
-A template can contain one animal. An animal is a "Living Entity" and is identified by its EntityType.
+A template can contain one Living Entity. The Entity and is identified by its EntityType.
 
-# Parameters in the section "templates.(TemplateName).animal"
+**Important: Before HeliumBalloon Version 1.5 this section was named _animal_, but with the introduction of villager propertries we renamed this to _living_. Please update your config if you are migrating from an older version of HeliumBalloon**
+
+# Parameters in the section "templates.(TemplateName).living"
 ## Fixed Entries
 These entries are avail and allowed for all kind of entities.
 ### type
@@ -13,6 +15,8 @@ Define the EntityType, e.g. "CAT" or "EVOKER". Only Living Entities are allowed 
 _Default: false_
 
 Define if the Living Entity should be bound with a leash to the player.
+
+_Note: You cannot set a leash to a villager, because they are friends._
 
 ### hidden
 _Default: false_
@@ -140,5 +144,17 @@ _Valid for: Villager_
 
 The level of the Villager is the rank he holds in his profession. His clothes vary a little with his level. Valid values are 1-5.
 
+# Example
+The following example repesents a cat staying on a red carped:
 
-
+    templates:
+        demo4:
+            living:
+                type: CAT
+                cattype: CALICO
+                collarColor: BLUE
+                tamed: true
+            elements:
+                floor:
+                    material: RED_CARPET
+                    y: -0.06
