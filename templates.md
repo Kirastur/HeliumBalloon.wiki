@@ -15,10 +15,10 @@ _Default: false_
 
 Let the balloon swing up and down. The frequency and amplitude are taken from the rule.
 
-### animal
-_Default: No animal_
+### living
+_Default: No living entity_
 
-A template can contain a "living entity", e.g. a cat. Only one animal is allowed (see [[animal]]).
+A template can contain a "living entity", e.g. a cat. This can be an animal, a villager or any other mob. Only one living entity is allowed (see [[living (animal)]]).
 
 ### elements
 _Default: No elements_
