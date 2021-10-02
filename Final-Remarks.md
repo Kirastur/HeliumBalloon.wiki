@@ -25,10 +25,10 @@ https://www.spigotmc.org/resources/heliumballoon.95902
 For the next versions of HeliumBallon we are planning the following features:
 
 * Add customization support for Minecraft 1.17 blocks and entities
-* Villager and Illager properties (e.g. profession)
-* Biome Support
 * Store player<=> pet association in a database (rather than player.yml) so you can use the config with multiple servers
-* More balloon types (minecart, flower pot)
+* More balloon types
+* More use cases (e.g. chairlift)
+* Overcome the limit of one balloon type per pet
 * Age of animals (e.g. baby)
 * Addon for custom skulls and particles
 * Improve API for better customization
