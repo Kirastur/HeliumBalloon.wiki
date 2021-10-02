@@ -42,7 +42,7 @@ The following template definition represents a caged Evoker:
     templates:
         demo1:
             rule: demo1
-            animal:
+            living:
                 type: EVOKER
                 leash: true
             elements:
