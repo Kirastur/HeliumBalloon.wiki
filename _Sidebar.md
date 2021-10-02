@@ -8,7 +8,7 @@
 > * [[worlds]]
 > * [[rules]]
 > * [[templates]]
->> * [[animal]]
+>> * [[living (animal)]]
 >> * [[elements]]
 >> * [[minecart]]
 > * [[walls]]
