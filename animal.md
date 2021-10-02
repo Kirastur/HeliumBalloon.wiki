@@ -126,8 +126,19 @@ _Valid for: TROPICAL_FISH_
 Possible values: See [Spigot API TropicalFish.Pattern](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/TropicalFish.Pattern.html)
 
 ### villagerType
-Valid for: Villager
+_Valid for: Villager_
 
-The clothing of the Villager depends on the region he lives, e.g. a Snow-Villager looks like an Inuit or a Desert-Villar like a Bedouin. Please see [Spigot API Villager.Type](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/Villager.Type.html) for al list of possible values.
+The clothing of the Villager depends on the region he lives in, e.g. a Snow-Villager looks like an Inuit or a Desert-Villar like a Bedouin. Please see [Spigot API Villager.Type](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/Villager.Type.html) for al list of possible values.
+
+### villagerProfession
+_Valid for: Villager_
+
+The profession (job) of the Villager is represented by the clothes he is wearing. Please see [Spigot API Villager.Profession](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/Villager.Profession.html) for a list of possible valuies.
+
+### villagerLevel
+_Valid for: Villager_
+
+The level of the Villager is the rank he holds in his profession. His clothes vary a little with his level. Valid values are 1-5.
+
 
 
