@@ -10,6 +10,7 @@
 > * [[templates]]
 >> * [[animal]]
 >> * [[elements]]
+>> * [[minecart]]
 > * [[walls]]
 > * [[gui]]
 >> * [[gui item]]
