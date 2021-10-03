@@ -1,7 +1,7 @@
 # Overview
 The player can summon a pet only in specific worlds. This does not affect walls or custom balloons.
 
-You have an include-list and an exclude list. Worlds on the exclude-listz tape precedence over worlds on the include-list.
+You have an include-list and an exclude list. Worlds on the exclude-list tape precedence over worlds on the include-list.
 
 # Parameters in the section "worlds"
 ### includeAllWorlds
