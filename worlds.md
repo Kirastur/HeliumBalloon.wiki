@@ -16,9 +16,9 @@ Set a list of worlds names where using a pet is allowed. World names are checked
 Set a list of worlds names where using a pet is forbidden, regardless of the include-settings.
 
 # Example
-The following example will allow pets on the overworld ("world"), but forbide them in the nether and the end.
+The following example will allow pets on the default overworld ("world"), but forbide them in the nether and the end.
     worlds:
-        includeAllWorlds: galse
+        includeAllWorlds: false
         include:
             - world
         exclude:
