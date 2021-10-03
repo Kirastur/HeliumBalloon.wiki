@@ -17,6 +17,7 @@ Set a list of worlds names where using a pet is forbidden, regardless of the inc
 
 # Example
 The following example will allow pets on the default overworld ("world"), but forbide them in the nether and the end.
+
     worlds:
         includeAllWorlds: false
         include:
