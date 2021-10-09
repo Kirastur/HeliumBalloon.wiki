@@ -54,7 +54,19 @@ If the balloon is swinging, the amplitude defines the distance between the centr
 ### blockDelay
 _Default: 4_
 
-To synchronize the movement between Falling Blocks and Living Entities we had to delay block movements. The default value is suitable for most animals (we haven't found one where it does not fit), but because the delay is determined experimentally, we decided to make it configurable. Please see [[Bugs and Workarounds]] for more information.
+To synchronize the movement between Falling Blocks and other pet elements we had to delay block movements. The default value is suitable for most purposes, but because the delay is determined experimentally, we decided to make it configurable. Please see [[Bugs and Workarounds]] for more information.
+
+
+### livingDelay
+_Default: 1_
+
+To synchronize the movement between Living Entities and other pet elements (e.g. minecarts) we had to delay the movement of Living Entities. The default value is suitable for most animals (we haven't found one where it does not fit), but because the delay is determined experimentally, we decided to make it configurable. Please see [[Bugs and Workarounds]] for more information.
+
+
+### minecartDelay
+_Default: 0_
+
+The minecart is the object with the lowest inertia we found, so this object do not need a delay. But because the delay is determined experimentally, we decided to make it configurable. Please see [[Bugs and Workarounds]] for more information.
 
 
 ### adjustIllagerY
@@ -92,6 +104,8 @@ This example shows you a Rule named "default" which should be used as default ru
             oscillatorPeriod: 100
             oscillatorAmplitude: 0.1
             blockDelay: 4
+            livingDelay: 0
+            minecartDelay: 0
             adjustIllagerY: 0.0
             enableRisingYWorkaround: true     
             enableWarnY64Walls: true
