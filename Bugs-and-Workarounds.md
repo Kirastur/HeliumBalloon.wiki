@@ -9,6 +9,7 @@ If a Falling Block is positioned at y=64 and has another Falling Block on top of
 Out warning is only a hint that the compound could (!) run into this problem, not that it realy will do. Several factors have to come together for the effect to be triggered, but we check only for the position. If you realy need a wall ad this position, try to disable our warning and have a look if one wallblocks is flickering.
 It costs a lot of CPU load to regenerate the block again and again, so you should realy avoid this situation.
 
-## Living Entity delay
+## Synchronizing (movement delay)
+If your pet consists of more than one element (e.g. a Falling Block and an Living Entity), you must synchronize the movement between them. Different object in minecraft has a different inertia and therefore a different acceleation and delay.
 If you command a Living Entity to move to anover position by using _Entity.setVelocity_, the instruction is delayed for est. 4 Ticks. If you have a pet containing of Falling Blocks and a Living Entity, their movements get out of sync. To avoid this, all movement instructions for Falling Blocks are manually delayed. The value of the delay is customizable using the rule option _blockDelay_.
 
