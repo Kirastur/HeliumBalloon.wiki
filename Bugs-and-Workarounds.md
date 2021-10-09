@@ -10,6 +10,10 @@ Out warning is only a hint that the compound could (!) run into this problem, no
 It costs a lot of CPU load to regenerate the block again and again, so you should realy avoid this situation.
 
 ## Synchronizing (movement delay)
-If your pet consists of more than one element (e.g. a Falling Block and an Living Entity), you must synchronize the movement between them. Different object in minecraft has a different inertia and therefore a different acceleration and delay.
-If you command a Living Entity to move to anover position by using _Entity.setVelocity_, the instruction is delayed for est. 4 Ticks. If you have a pet containing of Falling Blocks and a Living Entity, their movements get out of sync. To avoid this, all movement instructions for Falling Blocks are manually delayed. The value of the delay is customizable using the rule option _blockDelay_.
+If your pet consists of more than one element (e.g. a Falling Block and an Living Entity), you must synchronize the movement between them. Different objects in minecraft have a different inertia and therefore a different acceleration and delay, so their movement gets out of sync if commanded with the same velocity.
+To overcome this, we have added a delay for every type (Falling Flock, Living Entity and Minecart) in the [[rules]].
+
+Between Falling Block and Living Entity, a delay of 3 seems to be the optimal value. But with minecart, the result is not optimal. We get the best result with a delay of "1" between Minecart and Living Entiry. But it depends on your pet design, so perhaps other values are better for you. 
+
+If you don't have a Minecart (or Living Entity) in your pet, you can speed up your pet by reducing the delay in total. 
 
