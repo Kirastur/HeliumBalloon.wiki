@@ -91,3 +91,51 @@ _Valid for: EndPortalFrame_
 
 If the material is of type  _EndPortLFrame_, you can define if the block should have eyes. Valid values are `true` and `false`.
 
+# Examples
+### Elements as pet
+The following example describes a lantern with a chain. This pet follows the player at the angle and distance given in the _rule_.
+
+    rules:
+        demo2:
+            highAbovePlayer: 3.0
+            distanceFromPlayer: 1.0
+            angleFromPlayerDirection: 120
+
+    templates:
+        demo2:
+            rule: demo2
+            elements:
+                body:
+                    material: LANTERN
+                rope:
+                    material: CHAIN
+                    y: -1
+
+
+### Building a GUI-Element for this pet
+In a later chapter ([[gui]]) we describe how you can build up a GUI where the player can select a pet he has the permission for. To setup a gui with only this latern, you can use the following additional configuration:
+
+    gui:
+        title: "Pets"
+        deassign:
+            title: "No pet"
+            description: "deassign the actual pet"
+        items:
+            demo2:
+                template: demo2
+                title: "Lantern"
+                description: "Flying lantern"
+                icon: LANTERN
+
+### Elements as wall
+Instead of letting the elements following a player, you can place them at a fixed position, e.g. to buid up a passable wall. Or you can build an "arrow sign" with blocks and let the compound swing up and down to attract the attention of the player. Or you can build an "arrow sign" with blocks and let the composite swing up and down to attract the attention of the player.
+
+    walls: 
+        demowall2:
+            template: demo2
+            worlds: ^world$
+            x: -171
+            y: 89
+            z: 339
+
+(In the template set _oscillating_ to _true_ or _false_ according to your need)
