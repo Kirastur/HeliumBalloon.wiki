@@ -4,6 +4,6 @@ The BallooonManager has a scheduler which checks every balloon on every server t
 
 As soon as the balloon stands still, the balloon goes to sleep, which means there is no movement calculation or validity check.
 So a sleeping balloon consumes almost no CPU load (except micecraft's own entity handling).
-The balloon wakes up if it detects a player action e.g. player move. A balloon with an oscillator (swing) associated cannot goto sleep.
+The balloon wakes up if it detects a player action e.g. player move. A balloon with an oscillator (swing or rotation) associated cannot goto sleep.
 
 We still have some more ideas for performance improvements and will implement them in a further version (e.g. oscillators with constant speed). If you need them before, please contact us.
