@@ -24,6 +24,7 @@ Every template has a central position. This central position is defined by the r
 _Default: empty_
 
 # Example
+### Minecart as a pet
 The following describes a minecart containing a cartography table at default height. The player has a leash to the cart.
 
     rules: 
@@ -41,4 +42,22 @@ The following describes a minecart containing a cartography table at default hei
             minecart:
                load:
                    material: CARTOGRAPHY_TABLE
- 
+
+
+### Minecart as a rotator
+The following describes a spinning minecart loaded with an emerald block. The emerald block is high above the cart, so you can hide the cart in the ground to let the player see only the rotating emerald block.
+
+    templates:
+        demo7:
+            minecart:
+               loadOffset: 30
+               load:
+                   material: EMERALD_BLOCK
+
+    rotators:
+        demorotator1:
+            template: demo7
+            worlds: ^world$
+            x: -171
+            y: 89
+            z: 330
