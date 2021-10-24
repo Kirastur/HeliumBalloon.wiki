@@ -23,14 +23,21 @@ _Default: empty_
 # Example
 The following describes a rotating emerald blocks. The itemStand carrying this block is invisible. 
 
-    demo8:
-        armorstand:
-           load:
-               material: EMERALD_BLOCK
+    rules:
+        demo8:
+           rotatorPeriod: 100
 
-    demorotator2:
-        template: demo8
-        worlds: ^world$
-        x: -175
-        y: 89
-        z: 334
+    templates:
+        demo8:
+            rule: demo8
+            armorstand:
+               load:
+                   material: EMERALD_BLOCK
+
+    rotators:
+        demorotator2:
+            template: demo8
+            worlds: ^world$
+            x: -175
+            y: 89
+            z: 334
