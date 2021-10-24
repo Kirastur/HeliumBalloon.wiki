@@ -109,6 +109,7 @@ This example shows you a Rule named "default" which should be used as default ru
             maxAllowedDistance: 9.9
             oscillatorPeriod: 100
             oscillatorAmplitude: 0.1
+            rotatorPeriod: 100
             blockDelay: 4
             livingDelay: 0
             minecartDelay: 0
