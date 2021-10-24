@@ -45,7 +45,7 @@ To disable the swinging of this wall, set "oscillating" to "false" in the templa
 * A rotating minecart
 * Place the load high above the cart, so you can hide the cart in the ground to let the player see only the rotating load.
 
-### demo7 / demorotator2
+### demo8 / demorotator2
 * Let a block rotate by using an invisible armor stand
 * The armor stand has a different rotating algorithm than a minecart
 
