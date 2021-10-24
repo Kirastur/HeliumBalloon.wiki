@@ -1,5 +1,5 @@
 # Overview
-Fake-Walls are blocks were you can walk through e.g. for building a hidden passage. Such a wall has a unique name, and like pets it is based on a template. You can use the same template as pet and wall. Walls are loaded once at startup and on every reload.
+Fake-Walls are blocks were you can walk through e.g. for building a hidden passage. Such a wall has an unique name, and like pets it is based on a template. You can use the same template as pet and wall. Walls are loaded once at startup and on every reload.
 
 # Parameters in the section "walls"
 The section "walls" contains an unordered list of walls, identified by their WallName:
