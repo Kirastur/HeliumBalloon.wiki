@@ -11,7 +11,7 @@
 >> * [[elements]]
 >> * [[living (animal)]]
 >> * [[minecart]]
->> * [[armorStand]]
+>> * [[armorstand]]
 > * [[walls]]
 > * [[rotators]]
 > * [[gui]]
