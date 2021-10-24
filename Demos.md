@@ -5,6 +5,8 @@ In the default config we have created some demos for you showing the different f
 * Enter `/balloon gui` and select a demo pet.
 * Visit the plugin's _config.yml_ and learn how the pet is configured there.
 
+## Pet (a Balloon which follows the player)
+
 ### demo1
 * Combining Falling Blocks with Living Entities
 * Using dedicated rules
@@ -21,10 +23,32 @@ In the default config we have created some demos for you showing the different f
 
 ### demo4
 * Using special LivingEntity styling options like _catType_ and _collarColor_.
-* Setting an animal to _tamed_ to get special graphical features.
+* Setting an animal to _tamed_ to get a special graphical features.
 
-### demo5 / demowall1
+### demo5
+* Using a Minecart as pet
+* Custimzing the load of the cart
+
+## Wall (a set of blocks placed at a fixed position)
+
+### demo6 / demowall1
 * Placing a passable wall at a fixed position
+* Walls can swing up and down (oscillating)
 
-_Plase adjust the position to your server's need._
+To disable the swinging of this wall, set "oscillating" to "false" in the template "demo6".
+
+**Important:** The coordinates in demowall1 are only example coordinates. The Balloons will not build if this position is inside your ground. Please adjust them for your map.
+
+## Rotator (a single item which is rotating permanently)
+
+### demo7 / demorotator1
+* A rotating minecart
+* Place the load high above the cart, so you can hide the cart in the ground to let the player see only the rotating load.
+
+### demo7 / demorotator2
+* Let a block rotate by using an invisible armor stand
+* The armor stand has a different rotating algorithm than a minecart
+
+**Important:** The coordinates in demorotations are only example coordinates. The Balloons will not build if this position is inside your ground. Please adjust them for your map.
+
 
