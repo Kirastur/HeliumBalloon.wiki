@@ -51,6 +51,12 @@ _Default: 0.1_
 
 If the balloon is swinging, the amplitude defines the distance between the central position and the max position. So the distance between topmost position and downmost position is twice the amplitude.
 
+### rotatorPeriod
+_Default: 100_
+
+If the Balloon is of type "Rotation" this defines the rotation period (which means how fast the Balloon will rotate). For a minecart spin this defines the time from the topleft position until it reaches the topleft position again. For an armor stand spin this defines a time the block needs for a 360-degree rotation. The value is given in Ticks (1/20 second).
+
+
 ### blockDelay
 _Default: 4_
 
