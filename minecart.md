@@ -23,7 +23,7 @@ Every template has a central position. This central position is defined by the r
 ### custom
 _Default: empty_
 
-# Example
+# Examples
 ### Minecart as a pet
 The following describes a minecart containing a cartography table at default height. The player has a leash to the cart.
 
