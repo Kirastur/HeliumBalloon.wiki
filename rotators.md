@@ -1,7 +1,7 @@
 # Overview
-Rotators are permamently spinning blocks. Such a rotator has an unique name, and like pets and walls it is based on a template. You can use the same template as pet and rotator. Only that parts of a template are used which are rotatable (minecarts and armorStands). They are loaded once at startup and on every reload.
+Rotators are permamently spinning blocks. Such a rotator has an unique name, and like pets and walls it is based on a template. You can use the same template as pet and rotator. Only that parts of a template are used which are rotatable (minecarts and armorstands). They are loaded once at startup and on every reload.
 
-Minecarts and Armor Stands have different algorithms for their rotation. Please see [[Bugs and Workarounds]] for more informations.
+Minecarts and Armostands have different algorithms for their rotation. Please see [[Bugs and Workarounds]] for more informations.
 
 # Parameters in the section "rotators"
 The section "rotators" contains an unordered list of rotators, identified by their RotatorName:
@@ -47,5 +47,5 @@ The following describes a spinning minecart loaded with an emerald block. The em
             y: 89
             z: 330
 
-### Rotate a block using an invisible armorStand
-Please see the demo in the [[armorStand]] Chapter
+### Rotate a block using an invisible armorstand
+Please see the example in the [[armorstand]] Chapter
