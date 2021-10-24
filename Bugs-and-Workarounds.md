@@ -23,5 +23,8 @@ And we don't want the payer to see this rewind, so we decided to give minecarts 
 
 If you need a continuous spin, you should consider to use an _[[armorStand]]_ instead of a _minecart_. armorStands have the disadvantage that they cannot move, so you cannot enable the swing part of the oscillator fot them.
 
+## Invisble Balloon parts
+Helium Balloons are based on Falling Blocks. Some blocks don't have a "Falling Block" expression, so they are not drawn if used as Falling Blocks. As a result we cannot make them visable as Balloons. This include bells, banners and some other blocks with special handlings in minecraft.
+
 
 
