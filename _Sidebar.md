@@ -13,6 +13,7 @@
 >> * [[minecart]]
 >> * [[armorStand]]
 > * [[walls]]
+> * [[rotators]]
 > * [[gui]]
 >> * [[gui item]]
 >> * [[gui deassign]]
