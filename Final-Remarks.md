@@ -25,11 +25,12 @@ https://www.spigotmc.org/resources/heliumballoon.95902
 For the next versions of HeliumBallon we are planning the following features:
 
 * Add customization support for Minecraft 1.17 blocks and entities
+* Multiple config sections so other pluging can inject templates at runtime
+* Custom Oscillators (for rotation and swing)
 * Store player<=> pet association in a database (rather than player.yml) so you can use the config with multiple servers
-* More balloon types
 * More use cases (e.g. chairlift)
 * Overcome the limit of one balloon type per pet
 * Age of animals (e.g. baby)
+* Balloons with supporter functionallity (e.g. hopper or dispenser)
 * Addon for custom skulls and particles
-* Improve API for better customization
 * Port to Nukkit
