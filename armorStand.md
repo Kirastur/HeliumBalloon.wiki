@@ -3,6 +3,10 @@ A template can contain one armor stand. An armor stand can carry another Minecra
 
 **Important:** Armor Stands are only valid for _rotators_. They are not build if the desired use is _pet_ or _wall_.
 
+An amorStand can only rotate, it cannot change position or swing.
+
+
+
 # Parameters in the section "templates.(TemplateName).armorStand"
 
 ### load
