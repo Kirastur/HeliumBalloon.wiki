@@ -19,9 +19,9 @@ If you don't have a Minecart (or Living Entity) in your pet, you can speed up yo
 
 ## Minecart rotation
 If you have a minecart and you rotate it for more than 360 degrees in one direction it does an opical rewind. It's regardless if the angle is jumping fron -1 to 0 or from 359 to 360 degrees. The system seems to internally detect that the rotation sum in one direction is greater than 360 and then starts the rewind animation. We dont have the posibillity to query this sum, set the sum ore disable this featue in total.
-And we don't want the payer to see this rewind, so we decided to give minecarts not a continuous spin, instead they spin forward to 350° and then back to -350°, and the forward again...
+And we don't want the player to see this rewind, so we decided to give minecarts not a continuous spin, instead they spin forward to 350° and then back to -350°, and the forward again...
 
-If you need a continuous spin, you should consider to use an _[[armorStand]]_ instead of a _minecart_. armorStands have the disadvantage that they cannot move, so you cannot enable the swing part of the oscillator fot them.
+If you need a continuous spin, you should consider to use an _[[armorstand]]_ instead of a _minecart_. Armorstands have the disadvantage that they cannot move, so you cannot enable the swing part of the oscillator fot them.
 
 ## Invisble Balloon parts
 Helium Balloons are based on Falling Blocks. Some blocks don't have a "Falling Block" expression, so they are not drawn if used as Falling Blocks. As a result we cannot make them visable as Balloons. This include bells, banners and some other blocks with special handlings in minecraft.
