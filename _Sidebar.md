@@ -25,6 +25,7 @@
 > * [[Balloon Manager]]
 > * [[Pet Manager]]
 > * [[Wall Manager]]
+> * [[Rotator Manager]]
 > * [[GUI Manager]]
 > * [[Other functions]]
 * [[Advanced Topics]]
