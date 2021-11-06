@@ -21,8 +21,6 @@ Command-based permissions are needed to execute a specific command. Per default 
 
 `balloon.command.info`: Can execute /balloon info
 
-`balloon.command.worlds`: Can execute /balloon worlds
-
 `balloon.command.reload`: Can execute /balloon reload
 
 `balloon.command.purge`: Can execute /balloon porte
@@ -33,9 +31,9 @@ Command-based permissions are needed to execute a specific command. Per default 
 
 `balloon.command.help`: Can execute /balloon help
 
-## Template-based permissions
-To have access to a specific template  the player does also need a permission dedicated to this template. The name of the permission is derived from the template name „balloon.template._TemplateName_“. E.g. if you have a template called „demo“, the permissionname is „balloon.template.demo“.
+## Pet-based permissions
+To have access to a specific pet, the player does also need a permission dedicated to this pet. The name of the permission is derived from the pet's name „balloon.pet._PetName_“. E.g. if you have a pet called „demo“, the permissionname is „balloon.pet.demo“.
 
-Or you can use `balloon.template.*` to grant the player access to all templates.
+Or you can use `balloon.pet.*` to grant the player access to all templates.
 
-The permission system does only check if the _assign_ is called by the GUI or the `/balloon assign` command. Is does not care if the template is assigned by any of the APIs.
+The permission system does only check if the _assign_ is called by the GUI or the `/balloon assign` command. Is does not care if the pet is assigned by any of the APIs.
