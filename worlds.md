@@ -1,7 +1,9 @@
 # Overview
-The player can summon a pet only in specific worlds. This does not affect walls or custom balloons.
+Pets, Walls etc. are based on templates. You can limit a template to specific worlds. This has some advantages:
+* You can place a wall in all worlds matching a Regex expressions (e.g. in a multiverse environment) with a single definition
+* The pet can changes its template if the player moves from one world to another (e.g. a cat in normal world and a ghast in nether)
 
-You have an include-list and an exclude list. Worlds on the exclude-list tape precedence over worlds on the include-list.
+You have a include parameters and an exclude-list. Worlds on the exclude-list take precedence over worlds added with one of the include parameters.
 
 # Parameters in the section "worlds"
 ### includeAllWorlds
