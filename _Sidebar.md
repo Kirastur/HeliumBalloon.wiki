@@ -5,7 +5,7 @@
 * [[Configuration]]
 > * [[startup]]
 > * [[GDPR (DSGVO)]]
-> * [[worlds]]
+> * [[worldsets]]
 > * [[rules]]
 > * [[templates]]
 >> * [[elements]]
