@@ -30,6 +30,16 @@ _Default: No elements_
 
 A template can contain a set of "Falling Blocks"", e.g. a stone. Only one element-set is allowed, but the set can contain more than one block (see [[elements]]).
 
+### minecart
+_Default: No minecart_
+
+A template contain a minecart. They can be loaded e.g. with an emerald block or a cartographic table. A minecart can me used as a pet or as rotator to let the load rotate (see [[minecart]]).
+
+### armorstand
+_Default: No armorstand_
+
+An ArmorStand is immovable, so it can only be used as a rotator. The ArmorStand itself is invisible, so the players only see the object mounted at the head position (we call it "load" here). Even if the ArmorStand lets the load tilt in all directions, the DefaultRotator only uses a rotation based on the Y-Axis (see [[armorstand]]).
+
 ### custom
 Default: empty
 
@@ -56,3 +66,5 @@ The following template definition represents a caged Evoker:
                     y: +1
                 down:
                     material: GLASS
+
+There are lots more demo example in the out-of-the-box HeliumBalloon's config.ýml
