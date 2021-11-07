@@ -40,8 +40,12 @@ A pet is a set of persistent balloons. Currently a pet can contain:
 
 * One Element of type Living Entity (animal)
 * One Element of type Compound Falling Blocks
+* One Element of type Minecart
 
 Every player can have only one pet associated at the same time. This association is stored in a separate config file to be persistent across logins. A separate [[Pet Manager]] checks the balloons every second and recreates the balloon if one of them was removed by the business logic.
 
 # Wall
 A wall is a balloon created at startup with no movements. A Falling Block has the same visuals as a normal block but the player can walk through, so you can build passable walls (fake-walls) e.g. as hidden passage. Only the "Compound" (Falling Block) part of the template is taken, the animal is ignored.
+
+# Rotator
+A rotator is like a wall, but it is spinning around. Only "Minecrart" and "Armorstand" parts can be used as rotators. Both oh them have different spinning algorithms.
