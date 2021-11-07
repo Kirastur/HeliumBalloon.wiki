@@ -1,5 +1,5 @@
 ## Updates
-There is no auto-update for this plugin.
+There is no auto-update or version check for this plugin.
 
 ## Versioning
 During Version 1 we will add new features and therefore sometimes need to adjust the API or config. The API will be finalized with the release of version 2.
