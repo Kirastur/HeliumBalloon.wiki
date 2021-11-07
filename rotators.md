@@ -12,10 +12,15 @@ _This parameter is mandantory._
 
 Define the template for this rotator (see [[templates]]).
 
-### worlds
-_Default: ^world$_
+### world
 
-Normally a rotator should be placed only in one word. Is dosn't make sense to place the same rotator in the normal word and in the world_nether at the same position. So you must limit the rotator to one world. But sometimes you have more instances of a world (e.g. as a PvP Arena), so you define the world as RegEx expression here. The Regex must start with "^". If you are not familiar with Regex, simply take the worldname and put a "^" in front of the name and a "$" after the name.
+Normally a rotator should be placed only in one word. Is dosn't make sense to place the same rotator in the normal world and in the nether at the same position. So you must limit the rotator to one (or at least a small subset of) worlds. You have two ways do define the limit:
+
+* Limit the template by using the "worldset" parameter in the template definition
+* Limit the rotator to only the world given by the worldname here
+
+For a rotator to be placed, both conditions must match. If the world parameter here is not set, this means "all worlds", so only the template is limiting the worlds where the rotators are placed.
+
 
 ### x, y, z
 _Default:_
@@ -42,7 +47,7 @@ The following describes a spinning minecart loaded with an emerald block. The em
     rotators:
         demorotator1:
             template: demo7
-            worlds: ^world$
+            world: world
             x: -171
             y: 89
             z: 330
