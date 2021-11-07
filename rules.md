@@ -1,7 +1,7 @@
 # Overview
 Rules carry the mathematical informations how a balloon should be calculated. Only one rule can be markled as as default. The default rule is used if in the template definition no rule is given.
 
-Every rule has a name. The name is used to reference the rule in the template definitions.
+Every rule has a name. The name is used to reference the rule in the template definitions and must be unique across a configuration sectrion.
 
 # Parameters in the section "rules"
 The section "rules" contains an unordered list of rules, identified by their RuleName:
