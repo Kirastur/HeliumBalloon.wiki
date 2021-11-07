@@ -1,5 +1,5 @@
 ### /balloon gui
-Open a GUI (Graphical User Interface) where the calling player can select a pet he wants to summon.
+Open a GUI (Graphical User Interface) where the calling player can select a pet he wants to summon. If the player has the "balloon.guinoparam" permission, he can also opens the GUI by simply entering "/balloon" without any parameters.
 
 ### /balloon assign _pet_
 Assign a pet to the player who is calling this command. The pets are based on a template and are defined in the config.yml. You can only assign pets preconfigured there. The player needs the pet permission for the requested pet. The permission is only checked during the assign, not on every respawn. If the player already has a pet assigned, the former pet gets removed. If a player has a pet assiged, but the the pet definition gets deleted, the pet will fail silently. The assigment itself is not deleted, so if you restore the configuration lateron, the player will have the pet again.
