@@ -1,13 +1,20 @@
 # Overview
-The GUI allows a player to use an inventory to select a pet. An inventory with default layout can be opened by using the command "/balloon gui", but you can request only the GUI inventory items with the API and build your own GUI or inventory on top of this.
+The GUI allows a player to use an inventory to select a pet. An inventory with default layout can be opened by using the command "/balloon gui", but you can request the individual GUI inventory items using the API and build your own GUI or inventory on top of this.
 
 # API functions
-### getGuiItemConfigs
-    public List<ConfigGuiItem> getGuiItemConfigs(Player player)
-Get a list of GUI items which are allowed by permission for the given player. A [[gui item]] is a template with additional display informations as defined in "gui" section of the config. If the player is null, all GUI items are returned.
+### findActionFromItemStack
+    public String findActionFromItemStack(ItemStack itemStack)
+If you received an ItemStack (e.g. from an InventoryClickEvent), and this is one of our special GUI items, you can request the Action behind this ItemStack here. Possible Values are:
+* assign (If the Player click on this ItemStack, the player should be assigned to the pet behind this ItemStack)
+* eassign (If the Player click on this ItemStack, the current pet should be removed)
+* filler (If the player click on a filler ItemStack, nothing should be happens)
 
-### createTemplateItemStack
-    public ItemStack createItemStack(Player player, ConfigGuiItem guiItem)
+### findPetFromItemStack
+    public String findPetFromItemStack(ItemStack itemStack)
+If you received an ItemStack (e.g. from an InventoryClickEvent), and this is one of our special GUI items, you can request query the PetName behind this ItemStack here. This Petname can be used to call an _assignPeristPet_.
+
+### createPetItemStack
+    public ItemStack createPetItemStack(Player player, ConfigPet configPet)
 Create an ItemStack which can be positioned in an inventory. The ItemStack is not bound to the player, the player is only used to get the locale (language) for the display text.
 
 As soon as the ItemStack is placed into an inventory, and a player clicks on the item, the pet is assigned to the clicking player. For this, no special coding is needed. (After selecting a pet, the inventory gets closed automatically).
@@ -17,23 +24,24 @@ As soon as the ItemStack is placed into an inventory, and a player clicks on the
 Create an ItemStack which can be positioned in an inventory. The ItemStack is not bound to the player, the player is only used to get the locale (language) for the display text. If the player clicks on this ItemStack, the current pet gets deassigned.
 If no deassign is defined in the GUI config, null is returned.
 
-### getGuiItemStacks
-    public List<ItemStack> getGuiItemStacks(Player player)
-This combines the both functions mentioned above and returns a list of all ItemStacks where the player has the permission for the pet. The deassign is not included.
+### createFillerItemStack
+    public ItemStack createFillerItemStack(Player player)
+Create an ItemStack which can be positioned in an inventory. The ItemStack is not bound to the player, the player is only used to get the locale (language) for the display text. If the player clicks on this ItemStack, nothing happens.
+
+### getPetsItemStacks
+    public List<ItemStack> getPetsItemStacks(Player player)
+This function uses the "getConfigPetsForPlayer" from the [[Pet Manager]] and combines this with the functions mentioned above to returns a list of all ItemStacks where the player has the permission fort. The deassign is not included.
 
 ### openGui
     public Inventory openGui(Player player)
 This is a high level function. It prepares an inventory with all items retrieved by _getGuiItemStacks_, places the option _deassign_,  and opens this inventory to the player. The player can then select a pet from there.
 
-### findTemplateFromItemStack
-    public String findTemplateFromItemStack(ItemStack itemStack)
-If you have received an ItemStack and want to get the Template behind them, you can use this function to extract this information. This is usefull if you write your own event handlers. If you receive "!" as the template name, this has to be interpreted as _deassign_.
 
 # Example
 To create your own GUI you can use the following code:
 
     HeliumBalloonAPI hbAPI = HeliumBalloonProvider.getAPI();
-    List<ItemStack> itemStackList = hbAPI.enumGuiItemStacks(player);
+    List<ItemStack> itemStackList = hbAPI.getPetsItemStacks(player);
     Inventory newInventory = Bukkit.createInventory(null, InventoryType.CHEST);
     for (ItemStack myItemStack : hbAPI.enumGuiItemStacks(player)) {
         newInventory.addItem(myItemStack);
