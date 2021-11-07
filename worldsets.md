@@ -3,7 +3,7 @@ Pets, Walls etc. are based on templates. You can limit a template to specific wo
 * You can place a wall in all worlds matching a Regex expressions with a single definition (e.g. in a multiverse environment):
 * The pet can changes its template if the player moves from one world to another (e.g. a cat in the normal world and a ghast in the nether):
 
-You have a include parameters and an exclude-list. Worlds on the exclude-list take precedence over worlds added with one of the include parameters. The worldsets declared here are then used in the template definitions.
+You have a include parameters and an exclude-list. Worlds on the exclude-list take precedence over worlds added with one of the include parameters. The worldsets declared here are then used in the template definitions. The worldset name must be unique across a configuration section.
 
 # Parameters in the section "worldsets"
 ### includeAllWorlds
