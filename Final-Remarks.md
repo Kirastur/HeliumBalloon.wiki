@@ -32,4 +32,5 @@ For the next versions of HeliumBallon we are planning the following features:
 * Age of animals (e.g. baby)
 * Balloons with supporter functionallity (e.g. hopper or dispenser)
 * Addon for custom skulls and particles
+* Adding Javadoc für a better use of the Java objects for other plugin developers
 * Port to Nukkit
