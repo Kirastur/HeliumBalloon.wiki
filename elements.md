@@ -1,5 +1,5 @@
 # Overview
-A template can contain elements. For example a template consists of a lantern and a chain mounted at the bottom of the lantern. An element is represented by one "Falling Block". Every element is identified by its name. The name must be unique across the template.
+A template can contain elements. For example a template consists of a lantern and a chain mounted at the bottom of the lantern, and each of them is an element. An element is represented by one "Falling Block". Every element is identified by its name. The name must be unique across the template.
 
 # Parameters in section "templates.(TemplateName).elements"
 The section "elements" contains an unordered list of elements, identified by their ElemnentName:
