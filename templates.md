@@ -10,6 +10,11 @@ _Default: The rule which is marked as "default"_
 
 Set the rule for this template (see [[rules]]).
 
+### worldset
+_Default: The worldset which is marked as "default"_
+
+Set the scope where this template is valid. (see [[worldsets]]). You cannot use this template in worlds which are not included in the worldset given here.
+
 ### oscillating
 _Default: false_
 
