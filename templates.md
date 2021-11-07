@@ -1,5 +1,5 @@
 # Overview
-A template defines a set of falling blocks and other objects which together are used for different purposes e.g. as a pet or a fake-wall. A template is identified by its name.
+A template defines a set of falling blocks and other objects which together are used for different purposes e.g. as a pet or a fake-wall. A template is identified by its name and must be unique across a configuration section.
 
 # Parameters in the section "templates"
 The section "templates" contains an unordered list of templates, identified by their TemplateName:
