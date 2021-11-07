@@ -31,3 +31,34 @@ Define the lore of the pet. The lore is displayed in the pet's GUI item as secon
 Define the icon which is displayed in the GUI for this pet. For a list of valied values, please see the [Spigot API Material](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html).
 
 **Hint:** For _title_ and _description_ you can use multilanguage text. Please see [[multilanguage]] for more infomation.
+
+# Example
+The following example defines a pet, which is a sweet cat in the ovewrwold and transform into a magma cube if the player uses a portal to enter the nether.
+
+    worldsets:
+        overworld:
+            includeRegex: ^world$
+        netherend:
+            includeWorlds:
+                - world_nether
+                - world_the_end
+
+    templates:
+        demo4a:
+            worldset: overworld
+            living:
+                type: CAT
+        demo4b:
+            worldset: netherend
+            living:
+                type: MAGMA_CUBE
+
+    pets:
+        demo4:
+            templates: demo4a demo4b
+            title: "Cat"
+            title_de: "Katze"
+            description: "A sweet kitten, beware of the nether"
+            description_de: "Ein süßes Kätzchen, hüte Dich vor dem Nether"
+            icon: RED_CARPET
+ 
