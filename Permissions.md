@@ -37,3 +37,11 @@ To have access to a specific pet, the player does also need a permission dedicat
 Or you can use `balloon.pet.*` to grant the player access to all templates.
 
 The permission system does only check if the _assign_ is called by the GUI or the `/balloon assign` command. Is does not care if the pet is assigned by any of the APIs.
+
+## Other permissions
+### balloon.guinoparam
+If the player has this permission, and enters "/balloon" without any parameters, it will opens the GUI. For example, you want to hide all actions from the player, but only let the player to open the GUI using "/balloon" you can use the following commands (using LuckPerms in this example)
+
+    lp user Kirastur permission set balloon.command
+    lp user Kirastur permission set balloon.command.* false
+    lp user Kirastur permission set balloon.guinoparam
