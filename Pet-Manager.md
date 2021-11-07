@@ -1,5 +1,5 @@
 # Overview
-A Pet is a set of Balloons following a player. A pet is identified by its template.
+A Pet is a set of Balloons following a player. A pet is identified by its ordered list of templates.
 
 # API functions
 ### findPersistentPetForPlayer
@@ -28,3 +28,11 @@ Check if the player has currently a pet active. As pet is active if all of the f
 ### hasPetPermission
     public boolean hasPetPermission(Player player, String petName)
 Check if the player has the permission for the given pet. The needed permission is "balloon.pet.`PetName`"
+
+### getConfigPetsForPlayer
+    public List<ConfigPet> getConfigPetsForPlayer(Player player)
+Get a list of all pets the player has the permission for.
+
+### getAllPets()
+    public List<Pet> getAllPets()
+Get a list of all pets from all ConfigSections.
