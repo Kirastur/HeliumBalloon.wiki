@@ -1,5 +1,5 @@
 # Overview
-Fake-Walls are blocks were you can walk through e.g. for building a hidden passage. Such a wall has an unique name, and like pets it is based on a template. You can use the same template as pet and wall. Walls are loaded once at startup and on every reload.
+Fake-Walls are blocks were you can walk through e.g. for building a hidden passage. Such a wall has an unique name, and like pets they are based on a template. You can use the same template as pet and wall. Walls are loaded once at startup and on every reload.
 
 # Parameters in the section "walls"
 The section "walls" contains an unordered list of walls, identified by their WallName:
@@ -10,10 +10,14 @@ _This parameter is mandantory._
 
 Define the template for this wall (see [[templates]]).
 
-### worlds
-_Default: ^world$_
+### world
 
-Normally a wall should be placed only in one word. Is dosn't make sense to place the same wall in the normal word and in the world_nether at the same position. So you must limit the wall to one world. But sometimes you have more instances of a world (e.g. as a PvP Arena), so you define the world as RegEx expression here. The Regex must start with "^". If you are not familiar with Regex, simply take the worldname and put a "^" in front of the name and a "$" after the name.
+Normally a wall should be placed only in one word. Is dosn't make sense to place the same wall in the normal word and in the world_nether at the same position. So you must limit the wall to one (or at least a small subset of) worlds. You have two ways do define the limit:
+
+* Limit the template by using the "worldset" parameter in the template definition
+* Limit the wall to only the world given by the worldname here
+
+For a wall to be placed, both conditions must match. If the world parameter here is not set, this means "all worlds", so only the template is limiting the worlds where the walls are placed.
 
 ### x, y, z
 _Default:_
@@ -41,9 +45,8 @@ Here you set the absolute coordinates of the wall.
                     y: -1
 
     walls: 
-        demo1:
+        demowall1:
             template: demo5
-            worlds: ^world$
             x: -171
             y: 89
             z: 339
