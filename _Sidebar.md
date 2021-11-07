@@ -28,6 +28,7 @@
 > * [[Wall Manager]]
 > * [[Rotator Manager]]
 > * [[GUI Manager]]
+> * [[Reload Manager]]
 > * [[Other functions]]
 * [[Advanced Topics]]
 > * [[Orchestrator]]
