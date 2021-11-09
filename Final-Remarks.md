@@ -34,3 +34,6 @@ For the next versions of HeliumBallon we are planning the following features:
 * Addon for custom skulls and particles
 * Adding Javadoc für a better use of the Java objects for other plugin developers
 * Port to Nukkit
+
+It's one of the design goals to not change the map. So we will not implement a function like "convert a normal block into a ballon falling block".
+
