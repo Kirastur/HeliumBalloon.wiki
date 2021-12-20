@@ -23,7 +23,7 @@
 * [[Business Logic]]
 * [[API]]
 > * [[Config Manager]]
-> * [[Balloon Manager]]
+> * [[Observer Manager]]
 > * [[Pet Manager]]
 > * [[Wall Manager]]
 > * [[Rotator Manager]]
