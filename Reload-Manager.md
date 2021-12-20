@@ -14,6 +14,6 @@ All Balloons needing a ChunckTicket are deferred a given time (see config startu
     public void scheduleRedloadFoNextTick()
 Schedule a reload for the next Minecraft Tick.
 
-This function is used on Startup. HeliumBalloon wants to take care that all plugins are loaded before the initial configuration is loaded.
+This function is used on Startup. HeliumBalloon wants to take care that all plugins are loaded before the initial configuration is build.
 
 
