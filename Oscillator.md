@@ -5,7 +5,7 @@ An oscillator is a periodical change in position and direction. For example to m
 The oscillator is a generic interface. You can implement your own oscillator by implementing this interface, or you can use the default Oscillator integrated in the HeliumBalloon Plugin.
 
 ### setDeflectionState
-    public void setDeflectionState(boolean newDeflectionState);
+    public void setDeflectionState(boolean newDeflectionState)
 Enable or disable the deflection-component of the oscillator. This is normally set by the template _oscillating_ parameter. Not all Elements are movable (e.g. not an ArmorStand). If you use a default Balloon purpose (Pet, Wall, Rotator), the system check this automatically. So the oscillator can rely on this.
 
 ### hasDeflection
