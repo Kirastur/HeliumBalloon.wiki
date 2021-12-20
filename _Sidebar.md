@@ -39,7 +39,6 @@
 * [[Advanced Topics]]
 > * [[Oscillator]]
 > * [[Orchestrator]]
-> * [[CustomSpawnModifier]]
 > * [[Performance]]
 > * [[Bugs and Workarounds]]
 * [[Final Remarks]]
