@@ -12,7 +12,7 @@ The procedure is as follows (here as example for FallingBlocks):
 5. Apply standard modifications (disable gravity and drops etc.)
 6. Send a [[BalloonElementCreateEvent]] to let the other plugins modify the Entity
 
-For other Element-Typs the proceeding is similar, except that only FallingBlocks and MinecartLoad has a BlockData (Steps 1-3).
+For other Element-Types the proceeding is similar, except that only FallingBlocks and MinecartLoad has a BlockData (Steps 1-3).
 
 # Example
 See the [[AxolotlForHeliumBalloon]] demo.
