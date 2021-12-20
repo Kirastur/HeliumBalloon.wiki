@@ -55,6 +55,6 @@ The following example adds the content of it's own config.yml as ConfigSection t
             }
     }
 
-**Hint:** The local HeliumBalloon's config.yml is loaded with event priority LOW, so please dont use this priority for your ConfigSections.
-
 See the _PendulumOscillatorForHeliumBalloon_ API-Demo for more information.
+
+**Hint:** The local HeliumBalloon's config.yml is loaded with event priority LOW, so please dont use this priority for your ConfigSections.
