@@ -1,7 +1,7 @@
 # Overview
 HeliumBalloon has a lot of configuration options to configure a special appearance of your pet. But sometimes they are not enough, so we have implemented a machanism for you to hook into the span process:
 * The [[BalloonBlockDataCreateEvent]] when the BlockData for a FallingBlock should be created
-* The [[BalloonElementCreateEvent]] when an Entity as part of a Balloon is about to spawn
+* The [[BalloonElementCreateEvent]] when an Entity as part of a Balloon was spawned
 
 # Business Logic
 The procedure is as follows (here as example for FallingBlocks):
