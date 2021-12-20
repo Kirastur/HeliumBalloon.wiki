@@ -1,5 +1,5 @@
 # Overview
-I know there are a lot of plugins in the field using different techniques to make different kinds of objects folling the player as a pet. But allmost all of them are using strange tricks, so they are very minecraft version depending or perform direct data manipulations.
+I know there are a lot of plugins in the field using different techniques to make different kinds of objects following the player as a pet. But allmost all of them are using strange tricks, so they are very minecraft version depending or perform direct data manipulations.
 
 So our goal was to write a plugin which use only the regular Spigot API and nothing else:
 
