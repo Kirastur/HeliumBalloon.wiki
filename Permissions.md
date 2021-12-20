@@ -29,6 +29,8 @@ Command-based permissions are needed to execute a specific command. Per default 
 
 `balloon.command.debugdisable`: Can execute /balloon debugdisable
 
+`balloon.command.dumpconfig`: Can execute /balloon debugconfig
+
 `balloon.command.help`: Can execute /balloon help
 
 ## Pet-based permissions
