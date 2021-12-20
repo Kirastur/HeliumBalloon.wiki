@@ -24,9 +24,9 @@ https://www.spigotmc.org/resources/heliumballoon.95902
 ## What next?
 For the next versions of HeliumBallon we are planning the following features:
 
-* Add customization support for Minecraft 1.17 blocks and entities
+* Add customization support for Minecraft 1.17 and 1.18 blocks and entities
 * Dynamic walls and rotators which can be created by command tools (or API) where no reload of the configuration is needed
-* Custom Oscillators (for rotation and swing)
+* Give Pets a DisplayName
 * Store player<=> pet association in a database (rather than player.yml) so you can use the config with multiple servers
 * More use cases (e.g. chairlift)
 * Overcome the limit of one balloon type per template
