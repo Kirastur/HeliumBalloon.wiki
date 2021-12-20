@@ -6,7 +6,7 @@ When HeliumBalloon tries spawn an Entity, it sends this event to let other plugi
 # Functions
 ### getElement()
     public Element getElement()
-Get the HeliumBallon Element which was created just before. You MUST cast it to the type of desiered use.
+Get the HeliumBallon Element which was created just before. You MUST cast it to the type of desired use.
 
 # Example
 The following code sets the color of an axolotl:
