@@ -41,7 +41,7 @@ Enable the output of debugmessages to the console.
 ### /balloon debugdisable
 Disable the output of debugmessages to the console.
 
-### /bal#oon dumpconfig
+### /balloon dumpconfig
 Print the current configuration. Please see the API Java Code examples.
 
 ### /balloon help
