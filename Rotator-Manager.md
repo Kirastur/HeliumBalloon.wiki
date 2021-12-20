@@ -6,6 +6,11 @@ A rotator is a ballon created at startup (or reload) on a fixed position with sp
     public List<Rotator> getAllRotators()
 
 Get a list of all rotators currently active.
-	
-	
 
+### destroyRotator
+    public void destroyRotator(Rotator rotator)
+Removes a rotator. All rotators are created on load (via BalloonRefreshAllEvent). But you can manually remove a specific rotator.
+
+### createRotator
+    public Rotator createRotator(ConfigRotator configRotator, World world) throws BalloonException
+Recreates a rotator after it has been destoyed with destroyRotator.
