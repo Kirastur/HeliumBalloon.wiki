@@ -1,10 +1,10 @@
 # Overview
-The Config Manager is the interface to the three configuration files "config.yml", "player.yml" and "messages.yml". If you are using the MultiSection-Feature, the functions here search across all sections.
+The Config Manager is responsible for all configuration information. Normally this is the information stored in the three configuration files "config.yml", "player.yml" and "messages.yml". But you can use the API to add informationen from other sources, e.g. from your own plugin config.yml. Every source is called a "Section". Pets, Walls Rotators and GUI are global and must have a global unique name, where the others (Worldset, Rules and Templates) are only local.
 
 # API functions
 ### findConfigPet
     public ConfigPet findConfigPet(String petName)
-Get the pet with the given name as defined in the "pet" section of the config. If no pet with this name is found, `null` is returned. A pet is a global resource, so you cannot have two pets with the same name in different sections.
+Get the pet with the given name as defined in the "pet" section of the config. If no pet with this name is found, _null_ is returned. A pet is a global resource, so you cannot have two pets with the same name in different sections.
 
 ### getConfigPetNames
     public Set<String> getConfigPetNames()
@@ -28,8 +28,8 @@ Search a given Section for a Worldset with the given name. The worldset can be u
 
 ### public String dumpConfigSection
     public String dumpConfigSection(String sectionName)
-Get a dump of the configuration as string. The string has the same format in the config.yml, so you can paste it there fot later use. See the _DumpDemoForHeliumBalloon_ API-Demo.
+Get a dump of the configuration as string. The string has the same format an used in the config.yml, so you can paste it there fot later use. See the _DumpDemoForHeliumBalloon_ API-Demo.
 
-
+**Notes:** To query Walls and Rotators, please use _getAllWalls()_ resp. _getAllRotators()_. For GUI see the [[GUI Manager]].
 
 
