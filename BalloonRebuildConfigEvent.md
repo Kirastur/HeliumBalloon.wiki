@@ -34,4 +34,22 @@ Cancel the Reload. You cannot undo a cancel. Possible Reasons for you to cancel 
     public void cancelWithReason(BalloonException newReason)
 If you have a reason why you cancel the reload, you can place it here. The Message will then pronted to the initiator.
 
+# Example
 
+    @EventHandler(priority = EventPriority.NORMAL)
+    public void BalloonEvent(BalloonRebuildConfigEvent event) {
+        try {
+            if (event.isCancelled()) {
+                return;
+            }
+            plugin.reloadConfig();
+            ConfigSection newSection = event.buildConfigSectionFromConfigFile(plugin);
+            event.addSection(newSection);
+            } catch (BalloonException be) {
+                be.printStackTrace();
+                event.cancelWithReason(be);
+            } catch (Exception e) {
+                e.printStackTrace();
+                event.cancelWithReason(new BalloonException(null, BalloonException.JAVA_EXCEPTION, null, e));
+            }
+    }
