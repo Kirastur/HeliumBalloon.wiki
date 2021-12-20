@@ -77,4 +77,4 @@ The following implements a linear Y-Move as an oscillator:
       }
     }
 
-You can find a more detailed example in the PendulumOscillatorForHeliumBalloon Demo.
+You can find a more detailed example in the _PendulumOscillatorForHeliumBalloon_ Demo.
