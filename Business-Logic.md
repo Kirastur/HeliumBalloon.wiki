@@ -23,26 +23,28 @@ An element is repesenting a single Falling Block, or a composition of Falling Bl
 
 Also the element needs to be feeded with a _keepAlive_ to take care that all is OK with this block.
 
-# Balloon
-An element has no central management or any movement logic. The Ballon enhances an element in the following ways:
+# Observer
+An element has no central management or any movement logic. The Observer enhances an element in the following ways:
 
 * Give them a name so they can be accessed lateron
 * Define a target location where the balloon/element should move to
-* Calculate the movement (direction and speed)
+* Calculate the movement (direction, speed and oscillator)
 * KeepAlive handling
 
-A new central instance, called the "Balloon Manager", keeps a list of all registered Balloons. On every minecraft tick the balloon manager cycles through all balloons, checks their validity, adjust their velocity and triggers the KeepAlive.
+A new central instance, called the "Observer Manager", keeps a list of all registered Observers. On every minecraft tick the Observer Manager cycles through all observers, checks their validity, adjust their velocity and triggers the KeepAlive.
 
-The configuration of a balloon is represented by [[templates]]. If the element gets invalid for some reason (e.g. the player has teleported or the balloon gets stucked in the map) the balloon is removed. 
+The configuration of an Observer is represented by a [[templates]] entry. If the element gets invalid for some reason (e.g. the player has teleported or the balloon gets stucked in the map) the Observer is removed. 
 
-# Pet
-A pet is a set of persistent balloons. Currently a pet can contain:
+# Balloon
+A Balloon is a set of persistent Observers as defined in one template. Currently a Balloon can contain:
 
 * One Element of type Living Entity (animal)
 * One Element of type Compound Falling Blocks
 * One Element of type Minecart
+* One Element of type ArmorStand (invisble)
 
-Every player can have only one pet associated at the same time. This association is stored in a separate config file to be persistent across logins. A separate [[Pet Manager]] checks the balloons every second and recreates the balloon if one of them was removed by the business logic.
+# Pet
+A pet is a balloon with a given purpose, defined by its moving rules. Every player can have only one pet associated at the same time. This association is stored in a separate config file to be persistent across logins. A separate [[Pet Manager]] checks the Observers every second and recreates the balloon parts if one of them was removed by the business logic.
 
 # Wall
 A wall is a balloon created at startup with no movements. A Falling Block has the same visuals as a normal block but the player can walk through, so you can build passable walls (fake-walls) e.g. as hidden passage. Only the "Compound" (Falling Block) part of the template is taken, the animal is ignored.
