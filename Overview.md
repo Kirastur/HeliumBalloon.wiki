@@ -11,9 +11,11 @@ The "Falling Blocks" are a native part of minecraft. They looks like a solid blo
 7. Pet assignments are saved across sessions.
 8. Extreme stable because a lot of checks are implemented to make the balloons reliable.
 9. Multiworld support by using Regex for the worldname.
-10. Powerfull API to control almost everything with function calls.
+10. Powerfull API to control almost everything with function calls and Events.
 11. Multi-Language support.
 12. This plugin does not use NMS, Reflection or ProtocolLib, only plain Spigot API. So it is very compatible across minecraft versions.
+13. Detailed documentation as Github Wiki.
+14. API documentation and API Java-Code examples are also located on Github.
 
 # First Steps
 For a quick test do the following:
