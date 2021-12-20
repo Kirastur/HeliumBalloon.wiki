@@ -41,6 +41,11 @@ _Default: 9.9_
 
 If the balloon is more then the given distance away from the target location, the balloon will be destroyed and recreated at the target location. This is a failsafe if something unexpected happens which cannot catched up by the fastspeed mode. Default value is choosen as 9.9 because the maximum length of a leash is 10.0
 
+### startMoveAtDeviation
+_Default: 0.5_
+
+If the player stands still he must at least move the distance given here before the balloon starts its movement. This minimizes the tremble of the balloon if it lowers its speed.
+
 ### oscillatorPeriod
 _Default: 100_
 
