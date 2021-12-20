@@ -35,6 +35,7 @@
 > * [[BalloonElementCreateEvent]]
 > * [[BalloonOscillatorCreateEvent]]
 > * [[BalloonRebuildConfigEvent]]
+> * [[BalloonRefreshAllEvent]]
 * [[Advanced Topics]]
 > * [[Oscillator]]
 > * [[Orchestrator]]
