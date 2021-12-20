@@ -1,47 +1,32 @@
 # Overview
-When HeliumBalloon tries spawn an Entity, it sends this event to let other plugins customize the BlockData. This happens on:
-* Create a FallingBlock as part of a balloon
-* Create the load of a minecart
+When HeliumBalloon tries spawn an Entity, it sends this event to let other plugins customize the Minecraft Entity. The event is sent after the settings from the template are applied.
 
-The event is sent after the settings from the template are applied, and before _World.spawnFallingBlock_ is called.
+**Note:** For Falling Blocks, two events are sent. _BalloonBlockDataCreateEvent_ for the BlockData, and this one for the Entity. Other Spawns (e.g. animals as LivingEntity) are only calling this event.
 
 # Functions
 ### getElement()
     public Element getElement()
-Get the HeliumBallon Element the Block should created for.
-
-### getBlockData()
-    public BlockData getBlockData()
-Get the BlockData you can modify.
+Get the HeliumBallon Element which was created just before. You MUST cast it to the type of desiered use.
 
 # Example
-The following code tests if the BlockData is of type TrapDoor and then close it.
+The following code sets the color of an axolotl:
 
-    @EventHandler
-    public void BalloonEvent(BalloonBlockDataCreateEvent event) {
-        BlockData blockData = event.getBlockData() {
-            if (blockData instanceof TrapDoor) {
-                TrapDoor trapDoor = (TapDoor) blockData;
-                trapDoor.setOpen(false);
-           }
-        }
-    }
-
-Since the Entity Interface is not aware of the Config, you must convert it to your desired object to access Config Data.
-
-    @EventHandler
-    public void BalloonEvent(BalloonBlockDataCreateEvent event) {
+    @EventHandler(priority = EventPriority.NORMAL)
+    public void BalloonEvent(BalloonElementCreateEvent event) {
         Element element = event.getElement();
-        if (element instanceof FallingBlockElement) {
-            FallingBlockElement fbe = (FallingBlockElement) element;
-            ConfigRule configRule = fbe.getRule();
-            ConfigElement configElement = fbe.getConfigElement();
-                .. now you can do you stuff here ...
-       }
+        if (!(element instanceof LivingElement)) {
+            return;
+        }
+        LivingElement livingElement = (LivingElement) element;
+        Entity entity = livingElement.getEntity();
+        if (!(entity instanceof Axolotl)) {
+            return;
+        }
+        Axolotl axolotl = (Axolotl) entity;
+        axolotl.setVariant(Axolotl.Variant.BLUE);
     }
 
-See the _AxolotlForHeliumBalloon_ Demo for a more detailed code.
+# Custom Attribute
+Every Element or Animal has an attribute "custom" which can be any string. The value is not evaluated by the internal HeliumBalloon functions, but is stored in the config, so you can use it to read your individual customization information. (Use the config object's _getCustom()_ function).
 
-
-
-
+See the _AxolotlForHeliumBalloon_ Demo for a more detailed code of this.
