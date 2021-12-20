@@ -1,7 +1,7 @@
 # Overview
 HeliumBalloon has a lot of configuration options to configure a special appearance of your pet. But sometimes they are not enough, so we have implemented a machanism for you to hook into the span process:
 * The [[BalloonBlockDataCreateEvent]] when the BlockData for a FallingBlock should be created
-* The [[BalloonEntityCreateEvent]] when an Entity as part of a Balloon is about to spawn
+* The [[BalloonElementCreateEvent]] when an Entity as part of a Balloon is about to spawn
 
 # Example
 In this example we use the "custom" attribute of the configuration to specify the axolotl variant. 
