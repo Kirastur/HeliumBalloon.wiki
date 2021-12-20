@@ -6,7 +6,7 @@ HeliumBalloon has a lot of configuration options to configure a special appearan
 # Example
 In this example we use the "custom" attribute of the configuration to specify the axolotl variant. 
 
-This plugin listens for the [[BalloonEntityCreateEvent]] event. If the Entity is a Axolotl, the Entity gets modified.
+This plugin listens for the [[BalloonElementCreateEvent]] event. If the Entity is a Axolotl, the Entity gets modified.
 
 Furthermore this plugin demostrate the usage of an additional config. For this, it listens to the [[BalloonRebuildEvent]] to upload its own configuration containing thne new "demoAxolotl" pet to HeliumBalloon.
 
