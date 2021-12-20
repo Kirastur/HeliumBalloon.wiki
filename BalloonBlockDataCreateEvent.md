@@ -41,7 +41,3 @@ Since the Entity Interface is not aware of the Config, you must convert it to yo
     }
 
 See the _AxolotlForHeliumBalloon_ Demo for a more detailed code.
-
-
-
-
