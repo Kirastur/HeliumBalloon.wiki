@@ -30,7 +30,7 @@ List all pets avail in the system regardless of their permission.
 Print various statictical infos.
 
 ### balloon reload
-Reload the configuration and updates all current active pets, walls etc. If the new configuration contains a syntax error, the old configuration is farther used.
+Reload the configuration and updates all current active pets, walls etc. If the new configuration contains a syntax error, the old configuration is farther used. Please remember the _placingDely_ in the config.
 
 ### /balloon purge
 Remove players from the cache which has not logged in for a while.
