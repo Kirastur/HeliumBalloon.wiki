@@ -46,6 +46,11 @@ _Default: 0.5_
 
 If the player stands still he must at least move the distance given here before the balloon starts its movement. This minimizes the tremble of the balloon if it lowers its speed.
 
+### oscillatorHint
+_Default: ""_
+
+When a balloon is created, the systems sends a _BalloonOscillatorCreateEvent_. If you have developed your own oscillator, you can hook into this event,  evaluate this value and eventually override the default Oscillator. If you don't have a custom Oscillator, this value is not used.
+
 ### oscillatorPeriod
 _Default: 100_
 
@@ -112,6 +117,8 @@ This example shows you a Rule named "default" which should be used as default ru
             normalSpeed: 0.1
             switchToFastSpeedAtDistance: 5.0
             maxAllowedDistance: 9.9
+            startMoveAtDeviation: 0.5
+            oscillatorHint: ""
             oscillatorPeriod: 100
             oscillatorAmplitude: 0.1
             rotatorPeriod: 100
