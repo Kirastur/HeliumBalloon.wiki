@@ -30,6 +30,8 @@
 > * [[GUI Manager]]
 > * [[Reload Manager]]
 > * [[Other functions]]
+* [[Events]]
+> * [[BalloonBlockDataCreateEvent]]
 * [[Advanced Topics]]
 > * [[Orchestrator]]
 > * [[CustomSpawnModifier]]
