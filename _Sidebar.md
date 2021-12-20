@@ -32,6 +32,7 @@
 > * [[Other functions]]
 * [[Events]]
 > * [[BalloonBlockDataCreateEvent]]
+> * [[BalloonElementCreateEvent]]
 * [[Advanced Topics]]
 > * [[Orchestrator]]
 > * [[CustomSpawnModifier]]
