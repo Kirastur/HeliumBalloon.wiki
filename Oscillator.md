@@ -45,14 +45,31 @@ Use this function to add a precalculated movement step.
 
 ### addMinecartSpin
     protected void addMinecartSpin(EulerAngle newMinecartSpin)
-Use this function to add a precalculated spin for Minecart-like Elements. Minecart use _Yaw_ and _Pich_ instead of an EulerAngle. The conversion is as follows:
+Use this function to add a precalculated spin step for Minecart-like Elements. Minecart use _Yaw_ and _Pich_ instead of an EulerAngle. The conversion is as follows:
 * X: Not used
 * Y: Yaw (You must set the angle in Rad, not in Degree)
 * Z: Pitch (You must set the angle in Rad, not in Degree)
 
 ### addArmorStandSpin
     protected void addArmorStandSpin(EulerAngle newArmorStandSpin)
-Use this function to add a precalculated spin for ArmorStand-like Elements. ArmorStands use native EulerAngles, so no conversion is needed. Remember to give the angle in Rad.
+Use this function to add a precalculated spin step for ArmorStand-like Elements. ArmorStands use native EulerAngles, so no conversion is needed. Remember to give the angle in Rad.
+
+# Example
+The following implements a linear Y-Move as an oscillator
+    public class DemoOscillator extends SimpleOscillator {
+        @Override
+        protected void prepare() {
+            for (int i = 0; i < 20; i++) {
+                addDeflection(new Vector (0, i/10.0, 0);
+            }
+            for (int i = 20; i > 0; i--) {
+                addDeflection(new Vector (0, i/10.0, 0);
+            }
+        }
+    }
+
+You can find a more detailed example in the PendulumOscillatorForHeliumBalloon Demo.
+
 
 
 
