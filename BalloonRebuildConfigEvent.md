@@ -3,7 +3,7 @@ When a reload is scheduled (e.g. using the API function _reload_) the following 
 1. Send a BalloonRebuildConfigEvent (this Event) to reload the Confifuration
 2. Send a BalloonRefreshAllEvent so that all Ballons are removed and recreated again
 
-If you have you own config you want to publish to HeliumBalloon, you must listen to this Event and add you config using the `addSection` function. If someone cancels this event, the complete old configuration remains untouched.
+If you have you own config you want to publish to HeliumBalloon, you must listen to this Event and add you config using the _addSection_ function. If someone cancels this event, the complete old configuration remains untouched.
 
 # Functions
 ### addSection
@@ -21,7 +21,7 @@ If you can't use the root-level of your config.yml, you can use any subsection o
 
 ### isCancelled
     public boolean isCancelled()
-Check if another plugin has cancelled the Reload. In this case do not need to perform any action, because the new configurations gets thrown away and HeliumBalloon continues to use the old configuration. There is no partial reload.
+Check if another plugin has cancelled the Reload. In this case you don't need to perform any action, because the new configurations gets thrown away and HeliumBalloon continues to use the old configuration. There is no partial reload.
 
 ### setCancelled
     public void setCancelled(boolean isCancelled)
@@ -35,6 +35,7 @@ Cancel the Reload. You cannot undo a cancel. Possible Reasons for you to cancel 
 If you have a reason why you cancel the reload, you can place it here. The Message will then pronted to the initiator.
 
 # Example
+The following example adds the content of it's own config.yml as ConfigSection to HeliumBalloon:
 
     @EventHandler(priority = EventPriority.NORMAL)
     public void BalloonEvent(BalloonRebuildConfigEvent event) {
@@ -53,3 +54,5 @@ If you have a reason why you cancel the reload, you can place it here. The Messa
                 event.cancelWithReason(new BalloonException(null, BalloonException.JAVA_EXCEPTION, null, e));
             }
     }
+
+See the _PendulumOscillatorForHeliumBalloon_ API-Demo for more information.
