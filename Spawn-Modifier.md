@@ -7,7 +7,7 @@ HeliumBalloon has a lot of configuration options to configure a special appearan
 The procedure is as follows (here as example for FallingBlocks):
 1. Create the BlockData using _Bukkit.createBlockData_
 2. Apply modifications from the template (Direction, Slab, Stairs etc.)
-3. Send a [[BalloonBlockDataCreateEvent]] to let the ohter plugins modify the BlockData
+3. Send a [[BalloonBlockDataCreateEvent]] to let the other plugins modify the BlockData
 4. Use _World.spawnFallingBlock_ to spwan the Entity
 5. Apply staandard modifications (disable gravity and drops etc.)
 6. Send a [[BalloonElementCreateEvent]] to let the ohter plugins modify the Entity
