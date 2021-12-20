@@ -10,3 +10,10 @@ In detail, the reload sends a Minecraft **[[BalloonRebuildConfigEvent]]**. If yo
 
 All Balloons needing a ChunckTicket are deferred a given time (see config startup/placingDelay) to let the ChunckTicket load the Chunk befor placing the balloon into it (see [[Bugs and Workarounds]]).
 
+### scheduleRedloadFoNextTick()
+    public void scheduleRedloadFoNextTick()
+Schedule a reload for the next Minecraft Tick.
+
+This function is used on Startup. HeliumBalloon wants to take care that all plugins are loaded before the initial configuration is loaded.
+
+
