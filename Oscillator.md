@@ -33,11 +33,11 @@ After HeliumBalloon has called incrementCounters to let the oscillator calculate
 The same like getCurrentDeflection, but for the spin.
 
 # SimpleOscillator
-This is an abstract implementation of the Oscillator Interface to help you developing you own oscillator. The idea is to precalculate all positions and direction. The SimpleOscillator then handles the _incrementCounters_ and deliver each step the next entry from this precalculated list. For this, the SimpleOscillator manage three indepenend lists (deflection, Rotation for Minecart-Style Elements, Rotation for ArmorStand-like Elements)
+This is an abstract implementation of the Oscillator Interface to help you developing you own oscillator. The idea is to precalculate all positions and direction. The SimpleOscillator then handles the _incrementCounters_ and deliver each step the next entry from this precalculated list. For this, the SimpleOscillator manage three indepenend lists (Deflection, Rotation for Minecart-Style Elements, Rotation for ArmorStand-like Elements)
 
 ### _abstract_ prepare()
     protected abstract void prepare()
-Override this function in you implementation to fill the precalculated the movement and spin lists. HeliumBalloon calls this function only once. See the _PendulumOscillatorForHeliumBalloon_ Demo.
+Override this function in you implementation to fill the precalculated the movement and spin lists. HeliumBalloon calls this function only once (except a missing _setPrepared_, see below). See the _PendulumOscillatorForHeliumBalloon_ Demo.
 
 ### addDeflection
     protected void addDeflection(Vector newDeflection)
@@ -54,8 +54,16 @@ Use this function to add a precalculated spin step for Minecart-like Elements. M
     protected void addArmorStandSpin(EulerAngle newArmorStandSpin)
 Use this function to add a precalculated spin step for ArmorStand-like Elements. ArmorStands use native EulerAngles, so no conversion is needed. Remember to give the angle in Rad.
 
+### setPrepared
+    protected void setPrepared()
+You MUST call this functon when all precalcluated fields are filled, e.g. as last step in your _prepare_ function. This should help you to make asynchronous preparations.
+
+# Link the Oscillator to a Balloon
+If a new Osciallator is needed, HeliumBalloon sends a [[BalloonOscillatorCreateEvent]]. The assignment is done there.
+
 # Example
-The following implements a linear Y-Move as an oscillator
+The following implements a linear Y-Move as an oscillator:
+
     public class DemoOscillator extends SimpleOscillator {
         @Override
         protected void prepare() {
@@ -65,12 +73,8 @@ The following implements a linear Y-Move as an oscillator
             for (int i = 20; i > 0; i--) {
                 addDeflection(new Vector (0, i/10.0, 0);
             }
-        }
+            setPrepared();
+      }
     }
 
 You can find a more detailed example in the PendulumOscillatorForHeliumBalloon Demo.
-
-
-
-
-
