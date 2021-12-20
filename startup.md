@@ -22,6 +22,11 @@ _Default: false_
 
 You can control the output of debugmessages to the cosole using the "/balloon debugenable " and "/balloon debugdisable" commands. But some actions (e.g. building fake-walls) are done at startup, so you need an initial debug settings.
 
+### placingDelay
+_Default: 3_
+
+There is a timegap on the server between requesting a specific place on the map, and the availability of this place. This is important if you want to position a Wall or Rotator there, but no player has activated this place of the map after reload by staying in there. So we must wait after requesting the ChunkTicket and before we can spawn the Entities there. Here you define this delay in seconds. The optimal settings depends on your server.
+
 ### exceptionQuota
 _Default: 10_
 
