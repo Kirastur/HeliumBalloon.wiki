@@ -6,7 +6,7 @@ The Reload Manager handles the reload of the configurations. You can use multipl
     public void reload() throws BalloonException
 Reloads the worldset, rules, templates, walls, rotators and GUI settings from "config.yml" and other sources, and updates all current pets, walls etc. The old rules etc. are thrown away if successfull. If the new configurations contains a syntax error, the old config is farther used.
 
-In detail, the reload sends a Minecraft **BalloonReloadEvent**. If you wanto to use the MultiConfig Feature, your Plugin must listen to this event and adds your ConfigSection to the event (see below). After all ConfigSections are collected and verified, all Balloons (pets, walls etc.) are rebuilded.
+In detail, the reload sends a Minecraft **BalloonReloadEvent**. If you wanto to use the MultiConfig Feature, your Plugin must listen to this event and adds your ConfigSection to the event (see below). After all ConfigSections are collected and verified, a second Event BalloonRebuildAllEvent is sent. This forces all Balloons (pets, walls etc.) to be recreated.
 
 # Event
 ## BalloonReloadEvent
