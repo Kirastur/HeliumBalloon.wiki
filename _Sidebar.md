@@ -37,6 +37,7 @@
 > * [[BalloonRebuildConfigEvent]]
 > * [[BalloonRefreshAllEvent]]
 * [[Advanced Topics]]
+> * [[Spawn Modifier]]
 > * [[Oscillator]]
 > * [[Orchestrator]]
 > * [[Performance]]
