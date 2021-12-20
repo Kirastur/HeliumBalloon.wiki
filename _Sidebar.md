@@ -34,6 +34,7 @@
 > * [[BalloonBlockDataCreateEvent]]
 > * [[BalloonElementCreateEvent]]
 * [[Advanced Topics]]
+> * [[Oscillator]]
 > * [[Orchestrator]]
 > * [[CustomSpawnModifier]]
 > * [[Performance]]
