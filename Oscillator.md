@@ -13,7 +13,7 @@ Enable or disable the deflection-component of the oscillator. This is normally s
 Returns if the oscillator has currently deflection enabled. If not, the oscillator will now calculate a movement.
 
 ### setSpinState
-    public void setSpinState(boolean newSpinState);
+    public void setSpinState(boolean newSpinState)
 Enable or disable the spin (rotating) component of the oscillator. This is normally set by the Balloon Purpose (e.g. Pets and Walls cannot spin because Falling Blocks are not able to do this). So the oscillator can rely on this.
 
 ### hasSpin
@@ -29,6 +29,31 @@ This function is called by HeliumBalloon on every Minecraft tick. The oscillator
 After HeliumBalloon has called incrementCounters to let the oscillator calculate the new deflection and spin, he cycles through all Elements using this oscillator to get the new deflection for each element. (You must deliver the absolute deflection here, not the difference to the last tick). If all Elements should move synchronously, you shoud return the same values for all Elements.
 
 ### getCurrentSpin
-    public EulerAngle getCurrentSpin(Element element);
+    public EulerAngle getCurrentSpin(Element element)
 The same like getCurrentDeflection, but for the spin.
+
+# SimpleOscillator
+This is an abstract implementation of the Oscillator Interface to help you developing you own oscillator. The idea is to precalculate all positions and direction. The SimpleOscillator then handles the _incrementCounters_ and deliver each step the next entry from this precalculated list. For this, the SimpleOscillator manage three indepenend lists (deflection, Rotation for Minecart-Style Elements, Rotation for ArmorStand-like Elements)
+
+### _abstract_ prepare()
+    protected abstract void prepare()
+Override this function in you implementation to fill the precalculated the movement and spin lists. HeliumBalloon calls this function only once. See the _PendulumOscillatorForHeliumBalloon_ Demo.
+
+### addDeflection
+    protected void addDeflection(Vector newDeflection)
+Use this function to add a precalculated movement step. 
+
+### addMinecartSpin
+    protected void addMinecartSpin(EulerAngle newMinecartSpin)
+Use this function to add a precalculated spin for Minecart-like Elements. Minecart use _Yaw_ and _Pich_ instead of an EulerAngle. The conversion is as follows:
+* X: Not used
+* Y: Yaw (You must set the angle in Rad, not in Degree)
+* Z: Pitch (You must set the angle in Rad, not in Degree)
+
+### addArmorStandSpin
+    protected void addArmorStandSpin(EulerAngle newArmorStandSpin)
+Use this function to add a precalculated spin for ArmorStand-like Elements. ArmorStands use native EulerAngles, so no conversion is needed. Remember to give the angle in Rad.
+
+
+
 
