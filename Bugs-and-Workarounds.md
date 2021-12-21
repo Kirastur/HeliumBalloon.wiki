@@ -27,10 +27,10 @@ If you need a continuous spin, you should consider to use an _[[armorstand]]_ in
 Helium Balloons are based on Falling Blocks. Some blocks don't have a "Falling Block" expression, so they are not drawn if used as Falling Blocks. As a result we cannot make them visable as Balloons. This include bells, banners and some other blocks with special handlings in minecraft.
 
 ## ChunkTickets
-There is a timegap on the server between requesting a ChunkTicket, and the availability of this Chunk. This results in spawning Entities there fails. This is important for a server-restart, because Walls and Rotators are only placed once. As a workaround we introduced a delay between ChunkTicket-Request and Entity-Spawn. Please see _placingDelay_ in the config.
+In the first Ticks after a server-start we can't place a Balloon in the world, even if we have requested a ChunkTicket. We assume that there is a timegap on the server between requesting a ChunkTicket, and the availability of this Chunk (even if isLoaded returns true). This is important, because Walls and Rotators are only placed once (in opposite to Pets, which have a permanent check). As a workaround we introduced a delay between ChunkTicket-Request and Entity-Spawn. Please see _placingDelay_ in the config.
 
 ## Client Move Ahead
-If you have an Entity of type FallingBlock and move this block, the client tries to move this block smoothly. Therefore he assumes that the speed will not change (except friction) and moves the balloon further until he relasize that the velocity was changed to a lower level and moves back the block. This result in some kind of tremble. This is a client problem, the server always has the correct place and speed. As a workaround we introduced a minimal distance the player had to move before the balloon starts his movement. See rule-parameter _startMoveAtDeviation_.
+If you have an Entity of type FallingBlock and move this block, the client tries to move this block smoothly. Therefore he assumes that the speed will not change (except air friction) and moves the balloon further until he relasize that the velocity was changed to a lower level and moves back the block. This result in some kind of tremble. This is a client problem, the server always has the correct place and speed. As a workaround we introduced a minimal distance the player had to move before the balloon starts his movement. See rule-parameter _startMoveAtDeviation_.
 
 
 
