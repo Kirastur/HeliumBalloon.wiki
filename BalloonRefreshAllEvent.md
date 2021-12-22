@@ -1,9 +1,16 @@
 # Overview
-After the configuration has changed, all Balloons are removed and must recreated again. To inform the plugins, that all balloons are removed, HeliumBalloon sends this event.
+After the configuration has changed, all Balloons must checked against the new config. This covers the following situations:
+* The new config has a new balloon added, which must be created
+* The new config has changed the behaviour of an existing balloon, so the balloon must removed and recreated again
+* The new config does not longer contain a specific balloon, so it must removed.
 
-All Plugins using Observers are forced to create new Observers and register them with _addObserver_. There is no need to remove the old Observers, because HeliumBalloon has done this before this event is sent.
+Hints:
+* If you are shure that the configuration of a balloon is not affected by the previous reload, you can ignore the event
+* The Balloons controlled by an internal Manager (Pets, Walls, Rotators) are always removed and recreated
+* Observers not touched by an internal Manager or EventHandler will remain in their previous state (a refreshAll does not automatically remove all Observers)
+* A BalloonRefreshAllEvent is automatically sent afer a successfull [[BalloonRebuildConfigEvent]]. In the current implementation it's not designed to send a BalloonbRefreshAllEvent for another reason.
 
-Balloons controlled by an integrated Manager (Pets, Walls and Rotators) are automatically recreated by their Manager.
+All Plugins using Observers are asked to remove their own Observers, and create new Observers and register them with _addObserver_.
 
 # Functions
 This event has no functions and is not cancellable.
