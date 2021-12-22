@@ -22,5 +22,5 @@ To rollback this demo, do the folowing:
 2. Switch "loadLocalConfig" back to "true" in your HeliumBalloon config.
 
 # SourceCode
-The Code is avail on Github: https://github.com/Kirastur/DumpDemoForHeliumBalloon
+The Code is available on Github: https://github.com/Kirastur/DumpDemoForHeliumBalloon
 
