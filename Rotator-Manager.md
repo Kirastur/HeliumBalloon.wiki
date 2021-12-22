@@ -13,4 +13,5 @@ Removes a rotator. All rotators are created on load (via BalloonRefreshAllEvent)
 
 ### createRotator
     public Rotator createRotator(ConfigRotator configRotator, World world) throws BalloonException
-Recreates a rotator after it has been destoyed with destroyRotator.
+Recreates a rotator after it has been destoyed with `destroyRotator`.  You can also add news rotators here if you build your own _ConfigRotator_ before. If HeliumBallon sends a BalloonRefreshAllEvent, the Rotator Manager removes all rotators not covered by the rebuilded configuration. In this case you need to listen to the Event and readd your custom rotator again.
+
