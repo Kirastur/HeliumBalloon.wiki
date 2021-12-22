@@ -45,4 +45,5 @@
 * [[Java Examples]]
 > * [[AxolotlForHeliumBalloon]]
 > * [[DumpDemoForHeliumBalloon]]
+>  * [[PendulumOscillatorForHeliumBalloon]]
 * [[Final Remarks]]
