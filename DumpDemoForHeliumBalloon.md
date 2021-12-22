@@ -8,7 +8,7 @@ To learn how to use dumps, do the following:
 1. Take care that no other plugins using the HeliumBalloon API exists on your server.
 2. Start you minecraft server with default HeliumBalloon configuration.
 3. Enter "balloon dumpconfig" on the console.
-4. Copy the output and append it to the Demo-Plugin's  (!) file (the text starts with "HeliumBalloon: {", and ends wit "}").
+4. Copy the output and append it to the Demo-Plugin's  config.yml file (the text starts with "HeliumBalloon: {", and ends wit "}").
 5. Goto HeliumBalloon config and set "loadLocalConfig" to false.
 6. Restart your minecraft server.
 
