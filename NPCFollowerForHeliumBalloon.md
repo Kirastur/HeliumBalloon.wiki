@@ -25,9 +25,10 @@ To watch the demo, do the following:
 If you can't see the NPC, move a bit away from your position and turn around.
 
 ### 3. Set three waypoints (so they build a triangle)
-* Enter "/npc path" to enter the waypoint editor
-* Use "Left moue click" to place the three waypoints
-* Enter "/npc path" to exit the waypoint editor
+* Enter `/npc path` to enter the waypoint editor
+* Use _Left moue click_ to place the three waypoints
+* Enter `/npc path` to exit the waypoint editor
+
 ==> You see the npc hiking around
 
 ### 4. Optional: Reduce the speed of the NPC
