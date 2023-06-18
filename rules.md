@@ -113,7 +113,6 @@ This example shows you a Rule named "default" which should be used as default ru
             switchToFastSpeedAtDistance: 5.0
             maxAllowedDistance: 9.9
             startMoveAtDeviation: 0.5
-            oscillatorHint: ""
             oscillatorPeriod: 100
             oscillatorAmplitude: 0.1
             rotatorPeriod: 100
