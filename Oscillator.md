@@ -59,7 +59,7 @@ Use this function to add a precalculated spin step for ArmorStand-like Elements.
 You MUST call this functon when all precalcluated fields are filled, e.g. as last step in your _prepare_ function. This should help you to make asynchronous preparations.
 
 # Link the Oscillator to a Balloon
-If a new Osciallator is needed, HeliumBalloon sends a [[BalloonOscillatorCreateEvent]]. The assignment is done there.
+If a new Osciallator is needed, you must create a new behavior. See [[Definitions]].
 
 # Example
 The following implements a linear Y-Move as an oscillator:
