@@ -1,10 +1,10 @@
 # Overview
-A template can contain elements. For example a template consists of a lantern and a chain mounted at the bottom of the lantern, and each of them is an element. An element is represented by one "Falling Block". Every element is identified by its name. The name must be unique across the template.
+A template can contain blocks. For example a template consists of a lantern and a chain mounted at the bottom of the lantern, and each of them is an element. Each of this is represented by one "Falling Block". Every element is identified by its name. The name must be unique across the template.
 
-# Parameters in section "templates.(TemplateName).elements"
-The section "elements" contains an unordered list of elements, identified by their ElemnentName:
+# Parameters in section "templates.(TemplateName).blocks"
+The section "blocks" contains an unordered list of falling blocks, identified by their BlockName:
 
-# Parameters in section "... elements.(ElementName)"
+# Parameters in section "... blocks.(BlockName)"
 
 ## Fixed Entries
 These entries are avail and allowed for all kind of Falling Blocks.
@@ -104,7 +104,7 @@ The following example describes a lantern with a chain. This pet follows the pla
     templates:
         demo2:
             rule: demo2
-            elements:
+            blocks:
                 body:
                     material: LANTERN
                 rope:
