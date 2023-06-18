@@ -8,7 +8,7 @@
 > * [[worldsets]]
 > * [[rules]]
 > * [[templates]]
->> * [[elements]]
+>> * [[blocks]]
 >> * [[living (animal)]]
 >> * [[minecart]]
 >> * [[armorstand]]
