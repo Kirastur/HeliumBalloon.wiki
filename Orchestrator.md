@@ -7,6 +7,8 @@ If you customize one of the Managers, you had to override the appropriate "creat
 
 Only one orchestrator can register itself an API. You you must set "passiveMode" to "true "in the config [[startup]] section and register yourself instead using "registerAPI".
 
+The HeliumPlugin itself enables on STARTUP. If you replace the API resp. Orchestrator with you own one, please do this in STARTUP also, so all other plugings relying on a functional HeliumBalloon API can trust on this at POSTWORLD.
+
 # Functions
 ### registerAPI
     public final boolean registerAPI()
@@ -31,7 +33,8 @@ In this example you want to enhance the Wall Manager. For this you must perform 
 onEnable:
 
     EnhancedOrchestrator myOrchestrator = new EnhancedOrchestrator(this);
-    myOrchestrator.registerAPI();
+    HeliumBalloonAPI api = new HeliumBalloonAPI(myOrchestrator);
+    HeliumBalloonProvider.setAPI(myAPI);
 
 # Commands
 The "/balloon" command is implemented by using only API functions. Sou you can use all existing commands with you custom orchestrator.
