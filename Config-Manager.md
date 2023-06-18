@@ -12,7 +12,7 @@ Get a ConfigSection with the given name. See the chapter below how you can use t
 
 ### dumpConfigSection
     public String dumpConfigSection(String sectionName)
-Get a textual export of the section (see the "DumpDemo for HeliumBalloon" example. Or use the "balloon /dumpconfig" command.)
+Get a textual export of the configuration as string. The string has the same format an used in the config.yml, so you can paste it there fot later use. See the _DumpDemoForHeliumBalloon_ API-Demo.
 
 ### getBalloonNames
     public List<String> getBalloonNames(BalloonDefinition balloonDefinition)
@@ -26,38 +26,60 @@ Find a balloon with the given name, regardless of its type.
     public ConfigHelper getConfigHelper()
 Get the global ConfigHelper-Object for this instance. You need to pass-through this object if you want to create a section, template or balloon on the fly.
 
+# Section
+A section is a goup of rules, templates and balloons loaded from the same source. The section object delivers the following methods to access its content:
 
+### getName
+    public String getName()
+Get the unique name of this section.
 
+### getFullName()
+    public String getFullName()
+Get the full name of this section. A fullname may include the filepath.
 
+### findWorldset
+    public ConfigWorldset findWorldset(String worldsetName)
+Find a worldset with the given name,. See [[worldsets]]. Returns NULL if no worldset with the given name exists.
 
-### findConfigPet
-    public ConfigPet findConfigPet(String petName)
-Get the pet with the given name as defined in the "pet" section of the config. If no pet with this name is found, _null_ is returned. A pet is a global resource, so you cannot have two pets with the same name in different sections.
+### getDefaultWorldset
+    public ConfigWorldset getDefaultWorldset() throws BalloonException
+Get the default worldset for this section. Throws an exception is no worldselt is set as default.
 
-### getConfigPetNames
-    public Set<String> getConfigPetNames()
-Get the names of all existing pet definitions.
+### getWorlsetNames
+    public List<String> getWorlsetNames()
+Get a list of all worldsets declared in this section.
 
-### getConfigSectionNames
-    public Set<String> getConfigSectionNames()
-Get a list of all configuration sections loaded. There is a default section "HeliumBalloon" which is loaded by default (if _loadLocalConfig_ is _true_) and contains the data from the HeliumBalloon's config.yml. Other sections can be loaded during a _BaloonRebuildConfigEvent_.
+### findRule
+    public ConfigRule findRule(String ruleName)
+Find a rule with the given name. See [[rules]]. Returns NULL if no rule with the given name exists.
 
-### findConfigTemplateInSection
-    public ConfigTemplate findConfigTemplateInSection(String sectionName, String templateName)
-Search a given Section for a template with the given name. The template can be used to setup you own Observers. See _addObserver()_ and the _QuickWallForHeliumBalloon_ Demo.
+### getDefaultRule()
+    public ConfigRule getDefaultRule() throws BalloonException {
+Get the default rule for this section. Throws an exception is no rule is set as default.
 
-### findConfigRuleInSection
-    public ConfigRule findConfigRuleInSection(String sectionName, String ruleName)
-Search a given Section for a Rule with the given name. The rule can be used to create your own template on the fly.
+### getRuleNames
+    public List<String> getRuleNames()
+Get a list of all rules declared in this section.
 
-### findConfigWorldsetInSection
-    public ConfigWorldset findConfigWorldsetInSection(String sectionName, String worldsetName)
-Search a given Section for a Worldset with the given name. The worldset can be used to create your own template on the fly.
+### findTemplate
+    public ConfigTemplate findTemplate(String templateName)
+Find a template with the given name. See [[templates]]. Returns NULL if no template with the given name exists.
 
-### public String dumpConfigSection
-    public String dumpConfigSection(String sectionName)
-Get a dump of the configuration as string. The string has the same format an used in the config.yml, so you can paste it there fot later use. See the _DumpDemoForHeliumBalloon_ API-Demo.
+### getTemplateNames
+    public List<String> getTemplateNames()
+Get a list of all templates declared in this section.
 
-**Notes:** To query Walls and Rotators, please use _getAllWalls()_ resp. _getAllRotators()_. For GUI see the [[GUI Manager]].
+Note: There is no "default" template.
 
+### findBalloon
+    public ConfigBalloon findBalloon(String balloonName)
+Find a balloon with the given name, regardless of the type. See [[pets]], [[walls]] and [[rotators]]. Returns NULL if no balloon with the given name exists.
+
+### hasBalloon
+    public boolean hasBalloon(ConfigBalloon balloonToTest)
+Test if the given balloon belongs to this section.
+
+### getGuiMenu
+    public ConfigGuiMenu getGuiMenu()
+Get the GUI Menu declared in this section. See [[gui]].
 
