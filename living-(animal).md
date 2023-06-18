@@ -61,6 +61,11 @@ _Valid for: FOX_
 
 Possible values: See [Spigot API Fox.Type](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/Fox.Type.html)
 
+### frogVariant
+_Valid for: FROG_
+
+Possible values: See [Spigot API Frog.Variant](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/Frog.Variant.html)
+
 ### horseColor
 _Valid for: HORSE_
 
