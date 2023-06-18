@@ -8,7 +8,7 @@ The system first tries to resolve the complete 5-digit localce string ("de_de").
 
 The Attribute "demotext" is only an example here. The Multilanguate Tetx feature is avail for the following config options:
 
-* GUI Menu (Title) and GUI items (see [[gui]] and [[gui item]])
+* GUI Menu (Title) and GUI items (see [[gui]])
 * Messages send to the Player or CommandSender as response for a command (see [[messages]])
 
 The following are **NOT** participating in multilanguage:
