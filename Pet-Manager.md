@@ -1,7 +1,15 @@
 # Overview
-A Pet is a set of Balloons following a player. A pet is identified by its ordered list of templates.
+A Pet is a Balloon following a player. A pet is identified by its ordered list of templates. (The first template in the list which fitts to the world is used). See [[pets]].
 
 # API functions
+### getConfigPetNames
+   public List<String> getConfigPetNames()
+Get all pets condiguration which are declared in the system, regardless if they are currently in use.
+
+### findConfigPet
+    public ConfigPet findConfigPet(String petName)
+Get the configuration of the pet with the given name as loaed into the [[Config Manager]].
+
 ### findPersistentPetForPlayer
     public ConfigPet findPersistentPetForPlayer(OfflinePlayer offlinePlayer)
 Check the persistent configuration if a player has assigned a pet. This function checks only the configuration, and the return value is regardless if the pet is currently summoned or not. If no pet is assigned, the return value is _null_.
