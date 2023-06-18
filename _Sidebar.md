@@ -28,6 +28,7 @@
 > * [[Wall Manager]]
 > * [[Rotator Manager]]
 > * [[GUI Manager]]
+> * [[Definitions]]
 > * [[Observer Manager]]
 > * [[Other functions]]
 * [[Events]]
