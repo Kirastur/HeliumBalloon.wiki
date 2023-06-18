@@ -33,7 +33,7 @@ Define the icon which is displayed in the GUI for this pet. For a list of valied
 **Hint:** For _title_ and _description_ you can use multilanguage text. Please see [[multilanguage]] for more infomation.
 
 ### behavior
-Change the oscillator or observer of the prt. You must develope an Addon for HeliumBalloon and add Custom Behaviors before you ca use this.
+Change the oscillator or observer of the pet. You must develope an Addon for HeliumBalloon and add Custom Behaviors before you ca use this.
 
 # Example
 The following example defines a pet, which is a sweet cat in the ovewrwold and transform into a magma cube if the player uses a portal to enter the nether.
