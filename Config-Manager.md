@@ -2,6 +2,34 @@
 The Config Manager is responsible for all configuration information. Normally this is the information stored in the three configuration files "config.yml", "player.yml" and "messages.yml". But you can use the API to add informationen from other sources, e.g. from your own plugin config.yml. Every source is called a "Section". Pets, Walls Rotators and GUI are global and must have a global unique name, where the others (Worldset, Rules and Templates) are only local.
 
 # API functions
+### getConfigSectionNames
+    public List<String> getConfigSectionNames()
+Get al list of all sections loaded into HeliumBaloon. As Section represents a part of a file where the [[Reload Manager]] has loaded the configuration from. Roles and Templaes are only local to the section where pets, rotators and walls are global resources.
+
+### findSection(String sectionName)
+    public ConfigSection findSection(String sectionName)
+Get a ConfigSection with the given name. See the chapter below how you can use this object.
+
+### dumpConfigSection
+    public String dumpConfigSection(String sectionName)
+Get a textual export of the section (see the "DumpDemo for HeliumBalloon" example. Or use the "balloon /dumpconfig" command.)
+
+### getBalloonNames
+    public List<String> getBalloonNames(BalloonDefinition balloonDefinition)
+Get a list of all Balloons of the given type. See [[Definitions]] for more information about balloon types.
+
+### findBalloon
+    public ConfigBalloon findBalloon(String balloonName)
+Find a balloon with the given name, regardless of its type. 
+
+### getConfigHelper
+    public ConfigHelper getConfigHelper()
+Get the global ConfigHelper-Object for this instance. You need to pass-through this object if you want to create a section, template or balloon on the fly.
+
+
+
+
+
 ### findConfigPet
     public ConfigPet findConfigPet(String petName)
 Get the pet with the given name as defined in the "pet" section of the config. If no pet with this name is found, _null_ is returned. A pet is a global resource, so you cannot have two pets with the same name in different sections.
