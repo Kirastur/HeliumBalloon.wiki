@@ -24,17 +24,17 @@ https://www.spigotmc.org/resources/heliumballoon.95902
 ## What next?
 For the next versions of HeliumBallon we are planning the following features:
 
-* Add customization support for Minecraft 1.17 and 1.18 blocks and entities
+* Add customization support for Minecraft 1.20 blocks and entities
+* Publish "Custom Heads for HeliumBalloon" and "NPC Follower for HeliumBalloon"
 * Dynamic walls and rotators which can be created by command tools (or API) where no reload of the configuration is needed
 * Give Pets a DisplayName
 * Store player<=> pet association in a database (rather than player.yml) so you can use the config with multiple servers
 * More use cases (e.g. chairlift)
-* Overcome the limit of one balloon type per template
+* Overcome the limit of one element type per template
 * Age of animals (e.g. baby)
 * Balloons with supporter functionallity (e.g. hopper or dispenser)
-* Addon for custom skulls and particles
+* Addon for particles
 * Adding Javadoc für a better use of the Java objects for other plugin developers
-* Port to Nukkit
 
 It's one of the design goals to not change the map. So we will not implement a function like "convert a normal block into a ballon falling block".
 
