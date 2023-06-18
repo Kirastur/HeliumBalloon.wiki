@@ -157,7 +157,7 @@ The following example repesents a cat staying on a red carped:
                 cattype: CALICO
                 collarColor: BLUE
                 tamed: true
-            elements:
+            blocks:
                 floor:
                     material: RED_CARPET
                     y: -0.06
