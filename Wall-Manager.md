@@ -2,6 +2,14 @@
 A wall is a static ballon created at startup (or reload) with no movement. Since the walls are build in the config, there is only a limited set of functions to control them at runtime.
 
 # API functions
+### getConfigWallNames
+    public List<String> getConfigWallNames()
+Get all wall configuration which are declared in the system, regardless if they are currently in use.
+
+### findConfigWall
+    public ConfigWall findConfigWall(String wallName)
+Get the configuration of the wall with the given name as loaed into the [[Config Manager]].
+
 ### getAllWalls
     public List<Wall> getAllWalls()
 
