@@ -2,6 +2,14 @@
 A rotator is a ballon created at startup (or reload) on a fixed position with spinning arounts its y-axis. Since the rotators are build in the config, there is only a limited set of functions to control them at runtime.
 
 # API functions
+### getConfigRotatorlNames
+    public List<String> getConfigRotatorlNames()
+Get all rotators configuration which are declared in the system, regardless if they are currently in use.
+
+### findConfigRotator
+    public ConfigRotator findConfigRotator(String wallName)
+Get the configuration of the rotator with the given name as loaed into the [[Config Manager]].
+
 ### getAllRotators
     public List<Rotator> getAllRotators()
 
