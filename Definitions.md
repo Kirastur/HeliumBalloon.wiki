@@ -64,10 +64,19 @@ List al registered balloon definitions.
     public void addBalloonDefinition(BalloonDefinition balloonDefinition)
 Add a new balloon definition.
 
+# Compatibility Manager
+If you define you own type, behavior or balloon, you **must** declare wo this other types you new type is compatible. For example an amorstand can't move, so it's only compatible to rotators. 
 
+### isCompatible
+    public boolean isCompatible(ElementDefinition elementDefinition,
+                                BehaviorDefinition behaviorDefinition,
+                                BalloonDefinition balloonDefinition)
+Checks if the given combination of element, behavior and balloon is declared as compatible.
 
+### addCompatibility
+    public void addCompatibility(ElementDefinition elementDefinition,
+                                 BehaviorDefinition behaviorDefinition,
+                                 BalloonDefinition balloonDefinition)
+Register an new compatibility.
 
-
-
-
-
+Note: There is no config option in config.yml to add compatibility manually, so it's the job of your plugin to declare to which your expansion is compatibe. 
