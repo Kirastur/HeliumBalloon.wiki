@@ -5,19 +5,20 @@ When a reload is scheduled (e.g. using the API function _reload_) the following 
 
 If you have you own config you want to publish to HeliumBalloon, you must listen to this Event and add you config using the _addSection_ function. If someone cancels this event, the complete old configuration remains untouched.
 
+**Note:** Instead of listening to this event, you can use the "ReloadRegistration" in [[Reload Manager]].
+
 # Functions
+### getConfigHelper
+    public ConfigHelper getConfigHelper()
+Get the global ConfigHelper for this instance of HeliumBalloon. If you are running more than one instance of HeliumBalloon, you can use this object to decide if the event belongs to your instance.
+
+### public boolean isInitial
+    public boolean isInitial()
+Flag if the event is sent during startup which means you don not need to call a `plugin.reloadConfig()` before.
+
 ### addSection
     public void addSection(ConfigSection newSection) throws BalloonException
-Add a new ConfigSection to the list of used Sections. To help you building a ConfigSection, there are the following helper-functions:
-
-### buildConfigSectionFromConfigFile
-    public ConfigSection buildConfigSectionFromConfigFile(Plugin fileOwnerPlugin) throws BalloonException
-Read the config.yml from the given plugin as it was the HeliumBalloon config.yml. You can use all known section there like "rules:" or "pets:".
-Unknown sections are ignored, so you can stil use the config.yml for your own configuration.
-
-### buildConfigSectionFromFileSection
-    public ConfigSection buildConfigSectionFromFileSection(String sectionName, ConfigurationSection fileSection)
-If you can't use the root-level of your config.yml, you can use any subsection of any Minecraft ConfigurationsSection. 
+Add a new ConfigSection to the list of used Sections. You create a new section by instanciating the `ConfigSection` object.
 
 ### isCancelled
     public boolean isCancelled()
@@ -44,7 +45,9 @@ The following example adds the content of it's own config.yml as ConfigSection t
                 return;
             }
             plugin.reloadConfig();
-            ConfigSection newSection = event.buildConfigSectionFromConfigFile(plugin);
+            nyName = plugin.getName();
+            mySection = plugin.getConfig().getRoot();
+            ConfigSection newSection = new ConfigSection(myName, event.getConfigHelper(), mySection);
             event.addSection(newSection);
             } catch (BalloonException be) {
                 be.printStackTrace();
@@ -54,7 +57,5 @@ The following example adds the content of it's own config.yml as ConfigSection t
                 event.cancelWithReason(new BalloonException(null, BalloonException.JAVA_EXCEPTION, null, e));
             }
     }
-
-See the _PendulumOscillatorForHeliumBalloon_ API-Demo for more information.
 
 **Hint:** The local HeliumBalloon's config.yml is loaded with event priority LOW, so please dont use this priority for your ConfigSections.
