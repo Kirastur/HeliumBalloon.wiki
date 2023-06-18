@@ -1,8 +1,6 @@
 # Overview
 A template can contain one Living Entity. The Entity and is identified by its EntityType.
 
-**Important: Before HeliumBalloon Version 1.5 this section was named _animal_, but with the introduction of villager propertries we renamed this to _living_. Please update your config if you are migrating from an older version of HeliumBalloon**
-
 # Parameters in the section "templates.(TemplateName).living"
 ## Fixed Entries
 These entries are avail and allowed for all kind of entities.
