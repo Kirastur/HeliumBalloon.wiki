@@ -15,16 +15,38 @@ Find an element definition with the given name. Predefined element types are:
 * blocks
 * living
 * minecart
-
-Note: The AddOn "Custom Heads for HeliumBalloon" adds "head".
+* head (in AddOn "Custom Heads for HeliumBalloon")
 
 ### listElementDefinitions()
     public List<ElementDefinition> listElementDefinitions()
-List al known element definitions.
+List al registered element definitions.
 
 ### addElementDefinition
     public void addElementDefinition(ElementDefinition elementDefinition)
 Add a new element definition.
+
+
+# Behavior Manager
+### findBehaviorDefinition
+    public BehaviorDefinition findBehaviorDefinition(String definitionName)
+Find a behaviordefinition with the given name. Predefined element types are:
+* following (used for pets)
+* fixed (used for walls and rotators)
+* head (in AddOn "Custom Heads for HeliumBalloon")
+* npc (in Addon "NPC Follower for HeliumBalloon")
+
+### listBehaviorDefinitions
+    public List<BehaviorDefinition> listBehaviorDefinitions()
+List al registered behavior definitions.
+
+### addBehaviorDefinition
+    public void addBehaviorDefinition(BehaviorDefinition behaviorDefinition)
+Add a new behavior definition.
+
+### getBehaviorHelper
+    public BehaviorHelper getBehaviorHelper()
+Get the global BehaviorHelper-Object for this instance. You need to pass-through this object if you want to create a new behavior.
+
 
 
 
