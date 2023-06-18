@@ -45,6 +45,9 @@ Default: empty
 
 A string usable for custom template extensions. Pleas see the API for more information.
 
+#  Note
+The addon "Custom Heads for HeliumBalloon" adds a new element type "head".
+
 # Example
 The following template definition represents a caged Evoker:
 
@@ -60,7 +63,7 @@ The following template definition represents a caged Evoker:
             living:
                 type: EVOKER
                 leash: true
-            elements:
+            blocks:
                 top:
                     material: GLASS
                     y: +1
