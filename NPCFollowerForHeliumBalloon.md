@@ -1,6 +1,8 @@
 # Overview
 This is a Demo-Plugin for HeliumBalloon to demonstrate how you can create and use custom Observers. 
 
+**This plugin is not yet updated to HeliumBalloon 2.0**
+
 You can create a Balloon which follows a given Entity. In this example the Entity is identified by it's name, e.g. a citizens NPC.
 
 # Limitations
