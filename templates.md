@@ -25,8 +25,8 @@ _Default: No living entity_
 
 A template can contain a "living entity", e.g. a cat. This can be an animal, a villager or any other mob. Only one living entity is allowed (see [[living (animal)]]).
 
-### elements
-_Default: No elements_
+### blocks
+_Default: No blocks_
 
 A template can contain a set of "Falling Blocks"", e.g. a stone. Only one element-set is allowed, but the set can contain more than one block (see [[elements]]).
 
