@@ -12,11 +12,6 @@ _Default: true_
 
 Specify if the plugin should load secton information (Templates, Pets, Walls etc.) from the HeliumPlugin's config.yml. Normally this is set to true. But if you implement your own config handler (e.g. using a database) you can set this to false.
 
-### warnOnWrongPurpose
-_Default: true_
-
-Pets walls etc. are based on templates. According to the parts a template can contain (e.g. Falling Blocks, LivingEntiries, ArmorStands etc.) a template can not be fully compatible with the desired use. If a template contains a part not suitable for a given purpose (e.g. an ArmorStand cannot be used as a pet), this parts are silently passed over during balloon creation. The Config Loader can detect this incompatibes and warn on start or reload.
-
 ### debug
 _Default: false_
 
