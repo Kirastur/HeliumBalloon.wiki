@@ -29,7 +29,7 @@ Add a new element definition.
 # Behavior Manager
 ### findBehaviorDefinition
     public BehaviorDefinition findBehaviorDefinition(String definitionName)
-Find a behaviordefinition with the given name. Predefined element types are:
+Find a behavior definition with the given name. Predefined behavior types are:
 * following (used for pets)
 * fixed (used for walls and rotators)
 * head (in AddOn "Custom Heads for HeliumBalloon")
@@ -46,6 +46,23 @@ Add a new behavior definition.
 ### getBehaviorHelper
     public BehaviorHelper getBehaviorHelper()
 Get the global BehaviorHelper-Object for this instance. You need to pass-through this object if you want to create a new behavior.
+
+# Balloon Manager
+### findBalloonDefinition
+    public BalloonDefinition findBalloonDefinition(String definitionName)
+Find a nballoon definition with the given name. Predefined balloon types are:
+* pets
+* walls
+* rotators
+* npcs (in AddOn "NPC Follower for HeliumBalloon")
+
+### listBalloonDefinitions()
+    public List<BalloonDefinition> listBalloonDefinitions()
+List al registered balloon definitions.
+
+### addBalloonDefinition
+    public void addBalloonDefinition(BalloonDefinition balloonDefinition)
+Add a new balloon definition.
 
 
 
