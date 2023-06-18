@@ -4,7 +4,7 @@ A template can contain one minecart. A minecart can carry another Minecraft bloc
 # Parameters in the section "templates.(TemplateName).minecart"
 
 ### load
-This represents the displayed load of the cart. It's a subsection, where you can use the same parameters as in a single [[elements]] section. Please see the example below.
+This represents the displayed load of the cart. It's a subsection, where you can use the same parameters as in a single [[blocks]] section. Please see the example below.
 
 ### loadOffset
 _Default: 6_
