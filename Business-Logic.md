@@ -60,4 +60,4 @@ A pet is a balloon with a given purpose, defined by its moving rules. Every play
 A wall is a balloon created at startup with no movements. A Falling Block has the same visuals as a normal block but the player can walk through, so you can build passable walls (fake-walls) e.g. as hidden passage. Only the "Compound" (Falling Block) part of the template is taken, the animal is ignored.
 
 ### Rotator
-A rotator is like a wall, but it is spinning around. Only "Minecrart" and "Armorstand" parts can be used as rotators. Both oh them have different spinning algorithms.
+A rotator is like a wall, but it is spinning around. Only "Minecrart" and "Armorstand" parts can be used as rotators. Both of them have different spinning algorithms.
