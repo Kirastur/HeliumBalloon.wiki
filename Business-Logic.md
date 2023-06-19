@@ -51,7 +51,7 @@ The configuration of an Observer is represented by a [[templates]] entry. If the
 The oscillator defines regular movements around the central position (like swinging or rotating). 
 
 # Balloon
-Balloons definbe the way a template is used.
+Balloons define the way a template is used.
 
 # Pet
 A pet is a balloon with a given purpose, defined by its moving rules. Every player can have only one pet associated at the same time. This association is stored in a separate config file to be persistent across logins. A separate [[Pet Manager]] checks the Observers every second and recreates the balloon parts if one of them was removed by the business logic.
