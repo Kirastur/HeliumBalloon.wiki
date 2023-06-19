@@ -33,7 +33,7 @@ Here you set the absolute coordinates of the wall.
 **Hint:** To collect the coordinates, press F3 on your keyboard and move the player to the target position. Then you can read the coordinates from the   screen output (press F3 again do disable the coordinates display).
 
 ### behavior
-Change the oscillator or observer of the wall. You must develope an Addon for HeliumBalloon and add Custom Behaviors before you can use this.
+Change the oscillator or observer of the wall. You must develope an Addon for HeliumBalloon and add Custom Behaviors before you can use this. See [[Definitions]].
 
 # Example
     templates:
