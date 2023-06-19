@@ -47,7 +47,7 @@ Load a ConfigSection from a given place. The name must be unique. Use this funct
 Load a ConfigSection from a plugin's default config.yml. Use this function instead of creating the a new `ConfigSection` object directly.
 
 # BehaviorHelper
-On Element creation the default element object calls the behavior, so the behavior can customize the element. Per default the behavior sends a [[BalloonBlockDataCreateEvent]] and a [[BalloonElementCreateEvent]], so 3rd party plugins can listen to it and make changes (see the [[AxolotlForHeliumBalloon]] demo. For this, the behavior must access the HeliumBalloon backend to initiate the event.
+On Element creation the default element object calls the behavior, so the behavior can customize the element. Per default the behavior sends a [[BalloonBlockDataCreateEvent]] and a [[BalloonElementCreateEvent]], so 3rd party plugins can listen to it and make changes (see the [[AxolotlForHeliumBalloon]] demo). For this, the behavior must access the HeliumBalloon backend to initiate the events.
 
 ### modifyBlockDataDefault
     public void modifyBlockDataDefault(Element element, BlockData blockData)
