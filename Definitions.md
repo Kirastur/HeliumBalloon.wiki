@@ -34,6 +34,7 @@ Find a behavior definition with the given name. Predefined behavior types are:
 * fixed (used for walls and rotators)
 * head (in AddOn "Custom Heads for HeliumBalloon")
 * npc (in Addon "NPC Follower for HeliumBalloon")
+* pendulum (in the "Pendulum for HeliumBalloon" Demo)
 
 ### listBehaviorDefinitions
     public List<BehaviorDefinition> listBehaviorDefinitions()
