@@ -33,7 +33,7 @@ A Template is a set elemments with consistent movement:
 * One Element of type ArmorStand (invisble)
 
 # Behavior
-An element has no central management or any movement logic. The behavior define the persistence, movement and oscillatting of the element.
+An element has no central management or any movement logic. The behavior define the persistence, movement and oscillating of the element.
 
 ### Observer
 The Observer enhances an element in the following ways:
