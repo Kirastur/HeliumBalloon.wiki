@@ -19,7 +19,9 @@ The section "pets" contains an unordered list of pets, identified by their PetNa
 ### templates
 _This parameter is mandantory._
 
-Define the template for the pet (see [[templates]]). The template also limits the worlds where the pet can be used. You can use multiple templates separated by spaces. When a pet is summoned or reloaded, the system searchs the templates from left to right for the first templates which fitts to the world the player is currently in. 
+Define the template for the pet (see [[templates]]). The template also limits the worlds where the pet can be used. You can use multiple templates separated by spaces. When a pet is summoned or reloaded, the system searchs the templates from left to right for the first templates which fitts to the world the player is currently in.
+
+**Important:** Use the plural "templates" here, because you can give more than one template here.
 
 ### title
 Define the title of the pet. The title is displayed as top line in the tooltip of the pet's GUI item, when you move the mouse over the item.
