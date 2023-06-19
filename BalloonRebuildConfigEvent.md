@@ -18,7 +18,7 @@ Flag if the event is sent during startup which means you don not need to call a 
 
 ### addSection
     public void addSection(ConfigSection newSection) throws BalloonException
-Add a new ConfigSection to the list of used Sections. You create a new section by instanciating the `ConfigSection` object.
+Add a new ConfigSection to the list of used Sections. You create a new section by calling `ConfigHelper.buildConfigSectionFromFileSection` or `ConfigHelper.buildConfigSectionFromConfigFile`. 
 
 ### isCancelled
     public boolean isCancelled()
