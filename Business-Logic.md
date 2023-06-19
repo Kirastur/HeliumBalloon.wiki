@@ -53,11 +53,11 @@ The oscillator defines regular movements around the central position (like swing
 # Balloon
 Balloons define the way a template is used.
 
-# Pet
+### Pet
 A pet is a balloon with a given purpose, defined by its moving rules. Every player can have only one pet associated at the same time. This association is stored in a separate config file to be persistent across logins. A separate [[Pet Manager]] checks the Observers every second and recreates the balloon parts if one of them was removed by the business logic.
 
-# Wall
+### Wall
 A wall is a balloon created at startup with no movements. A Falling Block has the same visuals as a normal block but the player can walk through, so you can build passable walls (fake-walls) e.g. as hidden passage. Only the "Compound" (Falling Block) part of the template is taken, the animal is ignored.
 
-# Rotator
+### Rotator
 A rotator is like a wall, but it is spinning around. Only "Minecrart" and "Armorstand" parts can be used as rotators. Both oh them have different spinning algorithms.
