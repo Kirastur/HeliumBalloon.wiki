@@ -1,4 +1,4 @@
-In some situations an object (e.g. ConfigSection, BehaviorDefinition) needs to access the HeliumBalloon Backend. For this we uset Helper-Objects which delivers functions not exported as normal API calls. They are given as parameter from the calling object or can be acquired form the API.
+In some situations an object (e.g. ConfigSection, BehaviorDefinition) needs to access the HeliumBalloon Backend. For this we use Helper-Objects which delivers functions not exported as normal API calls. They are given as parameter from the calling object or can be acquired form the API.
 
 # ConfigHelper
 The ConfigHelper delivers funtions to assist you with setting up the config section during reload. You can get the ConfigHelper from the [[BalloonRebuildConfigEvent]].
