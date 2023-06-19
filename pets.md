@@ -24,13 +24,13 @@ Define the template for the pet (see [[templates]]). The template also limits th
 **Important:** Use the plural "templates" here, because you can give more than one template here.
 
 ### title
-Define the title of the pet. The title is displayed as top line in the tooltip of the pet's GUI item, when you move the mouse over the item.
+Define the title of the pet. The title is displayed as top line in the tooltip of the pet's GUI item, when you move the mouse over the item. If you don't set a title, the name is used.
 
 ### description
 Define the lore of the pet. The lore is displayed in the pet's GUI item as second line in the tooltip.
 
 ### icon
-Define the icon which is displayed in the GUI for this pet. For a list of valied values, please see the [Spigot API Material](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html).
+Define the icon which is displayed in the GUI for this pet. For a list of valied values, please see the [Spigot API Material](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html). If you don't set an icon, STONE is used.
 
 **Hint:** For _title_ and _description_ you can use multilanguage text. Please see [[multilanguage]] for more infomation.
 
