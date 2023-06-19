@@ -12,6 +12,8 @@ _This parameter is mandantory._
 
 Define the template for this rotator (see [[templates]]).
 
+**Important:** Use the singular "template" here, because you can set only one template.
+
 ### world
 
 Normally a rotator should be placed only in one word. Is dosn't make sense to place the same rotator in the normal world and in the nether at the same position. So you must limit the rotator to one (or at least a small subset of) worlds. You have two ways do define the limit:
