@@ -10,6 +10,8 @@ _This parameter is mandantory._
 
 Define the template for this wall (see [[templates]]).
 
+**Important:** Use the singular "template" here, because you can set only one template here.
+
 ### world
 
 Normally a wall should be placed only in one word. Is dosn't make sense to place the same wall in the normal word and in the world_nether at the same position. So you must limit the wall to one (or at least a small subset of) worlds. You have two ways do define the limit:
@@ -31,7 +33,7 @@ Here you set the absolute coordinates of the wall.
 **Hint:** To collect the coordinates, press F3 on your keyboard and move the player to the target position. Then you can read the coordinates from the   screen output (press F3 again do disable the coordinates display).
 
 ### behavior
-Change the oscillator or observer of the wall. You must develope an Addon for HeliumBalloon and add Custom Behaviors before you ca use this.
+Change the oscillator or observer of the wall. You must develope an Addon for HeliumBalloon and add Custom Behaviors before you can use this.
 
 # Example
     templates:
