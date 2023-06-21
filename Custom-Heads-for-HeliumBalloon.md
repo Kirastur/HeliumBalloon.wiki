@@ -6,6 +6,9 @@ Is is also a Demo Plgin to teach you how you can:
 * Add custom elements
 * Add custom behaviors
 
+# Spigot
+This plugin has its own homepage on Spigot. Visit https://www.spigotmc.org/resources/custom-heads-for-heliumballoon.110665/
+
 # SourceCode
 The Code is available on Github: [https://github.com/Kirastur/CustomHeadsForHeliumBalloon](https://github.com/Kirastur/CustomHeadsForHeliumBalloon)
 
