@@ -48,5 +48,6 @@
 > * [[DumpDemoForHeliumBalloon]]
 > * [[PendulumOscillatorForHeliumBalloon]]
 > * [[QuickWallForHeliumBalloon]]
+> * [[Custom Heads for HeliumBalloon]]
 > * [[NPCFollowerForHeliumBalloon]]
 * [[Final Remarks]]
