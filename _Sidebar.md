@@ -7,7 +7,7 @@
 > * [[GDPR (DSGVO)]]
 > * [[worldsets]]
 > * [[rules]]
-> * [[templates]]
+> * [[templates (old style)]]
 >> * [[blocks]]
 >> * [[living (animal)]]
 >> * [[minecart]]
