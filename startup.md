@@ -15,7 +15,7 @@ Specify if the plugin should load secton information (Templates, Pets, Walls etc
 ### debug
 _Default: false_
 
-You can control the output of debugmessages to the cosole using the "/balloon debugenable " and "/balloon debugdisable" commands. But some actions (e.g. building fake-walls) are done at startup, so you need an initial debug settings.
+You can control the output of debugmessages to the cosole using the "/balloon debug enable " and "/balloon debug disable" commands. But some actions (e.g. building fake-walls) are done at startup, so you need an initial debug settings.
 
 ### placingDelay
 _Default: 3_
