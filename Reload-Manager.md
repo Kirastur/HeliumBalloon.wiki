@@ -4,13 +4,13 @@ The Reload Manager handles the reload of the configurations. You can use multipl
 # API functions
 ### reload()
     public void reload() throws BalloonException
-Reloads the worldset, rules, templates, walls, rotators and GUI settings from "config.yml" and other sources, and updates all current pets, walls etc. The old rules etc. are thrown away if successfull. If the new configurations contains a syntax error, the old config is farther used.
+Reloads the worldset, rules, templates, walls, rotators and GUI settings from "config.yml" and other sources, and updates all current pets, walls etc. The old rules etc. are thrown away if successful. If the new configurations contains a syntax error, the old config is farther used.
 
 ### addReloadRegistration
     public void addReloadRegistration(Plugin plugin, String fileName, String fileSection)
 
-HeliumBalloon can load the configuration not only from the HeliumPlugin Config.yml. You can define every file position you want as additional source. So if you commad a reload, these file positions are read as well.
-The "plugin" defines the data path, where the file resides. The "fileName" defines the file to read, it can be NULL if you want to use the default config.yml of this plugin. fileSection defines the section inside the file, it can be NULL if the rules, templates, pets etc. start at the root level of the config file,
+HeliumBalloon can load the configuration not only from the HeliumPlugin Config.yml. You can define every file position you want as additional source. So if you command a reload, these file positions are read as well.
+The "plugin" defines the data path, where the file resides. The "fileName" defines the file to read, it can be NULL if you want to use the default config.yml of this plugin. fileSection defines the section inside the file, it can be NULL if the rules, templates, pets etc. start at the root level of the config file.
 
 ### removeReloadRegistrations(Plugin plugin)
     public void removeReloadRegistrations(Plugin plugin)
