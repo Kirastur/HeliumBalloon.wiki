@@ -3,7 +3,7 @@ A Pet is a Balloon following a player. A pet is identified by its ordered list o
 
 # API functions
 ### getConfigPetNames
-   public List<String> getConfigPetNames()
+    public List<String> getConfigPetNames()
 Get all pets configuration which are declared in the system, regardless if they are currently in use.
 
 ### findConfigPet
