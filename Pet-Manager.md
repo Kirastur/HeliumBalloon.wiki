@@ -8,7 +8,7 @@ Get all pets configuration which are declared in the system, regardless if they 
 
 ### findConfigPet
     public ConfigPet findConfigPet(String petName)
-Get the configuration of the pet with the given name as loaed into the [[Config Manager]].
+Get the configuration of the pet with the given name as loaded into the [[Config Manager]].
 
 ### findPersistentPetForPlayer
     public ConfigPet findPersistentPetForPlayer(OfflinePlayer offlinePlayer)
@@ -16,11 +16,11 @@ Check the persistent configuration if a player has assigned a pet. This function
 
 ### assignPersistentPet
     public boolean assignPersistentPet(OfflinePlayer offlinePlayer, String petName)
-Assign a pet to the given player. The previous pet is removed. This function does not check permission. Please use _hasPetPermission_ before. The return value is _true_ if the assign was successfull, otherwise _false_ (e.g. if there is no pet with the given name).
+Assign a pet to the given player. The previous pet is removed. This function does not check permission. Please use _hasPetPermission_ before. The return value is _true_ if the assign was successful, otherwise _false_ (e.g. if there is no pet with the given name).
 
 ### deassignPersistentPet
     public boolean deassignPersistentPet(OfflinePlayer offlinePlayer)
-Remove a pet from the player. The return value is _true_ if the deassign was successfull or the player has no pet assigned before. 
+Remove a pet from the player. The return value is _true_ if the deassign was successful or the player has no pet assigned before. 
 
 ### hasPet
     public boolean hasPet(Player player)
