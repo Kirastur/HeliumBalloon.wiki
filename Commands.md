@@ -35,14 +35,21 @@ Reload the configuration and updates all current active pets, walls etc. If the 
 ### /balloon purge
 Remove players from the cache which has not logged in for a while.
 
-### /balloon debugenable
+### /balloon debugenable (2.0)
 Enable the output of debugmessages to the console.
 
-### /balloon debugdisable
+### /balloon debugdisable (2.0)
 Disable the output of debugmessages to the console.
 
-### /balloon dumpconfig
+### /balloon debug enable|disable  (2.1)
+Eable or disable the output of debugmessages to the console.
+
+### /balloon dumpconfig (2.0)
 Print the current configuration. Please see the API Java Code examples.
+
+### /balloon dumpconfig <section> <mode>
+Print the current configuration of a section. Use the tabcompleter to select a section. The default section called "HeliumBalloon". Set the mode to "compact" to get a machine-parsabe output. Use "readable" fo a larger human-readable output. See the 
+Please see the API Java Code examples.
 
 ### /balloon help
 Print all actions the caller is allowed to use.
