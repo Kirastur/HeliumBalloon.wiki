@@ -25,7 +25,7 @@ An element is repesenting a single _Falling Block_ or _Entity_, or a composition
 Also the element needs to be feeded with a _keepAlive_ to take care that all is OK with this block.
 
 ### Template
-A Template is a set elemments with consistent movement:
+A Template is a set elements with consistent movement:
 
 * One Element of type Living Entity (animal)
 * One Element of type Compound Falling Blocks
