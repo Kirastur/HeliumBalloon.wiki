@@ -41,15 +41,14 @@ Enable the output of debugmessages to the console.
 ### /balloon debugdisable (2.0)
 Disable the output of debugmessages to the console.
 
-### /balloon debug enable|disable  (2.1)
+### /balloon debug _enable_|_disable_  (2.1)
 Eable or disable the output of debugmessages to the console.
 
 ### /balloon dumpconfig (2.0)
 Print the current configuration. Please see the API Java Code examples.
 
-### /balloon dumpconfig <section> <mode>
-Print the current configuration of a section. Use the tabcompleter to select a section. The default section called "HeliumBalloon". Set the mode to "compact" to get a machine-parsabe output. Use "readable" fo a larger human-readable output. See the 
-Please see the API Java Code examples.
+### /balloon dumpconfig _section_ _mode_ (2.1)
+Print the current configuration of a section. Use the tabcompleter to select a section. The default section is called "HeliumBalloon". Set the mode to "compact" to get a machine-parsabe output. Use "readable" fo a larger human-readable output. See the [[DumpDemoForHeliumBalloon]] exapmle.
 
 ### /balloon help
 Print all actions the caller is allowed to use.
