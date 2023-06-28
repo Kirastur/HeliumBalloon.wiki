@@ -32,6 +32,8 @@ A Template is a set elements with consistent movement:
 * One Element of type Minecart
 * One Element of type ArmorStand (invisble)
 
+_In the new style you can have more than one element of each type._
+
 # Behavior
 An element has no central management or any movement logic. The behavior define the persistence, movement and oscillating of the element.
 
