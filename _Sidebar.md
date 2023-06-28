@@ -12,6 +12,7 @@
 >> * [[living (animal)]]
 >> * [[minecart]]
 >> * [[armorstand]]
+> * [[templates (new style)]]
 > * [[pets]]
 > * [[walls]]
 > * [[rotators]]
