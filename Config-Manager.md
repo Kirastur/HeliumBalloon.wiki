@@ -4,7 +4,7 @@ The Config Manager is responsible for all configuration information. Normally th
 # API functions
 ### getConfigSectionNames
     public List<String> getConfigSectionNames()
-Get al list of all sections loaded into HeliumBaloon. As Section represents a part of a file where the [[Reload Manager]] has loaded the configuration from. Roles and Templaes are only local to the section where pets, rotators and walls are global resources.
+Get a list of all sections loaded into HeliumBaloon. As Section represents a part of a file where the [[Reload Manager]] has loaded the configuration from. Roles and Templaes are only local to the section where pets, rotators and walls are global resources.
 
 ### findSection(String sectionName)
     public ConfigSection findSection(String sectionName)
@@ -12,7 +12,7 @@ Get a ConfigSection with the given name. See the chapter below how you can use t
 
 ### dumpConfigSection
     public String dumpConfigSection(String sectionName)
-Get a textual export of the configuration as string. The string has the same format an used in the config.yml, so you can paste it there fot later use. See the _DumpDemoForHeliumBalloon_ API-Demo.
+Get a textual export of the configuration as string. The string has the same format an used in the config.yml, so you can paste it there for later use. See the _DumpDemoForHeliumBalloon_ API-Demo.
 
 ### getBalloonNames
     public List<String> getBalloonNames(BalloonDefinition balloonDefinition)
