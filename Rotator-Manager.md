@@ -8,7 +8,7 @@ Get all rotators configuration which are declared in the system, regardless if t
 
 ### findConfigRotator
     public ConfigRotator findConfigRotator(String wallName)
-Get the configuration of the rotator with the given name as loaed into the [[Config Manager]].
+Get the configuration of the rotator with the given name as loaded into the [[Config Manager]].
 
 ### getAllRotators
     public List<Rotator> getAllRotators()
