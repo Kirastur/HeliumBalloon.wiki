@@ -28,7 +28,7 @@ A template can contain a "living entity", e.g. a cat. This can be an animal, a v
 ### blocks
 _Default: No blocks_
 
-A template can contain a set of "Falling Blocks"", e.g. a stone. Only one element-set is allowed, but the set can contain more than one block (see [[elements]]).
+A template can contain a set of "Falling Blocks"", e.g. a stone. Only one element-set is allowed, but the set can contain more than one block (see [[blocks]]).
 
 ### minecart
 _Default: No minecart_
