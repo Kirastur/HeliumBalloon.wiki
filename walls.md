@@ -8,7 +8,7 @@ The section "walls" contains an unordered list of walls, identified by their Wal
 ### template
 _This parameter is mandantory._
 
-Define the template for this wall (see [[templates]]).
+Define the template for this wall (see [[templates (old style)]]).
 
 **Important:** Use the singular "template" here, because you can set only one template here.
 
