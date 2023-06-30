@@ -66,7 +66,7 @@ List al registered balloon definitions.
 Add a new balloon definition.
 
 # Compatibility Manager
-If you define you own element type, behavior or balloon, you **must** declare wo this other types you new type is compatible. For example an amorstand can't move, so it's only compatible to rotators. 
+If you define you own element type, behavior or balloon, you **must** declare wo this other types you new type is compatible. For example an armorstand can't move, so it's only compatible to rotators. 
 
 ### isCompatible
     public boolean isCompatible(ElementDefinition elementDefinition,
