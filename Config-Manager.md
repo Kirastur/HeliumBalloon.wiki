@@ -4,7 +4,7 @@ The Config Manager is responsible for all configuration information. Normally th
 # API functions
 ### getConfigSectionNames
     public List<String> getConfigSectionNames()
-Get a list of all sections loaded into HeliumBaloon. As Section represents a part of a file where the [[Reload Manager]] has loaded the configuration from. Roles and Templaes are only local to the section where pets, rotators and walls are global resources.
+Get a list of all sections loaded into HeliumBaloon. As Section represents a part of a file where the [[Reload Manager]] has loaded the configuration from. Roles and Templates are only local to the section where pets, rotators and walls are global resources.
 
 ### findSection(String sectionName)
     public ConfigSection findSection(String sectionName)
