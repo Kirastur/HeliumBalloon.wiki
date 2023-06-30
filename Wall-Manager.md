@@ -8,11 +8,10 @@ Get all wall configuration which are declared in the system, regardless if they 
 
 ### findConfigWall
     public ConfigWall findConfigWall(String wallName)
-Get the configuration of the wall with the given name as loaed into the [[Config Manager]].
+Get the configuration of the wall with the given name as loaded into the [[Config Manager]].
 
 ### getAllWalls
     public List<Wall> getAllWalls()
-
 Get a list of all walls currently active.
 
 ### destroyWall
