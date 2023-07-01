@@ -12,8 +12,9 @@ For each of this layers you have the opportunity to add additional types. For ex
     public ElementDefinition findElementDefinition(String definitionName)
 Find an element definition with the given name. Predefined element types are:
 * armorstand
-* blocks
-* living
+* block (a falling block)
+* blocks (a compound of single falling blocks)
+* living (a living entity like a cat)
 * minecart
 * head (in AddOn "Custom Heads for HeliumBalloon")
 
@@ -33,12 +34,12 @@ Find a behavior definition with the given name. Predefined behavior types are:
 * following (used for pets)
 * fixed (used for walls and rotators)
 * head (in AddOn "Custom Heads for HeliumBalloon")
-* npc (in Addon "NPC Follower for HeliumBalloon")
+* npcfollowing (in Addon "NPC Follower for HeliumBalloon")
 * pendulum (in the "Pendulum for HeliumBalloon" Demo)
 
 ### listBehaviorDefinitions
     public List<BehaviorDefinition> listBehaviorDefinitions()
-List al registered behavior definitions.
+List all registered behavior definitions.
 
 ### addBehaviorDefinition
     public void addBehaviorDefinition(BehaviorDefinition behaviorDefinition)
