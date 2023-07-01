@@ -4,7 +4,7 @@ A Observer is the base for all the other features (pets, walls etc.). This is th
 # API functions
 ### findObserverByEntity
     public Observer findObserverByEntity(Entity entity)
-If you have written a custom Event Handler and want to check if an affected Entity is part of a Balloon, you can use this function. If the given Entity does not belong to any Balloon, _null_ is returned.
+Search for the observer of a given entity. If you have written a custom Event Handler and want to check if an affected Entity is part of a Balloon, you can use this function. If the given Entity does not belong to any Balloon, _null_ is returned.
 
 ### addObserver
     public void addObserver(Observer observer) throws BalloonException
