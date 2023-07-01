@@ -6,7 +6,7 @@ The GUI allows a player to use an inventory to select a pet. An inventory with d
     public String findActionFromItemStack(ItemStack itemStack)
 If you received an ItemStack (e.g. from an InventoryClickEvent), and this is one of our special GUI items, you can request the Action behind this ItemStack here. Possible Values are:
 * assign (If the Player click on this ItemStack, the player should be assigned to the pet behind this ItemStack)
-* eassign (If the Player click on this ItemStack, the current pet should be removed)
+* deassign (If the Player click on this ItemStack, the current pet should be removed)
 * filler (If the player click on a filler ItemStack, nothing should be happens)
 
 ### findPetFromItemStack
