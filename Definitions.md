@@ -52,11 +52,11 @@ Get the global BehaviorHelper-Object for this instance. You need to pass-through
 # Balloon Manager
 ### findBalloonDefinition
     public BalloonDefinition findBalloonDefinition(String definitionName)
-Find a nballoon definition with the given name. Predefined balloon types are:
+Find a balloon definition with the given name. Predefined balloon types are:
 * pets
 * walls
 * rotators
-* npcs (in AddOn "NPC Follower for HeliumBalloon")
+* npcfollowers (in AddOn "NPC Follower for HeliumBalloon")
 
 ### listBalloonDefinitions()
     public List<BalloonDefinition> listBalloonDefinitions()
