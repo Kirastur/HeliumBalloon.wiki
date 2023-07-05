@@ -34,7 +34,7 @@ For the next versions of HeliumBallon we are planning the following features:
 * Age of animals (e.g. baby)
 * Balloons with supporter functionallity (e.g. hopper or dispenser)
 * Addon for particles
-* Adding Javadoc für a better use of the Java objects for other plugin developers
+* Adding Javadoc für a better use of the Java objects for other plugin developers (in progress)
 
 It's one of the design goals to not change the map. So we will not implement a function like "convert a normal block into a ballon falling block".
 
