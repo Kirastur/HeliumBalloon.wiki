@@ -30,7 +30,7 @@ For the next versions of HeliumBallon we are planning the following features:
 * Give Pets a DisplayName
 * Store player<=> pet association in a database (rather than player.yml) so you can use the config with multiple servers
 * More use cases (e.g. chairlift)
-* Overcome the limit of one element type per template (in 2.1)
+* Overcome the limit of one element type per template (DONE in 2.1)
 * Age of animals (e.g. baby)
 * Balloons with supporter functionallity (e.g. hopper or dispenser)
 * Addon for particles
